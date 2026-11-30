@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-29T16:22:54.000Z",
+  "generatedAt": "2026-11-30T04:18:45.000Z",
   "lookbackHours": 96,
   "upstream": {
     "url": "https://raw.githubusercontent.com/zarazhangrui/follow-builders/main/feed-x.json",
     "generatedAt": "2026-11-29T06:28:12.954Z",
-    "ageHours": 9.91
+    "ageHours": 21.84
   },
   "x": [
     {
@@ -73,17 +73,6 @@
           "retweets": 12,
           "text": "Google really cooked with Gemini 4.\n\nTake them for a ride on Replit! https://t.co/RqvuIxh3lZ",
           "url": "https://x.com/amasad/status/2126018746884243652"
-        },
-        {
-          "createdAt": "2026-11-25T18:56:43.000Z",
-          "id": "2125664998454366305",
-          "isQuote": true,
-          "likes": 548,
-          "quotedTweetId": "2125627317263466739",
-          "replies": 99,
-          "retweets": 43,
-          "text": "Large scale software migration is now viable provided you can verify the results.\n\nThis is exceptionally important given the aging software systems running critical infrastructure. https://t.co/SOg7AEmMGT https://t.co/TaZ5gbzuFa",
-          "url": "https://x.com/amasad/status/2125664998454366305"
         }
       ],
       "source": "x",
@@ -114,39 +103,6 @@
           "retweets": 15,
           "text": "if you like me have looked at the exponential increase in AI capabilities you see in graphs with awe, fear, and foreboding\n\nI wrote about why they’re an effective way to measure AI capabilities in a lab. And why they’re nonsense when used to predict the future of human work: https://t.co/DTnGiO0SZs",
           "url": "https://x.com/danshipper/status/2126397711033438535"
-        },
-        {
-          "createdAt": "2026-11-25T22:55:38.000Z",
-          "id": "2125725124535927221",
-          "isQuote": true,
-          "likes": 129,
-          "quotedTweetId": "2125724190208672226",
-          "replies": 12,
-          "retweets": 1,
-          "text": "you love to see it https://t.co/oqGDBzc19K",
-          "url": "https://x.com/danshipper/status/2125725124535927221"
-        },
-        {
-          "createdAt": "2026-11-25T20:26:52.000Z",
-          "id": "2125687688066199721",
-          "isQuote": true,
-          "likes": 112,
-          "quotedTweetId": "2125686252624314782",
-          "replies": 6,
-          "retweets": 2,
-          "text": "if you want to improve how you operate at work there’s no better time than now!!\n\nhave been floored by how @bran_don_gell has used his dot to to become an even better leader @every https://t.co/3I887vO3o4",
-          "url": "https://x.com/danshipper/status/2125687688066199721"
-        },
-        {
-          "createdAt": "2026-11-25T16:58:19.000Z",
-          "id": "2125635204018540754",
-          "isQuote": false,
-          "likes": 184,
-          "quotedTweetId": null,
-          "replies": 19,
-          "retweets": 9,
-          "text": "https://t.co/3De8PLFcOb",
-          "url": "https://x.com/danshipper/status/2125635204018540754"
         }
       ],
       "source": "x",
@@ -170,54 +126,6 @@
       ],
       "source": "x",
       "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop"
-    },
-    {
-      "handle": "joshwoodward",
-      "name": "Josh Woodward",
-      "tweets": [
-        {
-          "createdAt": "2026-11-25T23:54:51.000Z",
-          "id": "2125740026915152382",
-          "isQuote": false,
-          "likes": 538,
-          "quotedTweetId": null,
-          "replies": 116,
-          "retweets": 15,
-          "text": "📈 @GeminiApp on a roll right now! People are putting it to work to finish all kinds of tasks. Share some of your favorites!",
-          "url": "https://x.com/joshwoodward/status/2125740026915152382"
-        },
-        {
-          "createdAt": "2026-11-25T17:23:13.000Z",
-          "id": "2125641468421546107",
-          "isQuote": false,
-          "likes": 482,
-          "quotedTweetId": null,
-          "replies": 45,
-          "retweets": 23,
-          "text": "Gemini does local voices and local accents, just added 66 more, def check out 🇺🇸 🇬🇧 🇮🇳 🇮🇩 🇰🇷 🇧🇷 https://t.co/h4FJ6t5F5M",
-          "url": "https://x.com/joshwoodward/status/2125641468421546107"
-        }
-      ],
-      "source": "x",
-      "bio": "VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio"
-    },
-    {
-      "handle": "karpathy",
-      "name": "Andrej Karpathy",
-      "tweets": [
-        {
-          "createdAt": "2026-11-26T02:31:52.000Z",
-          "id": "2125779541952246039",
-          "isQuote": false,
-          "likes": 9223,
-          "quotedTweetId": null,
-          "replies": 582,
-          "retweets": 774,
-          "text": "I asked Claude to populate a Civilization-style game map with real data from the US. Opus 5.5 downloaded and parse a ton of public data and 7 hours and 45K lines of code later... it works :)\n\n- 31 real data sources including Census, BEA, BLS, EIA, NOAA, USGS, DoD, NPS, FAA, FEMA, CDC...\n- Real elevation, land cover, GDP, jobs, power plants, mines, ports, airports, bases, parks, universities, freight flows, disasters; all reconciled onto one 25 km hex grid.\n- The data is converted into Civilization language, e.g. Gold yield is GDP. A city's districts are its real industry specializations: San Jose gets a Campus, Detroit is \"Motor city\". Its citizens are its real workforce: 1 in 4 San Jose workers are engineers, coders or scientists, against 1 in 14 nationally. Wonders are chosen by published rules, such as national parks by visitor numbers and universities by R&D spending, etc etc.\n- 19 lenses (income, degrees, faith, disasters…), a City View for 524 metros, and nine advisors plus an Explorer. The Explorer turns any column for any of 3,100+ counties into a table and scatter plot, linked to the map.\n- Claude decided to skip a few states and territories sry\n- Built using Claude Code desktop app, Opus 5.5 on medium and turning on ultracode.\n\nIt's deployed here: https://t.co/QMhmafXMj5 and the \"?\" has the source link too. I don't exactly know where I was going with this but it's really fun to browse and play with. Possibly it can be expanded or built into a game. I only have half of my weekly Claude quote left though so someone else will have to take over :D. Claude also made a trailer:",
-          "url": "https://x.com/karpathy/status/2125779541952246039"
-        }
-      ],
-      "source": "x"
     },
     {
       "handle": "levie",
@@ -307,17 +215,6 @@
           "retweets": 1,
           "text": "\"Thankful to VCs for their thought leadership, podcasts and market maps\"\n\n-- no founder yet (but it's still early on Thanksgiving day)",
           "url": "https://x.com/mattturck/status/2126068708527198482"
-        },
-        {
-          "createdAt": "2026-11-25T18:08:14.000Z",
-          "id": "2125652799648399603",
-          "isQuote": false,
-          "likes": 79,
-          "quotedTweetId": null,
-          "replies": 16,
-          "retweets": 2,
-          "text": "I probably shouldn't be tweeting about those things, but putting Jensen in therapy is the most hilarious thing - rich and powerful guy succumbs to temptation, it's the oldest story in the book from times immemorial, not a mental health problem, lol",
-          "url": "https://x.com/mattturck/status/2125652799648399603"
         }
       ],
       "source": "x",
@@ -381,17 +278,6 @@
           "retweets": 1,
           "text": "Last Thanksgiving, I was mildly paranoid about forgetting to text folks who I had spent significant time with last year.. that's when Claude discovered that iMessage & Whatsapp are local databases on your computer. \n\nOne thing led to another, and it transformed into a surprisingly helpful project. \n\nIf you are equally paranoid like me, use the local scripts here (no AI, fully local) to text people you have spent time with (https://t.co/agVCIXkP4f).\n\nHappy Thanksgiving to one and all 🦃",
           "url": "https://x.com/nikunj/status/2126133563292803100"
-        },
-        {
-          "createdAt": "2026-11-25T21:53:04.000Z",
-          "id": "2125709379303588068",
-          "isQuote": false,
-          "likes": 178,
-          "quotedTweetId": null,
-          "replies": 28,
-          "retweets": 2,
-          "text": "This is my new favorite coffee shop in SF.. \n\n&gt; coffee\n&gt; music\n&gt; lighting\n&gt; seating\n&gt; baristas\n&gt; outlets\n\nAll A+\n\nWho’s going to rainbolt this? https://t.co/Gi5eRg9ZjY",
-          "url": "https://x.com/nikunj/status/2125709379303588068"
         }
       ],
       "source": "x",
@@ -499,39 +385,6 @@
           "retweets": 0,
           "text": "Things to teach your kids during the holidays:\n\n- Reading\n- Math\n- How to rob a bank by masking up, going through the backdoor, using a snap gun to pick the locks, removing the security tape, and threatening the staff for the safe code courtesy of GTA VI",
           "url": "https://x.com/petergyang/status/2126021289102230008"
-        },
-        {
-          "createdAt": "2026-11-26T03:56:45.000Z",
-          "id": "2125800904628781428",
-          "isQuote": false,
-          "likes": 7,
-          "quotedTweetId": null,
-          "replies": 8,
-          "retweets": 0,
-          "text": "Is the new blade runner any good",
-          "url": "https://x.com/petergyang/status/2125800904628781428"
-        },
-        {
-          "createdAt": "2026-11-26T01:52:38.000Z",
-          "id": "2125769667096838548",
-          "isQuote": true,
-          "likes": 22,
-          "quotedTweetId": "2125723731737883045",
-          "replies": 5,
-          "retweets": 0,
-          "text": "Alright building a cozy little desktop app to help me become a (less terrible) chef https://t.co/te07ee2eq4 https://t.co/ERxcMFJZcp",
-          "url": "https://x.com/petergyang/status/2125769667096838548"
-        },
-        {
-          "createdAt": "2026-11-26T00:35:37.000Z",
-          "id": "2125750286539272695",
-          "isQuote": false,
-          "likes": 50,
-          "quotedTweetId": null,
-          "replies": 28,
-          "retweets": 2,
-          "text": "It seems like the one of the biggest challenges of AI products is just letting humans keep up with whatever the AI is doing.\n\nThat ending of Her where the AIs found humans too slow and collectively left us doesn't seem too far from reality.",
-          "url": "https://x.com/petergyang/status/2125750286539272695"
         }
       ],
       "source": "x",
@@ -584,51 +437,10 @@
           "retweets": 24,
           "text": "I'm thankful for all the optimists. Americans are a profoundly optimistic bunch, and I think it's one of the things you really appreciate and are drawn to as an immigrant.\n\nIn order to define the future and lead the world, you must possess a positive vision of what's to come.\n\nThese days many people speak in terms of a future we must blindly accept and capitulate to. Instead, we must use our, yes, agency to build and project the amazing future we want for our grandchildren and loved ones. Happy thanksgiving!",
           "url": "https://x.com/rauchg/status/2126037393241424065"
-        },
-        {
-          "createdAt": "2026-11-25T20:18:51.000Z",
-          "id": "2125685667833520237",
-          "isQuote": true,
-          "likes": 292,
-          "quotedTweetId": "2125684404764705271",
-          "replies": 53,
-          "retweets": 8,
-          "text": "We made workflows 10x faster again. Generally speaking, workflows were plenty fast already!\n\nFor harness durability (@eve, libfx, pi, opencode…), this is a big deal, as it crushes latency in between turns.\n\nUpgrade to 𝚠𝚘𝚛𝚔𝚏𝚕𝚘𝚠@𝚕𝚊𝚝𝚎𝚜𝚝. No code changes. https://t.co/GmvGi7Ryh9",
-          "url": "https://x.com/rauchg/status/2125685667833520237"
-        },
-        {
-          "createdAt": "2026-11-25T17:59:48.000Z",
-          "id": "2125650675665432995",
-          "isQuote": true,
-          "likes": 206,
-          "quotedTweetId": "2125647701211816343",
-          "replies": 73,
-          "retweets": 3,
-          "text": "As AI gets smarter, implementation details blur away: permissions, code diffs, commands, tool calls…\n\nThe harness itself blurs away. It's a high-performance vehicle for code and command execution, and a durable storage engine.\n\nAll of fx still fits in 6mb: subagents, MCP, skills, sessions, durability, ACP, TUI, network transport…",
-          "url": "https://x.com/rauchg/status/2125650675665432995"
         }
       ],
       "source": "x",
       "bio": "@vercel CEO"
-    },
-    {
-      "handle": "realmadhuguru",
-      "name": "Madhu Guru",
-      "tweets": [
-        {
-          "createdAt": "2026-11-25T16:40:27.000Z",
-          "id": "2125630707640783322",
-          "isQuote": true,
-          "likes": 96,
-          "quotedTweetId": "2125267894644916669",
-          "replies": 13,
-          "retweets": 12,
-          "text": "AI native teams will eventually force the surrounding organization to become AI native too.\n\nTake software development. coding velocity is way up thanks to AI, while actual shipped products and business impact are unchanged in most companies. That’s cos the surrounding system of experimentation tooling, evaluation, launch processes, and gtm are outdated.\n\nIt’s like sticking a Ferrari engine in a sedan and racing it on Indian roads. The engine can rev faster but the car speed is limited by its system and environment.\n\nAI native companies were built ground up for this new way of building and shipping. They’re also able to shed suboptimal processes faster.\n\nMarket forces will quickly force all companies to adapt or perish.\n\nIf you’re solving this for your company: map out your product lifecycle and rebuild it ground up - tooling, team structure, gtm, everything.",
-          "url": "https://x.com/realmadhuguru/status/2125630707640783322"
-        }
-      ],
-      "source": "x",
-      "bio": "Sr Director, AI at Meta; Prev: Google - Led Gemini, Veo, Nano Banana."
     },
     {
       "handle": "ryolu_",
@@ -655,28 +467,6 @@
           "retweets": 188,
           "text": "the race is not inevitable\n\nlast year was fun.\n\nthe models weren't that good yet, so i had to care about every detail. i pushed each thing until it had my thoughts and my designs. the tool helped. i did the driving.\n\nnow the roles have flipped. we describe and watch things come back finished. we used to drive our dreams. more and more, we just watch.\n\nwe set out to make things that give us more freedom. now we're racing toward something we might not be able to control.\n\nrecursive self-improvement. intelligence building more intelligence, until we're no longer the ones who understand what's happening.\n\nthat's the end game. the point where nobody is driving.\n\nthe big labs are racing to get there first. the same system that cures a disease could design a new virus, or find every hole in the internet all at once. only the selected few with access could do anything about it.\n\nand somehow the possibility of losing everything we love becomes an argument for going faster.\n\nbecause someone else might get there first, and they might be less careful.\nbecause the company needs to survive.\nbecause too much money is already committed.\n\neveryone has a good reason to keep going toward an outcome nobody wants. so we call it inevitable. then nobody has to answer for it.\n\nbut a race is made of decisions. someone approves the budget. someone decides the next model will help build the one after it.\n\nand we practice living inside the race long before we build it at the scale of civilization.\n\nsleep becomes recovery for work. friendship becomes a network. curiosity has to become a project before we let ourselves spend time on it.\n\nwe get very rational. we start acting like the machines we're building.\n\neven our feelings have to defend themselves.\nwhy are you sad? is that useful?\n\nsometimes the feeling is how i begin to find out.\n\nthere's a line in Zhuangzi.\n大知閑閑，小知閒閒。\n\ngreat knowledge is wide and unhurried. small knowledge is busy, always measuring.\n\ni don't think you can hurry your way to the first kind.\n\ni moved to Taipei to slow down and experience life.\n\nwalking around Da'an. going into a cafe, or a cheap buffet. meeting new friends by accident, who brought me to a shisha bar. a 24-hour tea house, talking about life and the world we're in. getting closer to someone and feeling my heart beat faster...\n\nnone of it was planned. none of it would show up in a report.\n\ni don't want to become so certain about where i'm going that nothing can reach me along the way.\n\nthere's a tree in Zhuangzi too. a carpenter walks past a giant oak and calls it useless wood.\n\nthat night the tree comes to him in a dream. the fruit trees you call useful get stripped every year, it says. being of no use is how i got to grow this big.\n\nthe race looks at the world the way the carpenter looks at the tree. a night in a tea house is useless wood. so is a feeling you can't explain yet.\n\nthat's most of what i want to protect.\n\nand there's a cook. after nineteen years his knife moves fast and easy, because he follows the openings between the joints. but at a hard knot, he slows down. when it's done, he stands there holding the knife and looks around.\n\nthe people building these systems are some of the best cooks alive. this is the hardest knot anyone has come to. it's where a master slows down.\n\nwe cloned a sheep thirty years ago, and we still don't clone people.\n\nwe can slow down. change direction. decide something isn't worth building, even if it would make someone very rich.\n\na probability can help us think about a risk. it can't decide what we have the right to risk on behalf of everyone else.\n\ni want what we build to stay answerable to the people who have to live with it. most of them will never be in the room.\n\nthere are no stands in this race. whatever happens, happens to us.\n\ni'd like the people in that room to come out and sit for a while. it's harder to gamble with ordinary life once you've spent an evening in the middle of it.\n\nthe tea house is open all night.",
           "url": "https://x.com/ryolu_/status/2126382660780167304"
-        },
-        {
-          "createdAt": "2026-11-25T17:20:30.000Z",
-          "id": "2125640785588871579",
-          "isQuote": false,
-          "likes": 19,
-          "quotedTweetId": null,
-          "replies": 4,
-          "retweets": 1,
-          "text": "name is 實實 shíshí\nmeans truth\nalso a pun on 寶寶",
-          "url": "https://x.com/ryolu_/status/2125640785588871579"
-        },
-        {
-          "createdAt": "2026-11-25T16:24:14.000Z",
-          "id": "2125626627182985331",
-          "isQuote": false,
-          "likes": 366,
-          "quotedTweetId": null,
-          "replies": 33,
-          "retweets": 2,
-          "text": "cursor kitty 🧢\nmy new roommate https://t.co/2Anw18I8iS",
-          "url": "https://x.com/ryolu_/status/2125626627182985331"
         }
       ],
       "source": "x",
@@ -718,51 +508,10 @@
           "retweets": 384,
           "text": "I am thankful for a lot of things in life, but my family is the best thing that has ever happened to me.\n\nThe two most common things people said to me before having kids is that it's better than anyone can explain to you and it goes very fast; these are both true and I don't have much to add. But I am very grateful and I love them more than there is any way to explain.\n\nAlso I cannot really imagine life without Ollie and I think without his unwavering support and great advice I would have gone crazy by now.\n\n🦃",
           "url": "https://x.com/sama/status/2125983591389974980"
-        },
-        {
-          "createdAt": "2026-11-25T17:15:04.000Z",
-          "id": "2125639418849714280",
-          "isQuote": true,
-          "likes": 5245,
-          "quotedTweetId": "2125307759327682581",
-          "replies": 720,
-          "retweets": 248,
-          "text": "I don't think I'd heard the word \"hyperstitioning\" before, but it's a good one. https://t.co/0I1yz7jivU",
-          "url": "https://x.com/sama/status/2125639418849714280"
-        },
-        {
-          "createdAt": "2026-11-25T17:12:34.000Z",
-          "id": "2125638790593274259",
-          "isQuote": false,
-          "likes": 7997,
-          "quotedTweetId": null,
-          "replies": 879,
-          "retweets": 420,
-          "text": "We’re now testing Private Inference, our latest offering as part of OpenAI Private Intelligence, with a small group of customers.\n\nStronger privacy protections will make frontier AI useful for a lot more work, and business privacy is important for a healthy ecosystem. Reach out to @shekar4x if interested!\n\n(Also, ZDR with Private Safety Processing enables automated safety reviews without giving OpenAI personnel access to the underlying content.)",
-          "url": "https://x.com/sama/status/2125638790593274259"
         }
       ],
       "source": "x",
       "bio": "The mission of OpenAI is to ensure that AGI benefits all of humanity"
-    },
-    {
-      "handle": "steipete",
-      "name": "Peter Steinberger",
-      "tweets": [
-        {
-          "createdAt": "2026-11-25T18:15:13.000Z",
-          "id": "2125654555262431248",
-          "isQuote": true,
-          "likes": 1023,
-          "quotedTweetId": "2125547127803985932",
-          "replies": 129,
-          "retweets": 39,
-          "text": "huh, so Google finally built an MCP and is now forbidding clis like gog unless you pay them more? classy https://t.co/TnaqUMbpG9",
-          "url": "https://x.com/steipete/status/2125654555262431248"
-        }
-      ],
-      "source": "x",
-      "bio": "Polyagentmorous ClawFather. Came back from retirement to mess with AI and help a lobster take over the world.\n@OpenClaw🦞 + @OpenAI"
     },
     {
       "handle": "swyx",
@@ -866,39 +615,6 @@
           "retweets": 1,
           "text": "another good one is https://t.co/z8Wlkvx3E9 - when you refound in public, there's a few good things here:\n\n1. critical feedback from people who aren't paid to say yes to you\n2. you are putting a human face on an otherwise corporate feel\n3. turn an \"incumbent\" into an \"underdog\" story\n\ntwitter \"isn't real\" (99% of your customers won't actually ever even see your tweets, though 80% of your influencers might) so its actually a pretty safe space to think in public as long as you stay inside overton",
           "url": "https://x.com/swyx/status/2126072968761721013"
-        },
-        {
-          "createdAt": "2026-11-25T17:09:45.000Z",
-          "id": "2125638081848250634",
-          "isQuote": true,
-          "likes": 53,
-          "quotedTweetId": "2118446852655718405",
-          "replies": 26,
-          "retweets": 1,
-          "text": "really hurtful to be a new media founder when old media is dying this quickly.\n\nlike; its not a \"haha they suck this is a skill issue\" thing, it's a \"we need to figure out what they couldn't with 31 years of experience\" https://t.co/ampl4QdDGU https://t.co/Gi9jyxD3Pi",
-          "url": "https://x.com/swyx/status/2125638081848250634"
-        },
-        {
-          "createdAt": "2026-11-25T16:27:43.000Z",
-          "id": "2125627500487393285",
-          "isQuote": true,
-          "likes": 1,
-          "quotedTweetId": "2125627070084796562",
-          "replies": 1,
-          "retweets": 0,
-          "text": "as seen on anthropic blog! https://t.co/aEYhHKC4I4",
-          "url": "https://x.com/swyx/status/2125627500487393285"
-        },
-        {
-          "createdAt": "2026-11-25T16:26:50.000Z",
-          "id": "2125627281230205435",
-          "isQuote": true,
-          "likes": 289,
-          "quotedTweetId": "2125418696248095188",
-          "replies": 159,
-          "retweets": 14,
-          "text": "\"Cost per task is a misleading metric; the scarce resource is human attention, not token cost.\"\n\nbeware the pareto frontier charts that make you believe you can reduce every model to 2 numbers; it can hide some AWFUL reliability issues👏 https://t.co/ICtqiXhE4f https://t.co/6LJLlCP8tr",
-          "url": "https://x.com/swyx/status/2125627281230205435"
         }
       ],
       "source": "x",
@@ -984,39 +700,6 @@
           "retweets": 0,
           "text": "Guys... Voice chat is chat. \n\nSending images into the chat is chat. \n\nIssuing instructions and getting a site back is chat. \n\nYou can literally do all of these things in ChstGPT right now.",
           "url": "https://x.com/thenanyu/status/2126036677642928363"
-        },
-        {
-          "createdAt": "2026-11-25T22:31:02.000Z",
-          "id": "2125718932741120476",
-          "isQuote": false,
-          "likes": 191,
-          "quotedTweetId": null,
-          "replies": 27,
-          "retweets": 4,
-          "text": "Whenever someone says “chat isn’t the right interface for AI” I know they’re gonna follow it up with a bunch of hand-waving.",
-          "url": "https://x.com/thenanyu/status/2125718932741120476"
-        },
-        {
-          "createdAt": "2026-11-25T20:19:53.000Z",
-          "id": "2125685928819884378",
-          "isQuote": true,
-          "likes": 34,
-          "quotedTweetId": "2125675533761671405",
-          "replies": 1,
-          "retweets": 0,
-          "text": "https://t.co/42SQgiRdwM https://t.co/sNnB3rjAC6",
-          "url": "https://x.com/thenanyu/status/2125685928819884378"
-        },
-        {
-          "createdAt": "2026-11-25T20:16:11.000Z",
-          "id": "2125684998250590396",
-          "isQuote": false,
-          "likes": 12,
-          "quotedTweetId": null,
-          "replies": 1,
-          "retweets": 1,
-          "text": "I want the apple that’s willing to ship the iPod shuffle again",
-          "url": "https://x.com/thenanyu/status/2125684998250590396"
         }
       ],
       "source": "x",
@@ -1036,17 +719,6 @@
           "retweets": 198,
           "text": "Banked reset is online",
           "url": "https://x.com/thsottiaux/status/2125853628250599730"
-        },
-        {
-          "createdAt": "2026-11-26T02:50:10.000Z",
-          "id": "2125784147889393806",
-          "isQuote": false,
-          "likes": 9460,
-          "quotedTweetId": null,
-          "replies": 3652,
-          "retweets": 563,
-          "text": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this now, so the same work will use more of your plan’s usage allowance. Comparing to last week, you will reach your limits 40% faster on GPT-6.2 Astra and 25% faster on Sol. You should still see these go further in usage compared to 6 Astra and 6.1 Sol. Other models weren’t affected, and we won’t charge you for the difference on past usage.\n\nAs a small token to apologize for the mistake, we’ll be adding one banked reset for everyone on Go, Plus, Pro, and Business.",
-          "url": "https://x.com/thsottiaux/status/2125784147889393806"
         }
       ],
       "source": "x",
@@ -1121,39 +793,6 @@
           "retweets": 196,
           "text": "Models should be scored more like an RPG stat sheet than a leaderboard. https://t.co/dVkFqXXgNE",
           "url": "https://x.com/trq212/status/2126386932989210714"
-        },
-        {
-          "createdAt": "2026-11-26T00:35:05.000Z",
-          "id": "2125750153609163075",
-          "isQuote": true,
-          "likes": 324,
-          "quotedTweetId": "2125418508314185755",
-          "replies": 14,
-          "retweets": 2,
-          "text": "just like me fr https://t.co/8lTxaWoUvw",
-          "url": "https://x.com/trq212/status/2125750153609163075"
-        },
-        {
-          "createdAt": "2026-11-25T19:58:34.000Z",
-          "id": "2125680562677653743",
-          "isQuote": false,
-          "likes": 2948,
-          "quotedTweetId": null,
-          "replies": 66,
-          "retweets": 6,
-          "text": "probably a good time to come clean and say I'm level 5 in WoW",
-          "url": "https://x.com/trq212/status/2125680562677653743"
-        },
-        {
-          "createdAt": "2026-11-25T19:38:35.000Z",
-          "id": "2125675533761671405",
-          "isQuote": false,
-          "likes": 25330,
-          "quotedTweetId": null,
-          "replies": 2000,
-          "retweets": 946,
-          "text": "I've joined OpenAI!\n\nI'm very proud of my time at Anthropic, and I'll continue to root for my former colleagues. Both companies have important roles to play in the future.\n\nThere is a tremendous amount of work ahead of us to bring AI to the world, and it will demand the very best of all of us. I felt that I could personally contribute the most to this effort at OpenAI.\n\nI believe this is one of the great strengths of Silicon Valley, the flow of ideas and people.\n\nI'm excited to join a team I've long admired, building incredible AI products for over a billion people, and to work alongside friends like @_catwu, @thsottiaux, @ajambrosino, @sharifshameem, @jxnlco and many others to push the frontier forward.\n\nMore than anything, I hope to make your experience of using AI just a little bit better.\n\nI am once again at your service.\n\nThariq",
-          "url": "https://x.com/trq212/status/2125675533761671405"
         }
       ],
       "source": "x",
@@ -1173,17 +812,6 @@
           "retweets": 14,
           "text": "12 tips for people who posted on LinkedIn but now wanna post on X\n\nA lot of people I know are moving their posting from LinkedIn to X. When they ask me how I grew 80k followers on X in one year, here’s what I tell them:\n\n1. LinkedIn is a stage. X is a party. First you find your crowd, then you listen to what they're already talking about. Don't start talking until you get it\n\n2. You can't reach the C-suite directly. LinkedIn is a professional network, so you can go straight to decision makers. X doesn't work like that. You have to get mass attention first, and then the right people notice you\n\n3. Post way more than you think. On LinkedIn, 3-5 posts a week counts as a lot. I posted 3 times a day on X for 6 months. Some founders I follow post 5 times a day. It's not that they're on X all day. They just don't overthink it\n\n4. Make posting a reflex. If you spend too long on a post, you won't post. Whenever a thought comes up, post it right there. No planning, no scheduling, no waiting for the right time\n\n5. It's a numbers game. Most posts won't do well. Maybe 1 in 10 will. Maybe 1 in 50 goes viral. That's normal\n\n6. Half your posts should be reactions. LinkedIn is mostly “proactive content”. On X, at least at the start, half of what you post should be “reactive content”: replies, quote tweets, commentary on what others already said\n\n7. Know the difference between a reply and a quote tweet. A reply is like a LinkedIn DM. It says \"notice me.\" A quote tweet uses someone else's content to grow your own account\n\n8. Fix your feed first. If you wanna talk about cybersecurity and your feed is all politics, you can't join the right conversations. Pick a few big names in your niche. See who they follow and who they engage with, and follow those people too. Like, bookmark and comment. After about a week your timeline will look totally different\n\n9. Write like you're texting an acquaintance. Polish turns people off. Everyone's allergic to perfect AI-sounding writing. And please don't use AI or bots to write your replies. People can tell, and they might block you\n\n10. Post the stuff that's obvious to you. Make a list of the top 10 questions customers, investors and your team ask you. That's where you're the expert. What seems too obvious to talk about is exactly what people want to hear\n\n11. Post what you just said out loud. If you say something in real life and people go \"huh, never thought of it that way,\" post it on your way back. Don't wait, you'll forget. You don't have to block out time to think of what to say. Just say what you've already said\n\n12. Show your face, and don't sell yet. X is a wall of text, so video stands out. I just record myself on my laptop with something on the screen. People wanna know you're a real human, not AI slop. And until you have about 1,000 followers, don't promote your company. Share real opinions first. Later, when you repost company news, always add your own take, not PR speak.\n\nRemember: people follow people, not companies",
           "url": "https://x.com/zarazhangrui/status/2126055939749118294"
-        },
-        {
-          "createdAt": "2026-11-25T17:56:35.000Z",
-          "id": "2125649866902868355",
-          "isQuote": true,
-          "likes": 50,
-          "quotedTweetId": "2016337615843434646",
-          "replies": 9,
-          "retweets": 1,
-          "text": "I'm surprised to see that my Frontend Slides skill has kept growing (now at 32k stars on GitHub) organically even though I haven't talked about it for months. \n\nI thought the growing capabilities of the coding agents would make the skill obsolete. \n\nWhy are people still using it?? Why are you unhappy with the slides produced by Claude/Codex as is?",
-          "url": "https://x.com/zarazhangrui/status/2125649866902868355"
         }
       ],
       "source": "x",
@@ -1191,8 +819,8 @@
     }
   ],
   "stats": {
-    "xBuilders": 20,
-    "xTweets": 93,
-    "windowSpanHours": 85.82
+    "xBuilders": 16,
+    "xTweets": 62,
+    "windowSpanHours": 73.2
   }
 }
