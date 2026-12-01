@@ -29,7 +29,7 @@
    <media:description>AI is driving the chip industry harder and faster than ever, requiring more decisions about everything from atomistic simulation to materials chemistry to the structural stability of a 3D architecture. The big question now is whether those decisions should be based on data or physics, or some combination of both. David Fried, chief AI officer and corporate vice president for Semiverse Solutions at Lam Research, talks with Semiconductor Engineering about different approaches to speed up simulations, how to account for process variability with angstrom-level accuracy, and how to optimize systems for different memories and packaging options.</media:description>
    <media:community>
     <media:starRating count="13" average="5.00" min="1" max="5"/>
-    <media:statistics views="968"/>
+    <media:statistics views="971"/>
    </media:community>
   </media:group>
  </entry>
@@ -52,7 +52,7 @@
    <media:description>Humanoid robots, autonomous vehicles, and drones all share one thing in common — they can only function as long as the battery lasts. After that, they need to return to a charger. Today, in the case of humanoid robots, usefulness may only last a few hours per charge. So how can that time be extended? There's no simple answer because no single component will solve all problems, but the underlying basics remain the same — efficient processing, denser and faster memory, and optimized data movement between processors and memories. Frank Ferro, group director for product management at Cadence, talks with Semiconductor Engineering about why data hierarchies are so critical for physical AI, what can be done on the memory side to speed up read/write times, and how to maximize performance while keeping costs down.</media:description>
    <media:community>
     <media:starRating count="41" average="5.00" min="1" max="5"/>
-    <media:statistics views="2314"/>
+    <media:statistics views="2322"/>
    </media:community>
   </media:group>
  </entry>
@@ -75,7 +75,7 @@
    <media:description>Verifying chips is becoming much more difficult in multi-die assemblies. Unlike in the past, when simulation was sufficient, designs now require a combination of simulation, emulation, and FPGA prototyping to ensure that entire systems will work as expected. Purna Mohanty, CEO of SignatureIP, talks with Semiconductor Engineering about the impact of chiplets and shared memory resources, the challenges of version control across multiple flavors of I/O, and the challenges engineering teams face when hardware-accelerated tools are running at different speeds than the actual design.</media:description>
    <media:community>
     <media:starRating count="14" average="5.00" min="1" max="5"/>
-    <media:statistics views="783"/>
+    <media:statistics views="782"/>
    </media:community>
   </media:group>
  </entry>
@@ -98,7 +98,7 @@
    <media:description>Physical AI poses a host of new challenges for chip engineers. These systems contain a mix of compute elements, which collectively must process a stream of real-time data, analyze it, make decisions, and still function long enough on a battery to be useful. The key here is deciding what data gets processed where, and how to minimize the movement of data. Ashley Stevens, director of product management and marketing at Arteris, talks with Semiconductor Engineering about why data movement plays such an important role in these systems, why coherent interconnects are better suited to CPUs and non-coherent interconnects are better for AI acceleration, and what other challenges engineers will face going forward.</media:description>
    <media:community>
     <media:starRating count="13" average="5.00" min="1" max="5"/>
-    <media:statistics views="1036"/>
+    <media:statistics views="1037"/>
    </media:community>
   </media:group>
  </entry>
@@ -144,7 +144,7 @@
    <media:description>Increasingly capable natural language processing is changing how audio systems are designed, integrated, and perceived. Voice has been used to navigate through menus for the better part of two decades, but the addition of AI has transformed it from often annoying and highly limited responses to numbers to a much more interactive human-machine interface. Amol Borkar, group director of product management and marketing for Tensilica DSPs at Cadence, talks with Semiconductor Engineering about how this technology will improve even further in the future, why the focus isn't just about faster processors, and why this is so important for edge systems.</media:description>
    <media:community>
     <media:starRating count="11" average="5.00" min="1" max="5"/>
-    <media:statistics views="1012"/>
+    <media:statistics views="1013"/>
    </media:community>
   </media:group>
  </entry>
@@ -182,7 +182,7 @@
    <uri>https://www.youtube.com/channel/UC2LCc4VvMYj-6Kqe09avwow</uri>
   </author>
   <published>2026-08-25T07:00:31+00:00</published>
-  <updated>2026-10-15T04:49:25+00:00</updated>
+  <updated>2026-11-30T07:23:31+00:00</updated>
   <media:group>
    <media:title>Redefining Roles For Edge And Cloud AI</media:title>
    <media:content url="https://www.youtube.com/v/rrke8kXnsII?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -213,7 +213,7 @@
    <media:description>The use of AI agents in chip design has been limited to small portions of the design flow. Engineers have been proceeding cautiously to understand how agents work, how to ensure they are delivering consistent results, and how different agents work together. The next step is to extend their role beyond just gluing together coding and tooling functions. Mehir Arora, head of engineering at ChipAgents, talks with Semiconductor Engineering about what happens when the role of AI agents is expanded to include semantics and physics, what's happens when agents work in parallel on different engineering problems, and what's needed to achieve a 10X or greater improvement in productivity.</media:description>
    <media:community>
     <media:starRating count="50" average="5.00" min="1" max="5"/>
-    <media:statistics views="2516"/>
+    <media:statistics views="2520"/>
    </media:community>
   </media:group>
  </entry>
@@ -236,7 +236,7 @@
    <media:description>More data, more processing elements, and more memories are making it much harder to maintain consistent throughput in a multi-die assembly. There is more concurrent traffic, more potential interactions, and more protocol layers. Ashish Darbari, CEO of Axiomise, talks with Semiconductor Engineering about the of coherency on serialization bugs, how to ensure data is secure, and how to ferret out the root cause of problems like silent data corruption using formal technology.</media:description>
    <media:community>
     <media:starRating count="14" average="5.00" min="1" max="5"/>
-    <media:statistics views="7425"/>
+    <media:statistics views="7426"/>
    </media:community>
   </media:group>
  </entry>
@@ -320,7 +320,7 @@
    <uri>https://www.youtube.com/channel/UC2LCc4VvMYj-6Kqe09avwow</uri>
   </author>
   <published>2026-06-22T07:00:13+00:00</published>
-  <updated>2026-11-21T01:33:08+00:00</updated>
+  <updated>2026-11-29T19:58:50+00:00</updated>
   <media:group>
    <media:title>Will Your Chip's Memory Work As Expected?</media:title>
    <media:content url="https://www.youtube.com/v/QxU09Tkl_Mg?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -343,15 +343,15 @@
    <uri>https://www.youtube.com/channel/UC2LCc4VvMYj-6Kqe09avwow</uri>
   </author>
   <published>2026-06-17T07:00:15+00:00</published>
-  <updated>2026-10-03T05:51:02+00:00</updated>
+  <updated>2026-11-29T22:20:20+00:00</updated>
   <media:group>
    <media:title>Signoff Of Synthesis-Optimized Registers</media:title>
    <media:content url="https://www.youtube.com/v/6hlHn0AQp1g?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
    <media:thumbnail url="https://i3.ytimg.com/vi/6hlHn0AQp1g/hqdefault.jpg" width="480" height="360"/>
    <media:description>How do you know when you sign off on a complex chip design that everything is going to work? There are more variables, more elements that need to be verified, and more waivers that need to be generated. Suresh Barla, senior director of field applications at Synopsys, talks with Semiconductor Engineering about how to ensure that RTL is fully optimized for PPA targets in large designs that can include hundreds of millions of gates and dozens of design blocks, and that the netlist meets sign-off quality.</media:description>
    <media:community>
-    <media:starRating count="41" average="5.00" min="1" max="5"/>
-    <media:statistics views="915"/>
+    <media:starRating count="40" average="5.00" min="1" max="5"/>
+    <media:statistics views="917"/>
    </media:community>
   </media:group>
  </entry>
