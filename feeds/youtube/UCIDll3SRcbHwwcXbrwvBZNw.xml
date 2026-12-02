@@ -11,6 +11,115 @@
  </author>
  <published>2025-07-23T22:22:35+00:00</published>
  <entry>
+  <id>yt:video:Jg0X7QUwRK8</id>
+  <yt:videoId>Jg0X7QUwRK8</yt:videoId>
+  <yt:channelId>UCIDll3SRcbHwwcXbrwvBZNw</yt:channelId>
+  <title>Amazon 发布其首款自研开放权重模型 Ergo【AI 早报 2026-12-02】</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=Jg0X7QUwRK8"/>
+  <author>
+   <name>橘鸦Juya</name>
+   <uri>https://www.youtube.com/channel/UCIDll3SRcbHwwcXbrwvBZNw</uri>
+  </author>
+  <published>2026-12-02T01:47:20+00:00</published>
+  <updated>2026-12-02T02:30:42+00:00</updated>
+  <media:group>
+   <media:title>Amazon 发布其首款自研开放权重模型 Ergo【AI 早报 2026-12-02】</media:title>
+   <media:content url="https://www.youtube.com/v/Jg0X7QUwRK8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/Jg0X7QUwRK8/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Intro 00:00
+
+Amazon 发布其首款自研开放权重模型 Ergo 00:08
+https://www.aboutamazon.com/amazon-ergo
+https://huggingface.co/Amazon-FMR/Ergo
+https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html
+
+Antigravity 重置 Gemini 配额，部分模型将退出 00:26
+https://x.com/_mohansolo/status/2127648858826223888
+
+Antigravity 更新条款，划清第三方调用边界 00:42
+https://antigravity.google/terms/
+https://x.com/_mohansolo/status/2127598572006744189
+https://x.com/rodydavis/status/2127794616963580208
+
+OpenAI 发布网络安全模型 GPT-6.2 Cyber，扩大与 AWS 合作 01:06
+https://openai.com/business/partners/aws
+https://aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai
+https://x.com/OpenAI/status/2127922309256388620
+
+火山引擎推出豆包语音合成模型 Seed TTS 3.0 01:20
+https://mp.weixin.qq.com/s/WRy4-LvJyKC5DBqgYq0LdQ
+
+百度发布并开源 ERNIE Unlimited SVG，可本地运行 01:36
+https://huggingface.co/baidu/Unlimited-SVG
+https://github.com/baidu/Unlimited-SVG
+
+Google DeepMind 发布并开源 CellGemma，预测细胞反应 01:51
+https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research
+https://huggingface.co/google/cellgemma-e4b
+https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf
+
+AgentScope 发布并开源决策模型 Piccolo：27B 登顶视觉榜 02:06
+https://decisionplayground.agentscope.io/piccolo.html
+https://github.com/agentscope-ai/Piccolo
+https://huggingface.co/agentscope-ai/Piccolo-27B-VL
+
+豆包工作发起医护专项计划，医生工作台全面上线 02:19
+https://mp.weixin.qq.com/s/cgx3JSGfSIy_H4oj9FajxA
+
+Google DeepMind 在 Antigravity 上线三项文献功能 02:36
+https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/
+
+Grok Bot 推出 1.4.0 版本：事件触发，立即开工 02:48
+https://docs.grok.com/grok-bot/routine-triggers
+https://docs.grok.com/grok-bot/skills-routines-and-automations
+https://x.com/bot/status/2127825509849743636
+
+深度求索开源 DeepInfer 华为昇腾生产级推理代码 02:57
+https://github.com/deepseek-ai/DeepInfer
+https://mp.weixin.qq.com/s/8Y1J1SYx3F6qTCtIlD3pWg
+
+Qoder推出年末首月优惠：Lite版4.9美元、Pro版9.9美元 03:10
+https://x.com/qoder_ai_ide/status/2127601015646306631
+
+Gemini 4 Carbon 今起恢复原价 03:23
+https://aistudio.google.com/docs/pricing
+
+Codex 负责人预告全球用户用量重置 03:34
+https://x.com/thsottiaux/status/2127647342405054646
+
+Artificial Analysis 推出独立 AI 安全指数 03:43
+https://artificialanalysis.ai/articles/artificial-analysis-safety-index
+https://x.com/ArtificialAnlys/status/2127706704251171029
+
+蚂蚁集团联合学术机构推出多跳视觉推理基准 DocGallery 03:55
+https://docgallery.github.io/
+https://huggingface.co/datasets/inclusionAI/DocGallery
+https://github.com/inclusionAI/DocGallery
+
+腾讯混元与腾讯生命科学实验室发布智能体评测基准 HyBioBench 04:02
+https://hy.tencent.com/research/hybiobench
+https://github.com/Tencent-Hunyuan/HyBioBench
+
+NVIDIA 与 Cerebras 宣布多年战略合作 04:15
+https://investors.cerebras.ai/news-releases/news-release-details/cerebras-and-nvidia-collaborate-accelerate-agentic-inference
+https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference
+
+NVIDIA 预告 Nemotron 4 系列开放模型 04:23
+https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries
+
+博主爆料：谷歌 Nano Banana 3 已准备上线 Gemini 网页版 04:33
+https://x.com/lyraxana/status/2127912863297630441
+
+OpenAI 要求研究人员停止用 AI 破解加密，称突破可能熔毁互联网 04:50
+https://x.com/kimmonismus/status/2127670344068542592
+https://theinformation.com/articles/openai-tells-researchers-steer-clear-cryptography-breaking-math</media:description>
+   <media:community>
+    <media:starRating count="8" average="5.00" min="1" max="5"/>
+    <media:statistics views="307"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
   <id>yt:video:D0JL8tR1xhA</id>
   <yt:videoId>D0JL8tR1xhA</yt:videoId>
   <yt:channelId>UCIDll3SRcbHwwcXbrwvBZNw</yt:channelId>
@@ -129,8 +238,8 @@ https://github.com/sgl-project/sgl-amd-mono/pull/227
 https://github.com/ROCm/aiter/pull/8940
 https://orcarouter.ai/blog/qwen4-35b-a3b-leak</media:description>
    <media:community>
-    <media:starRating count="14" average="5.00" min="1" max="5"/>
-    <media:statistics views="710"/>
+    <media:starRating count="17" average="5.00" min="1" max="5"/>
+    <media:statistics views="1048"/>
    </media:community>
   </media:group>
  </entry>
@@ -188,7 +297,7 @@ https://x.com/aitrackerbot/status/2126790982247022748
 https://x.com/_LuoFuli/status/2102766365190901957</media:description>
    <media:community>
     <media:starRating count="21" average="5.00" min="1" max="5"/>
-    <media:statistics views="1220"/>
+    <media:statistics views="1203"/>
    </media:community>
   </media:group>
  </entry>
@@ -230,7 +339,7 @@ Anthropic 否认训练 Claude 破坏用户工作 01:22
 https://x.com/edwinarbus/status/2126507795642187855</media:description>
    <media:community>
     <media:starRating count="14" average="5.00" min="1" max="5"/>
-    <media:statistics views="1351"/>
+    <media:statistics views="1318"/>
    </media:community>
   </media:group>
  </entry>
@@ -245,7 +354,7 @@ https://x.com/edwinarbus/status/2126507795642187855</media:description>
    <uri>https://www.youtube.com/channel/UCIDll3SRcbHwwcXbrwvBZNw</uri>
   </author>
   <published>2026-11-28T01:24:47+00:00</published>
-  <updated>2026-11-28T07:45:25+00:00</updated>
+  <updated>2026-11-30T23:37:57+00:00</updated>
   <media:group>
    <media:title>pi 提交新 PR 拟接入 Google AI Ultra 订阅【AI 早报 2026-11-28】</media:title>
    <media:content url="https://www.youtube.com/v/EUVF-r8IjfY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -301,7 +410,7 @@ https://x.com/_mohansolo/status/2126103908347236760
 元宝 AI 个人助手小元开启限量招募，可问卷报名体验 02:54</media:description>
    <media:community>
     <media:starRating count="21" average="5.00" min="1" max="5"/>
-    <media:statistics views="1698"/>
+    <media:statistics views="1707"/>
    </media:community>
   </media:group>
  </entry>
@@ -356,7 +465,7 @@ https://www.wsj.com/tech/nvidia-tells-partners-to-pause-shipments-to-southeast-a
 https://www.ft.com/content/7838a715-07d4-4605-aa60-21f5af2b2370?accessToken=zwAAAaKuNQQ-lc82jEUmoM5JUdOoR_A5rypRr894OKcVB9RGBdOqYCH1rysjcM8_V3g53u1A9NOvn7-PtUiQ488yW5PWvC5N09OZQc9GiKyhHdO5lhOroTBLn9OMFcQdt82IlAE.MEUCIAPJOFlcs0Bojv5ln7BmjmdLTj5dPHWXAdsn-FuOch_SAiEA5Eu4HIM2_h5rJDnldWxSlTi5axDZdg9vO7b_UplS1Nk&amp;segmentId=7d4bcc2e-e664-92ba-62e3-5590579f1902&amp;syn-25a6b1a6=1</media:description>
    <media:community>
     <media:starRating count="15" average="5.00" min="1" max="5"/>
-    <media:statistics views="1125"/>
+    <media:statistics views="1129"/>
    </media:community>
   </media:group>
  </entry>
@@ -431,7 +540,7 @@ https://x.com/sama/status/2125638790593274259
 https://openai.com/de-DE/form/private-intelligence-interest/</media:description>
    <media:community>
     <media:starRating count="25" average="5.00" min="1" max="5"/>
-    <media:statistics views="1524"/>
+    <media:statistics views="1526"/>
    </media:community>
   </media:group>
  </entry>
@@ -556,7 +665,7 @@ https://x.com/theo/status/2125332390239494211
 https://github.com/pingdotgg/t3code/pull/15028</media:description>
    <media:community>
     <media:starRating count="23" average="5.00" min="1" max="5"/>
-    <media:statistics views="1685"/>
+    <media:statistics views="1700"/>
    </media:community>
   </media:group>
  </entry>
@@ -658,7 +767,7 @@ https://openai.com/openworks
 https://x.com/OpenAI/status/2124922133545714160</media:description>
    <media:community>
     <media:starRating count="22" average="5.00" min="1" max="5"/>
-    <media:statistics views="2020"/>
+    <media:statistics views="2023"/>
    </media:community>
   </media:group>
  </entry>
@@ -766,7 +875,7 @@ https://appleinsider.com/articles/26/11/20/apple-supplier-tsmc-cuts-off-china-ch
 https://mp.weixin.qq.com/s/LHZxKjzVkEpnsCDcNlaMXw</media:description>
    <media:community>
     <media:starRating count="17" average="5.00" min="1" max="5"/>
-    <media:statistics views="1590"/>
+    <media:statistics views="1594"/>
    </media:community>
   </media:group>
  </entry>
@@ -873,7 +982,7 @@ Gemini 订阅换 harness？谷歌成员回应 04:57
 https://x.com/OfficialLoganK/status/2123657759896007035</media:description>
    <media:community>
     <media:starRating count="21" average="5.00" min="1" max="5"/>
-    <media:statistics views="1280"/>
+    <media:statistics views="1282"/>
    </media:community>
   </media:group>
  </entry>
@@ -976,7 +1085,7 @@ https://x.com/thdxr/status/2123216909931864355
 https://x.com/opencode/status/2123214984389771684</media:description>
    <media:community>
     <media:starRating count="23" average="5.00" min="1" max="5"/>
-    <media:statistics views="1777"/>
+    <media:statistics views="1785"/>
    </media:community>
   </media:group>
  </entry>
@@ -1093,7 +1202,7 @@ Nginx 发布安全更新，修复 10 处漏洞 05:45
 https://nginx.org/en/security_advisories.html</media:description>
    <media:community>
     <media:starRating count="20" average="5.00" min="1" max="5"/>
-    <media:statistics views="2064"/>
+    <media:statistics views="2065"/>
    </media:community>
   </media:group>
  </entry>
@@ -1218,119 +1327,6 @@ https://x.com/thsottiaux/status/2122816458711548126</media:description>
    <media:community>
     <media:starRating count="22" average="5.00" min="1" max="5"/>
     <media:statistics views="1893"/>
-   </media:community>
-  </media:group>
- </entry>
- <entry>
-  <id>yt:video:67rZTbZnFqM</id>
-  <yt:videoId>67rZTbZnFqM</yt:videoId>
-  <yt:channelId>UCIDll3SRcbHwwcXbrwvBZNw</yt:channelId>
-  <title>阿里巴巴发布 Qwen4-Max：官方称成本降 58%【AI 早报 2026-11-17】</title>
-  <link rel="alternate" href="https://www.youtube.com/watch?v=67rZTbZnFqM"/>
-  <author>
-   <name>橘鸦Juya</name>
-   <uri>https://www.youtube.com/channel/UCIDll3SRcbHwwcXbrwvBZNw</uri>
-  </author>
-  <published>2026-11-17T01:15:01+00:00</published>
-  <updated>2026-11-19T21:51:00+00:00</updated>
-  <media:group>
-   <media:title>阿里巴巴发布 Qwen4-Max：官方称成本降 58%【AI 早报 2026-11-17】</media:title>
-   <media:content url="https://www.youtube.com/v/67rZTbZnFqM?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
-   <media:thumbnail url="https://i3.ytimg.com/vi/67rZTbZnFqM/hqdefault.jpg" width="480" height="360"/>
-   <media:description>Intro 00:00
-
-阿里巴巴发布 Qwen4-Max：官方称成本降 58% 00:08
-https://qwen.ai/blog?id=qwen4-max
-https://x.com/Alibaba_Qwen/status/2122148127520289151
-https://mp.weixin.qq.com/s/Osjnqqa62HLFl3JoseUt8A
-https://mp.weixin.qq.com/s/pJUt0xwD6H-WMyzd8TjZaQ
-https://x.com/Alibaba_Qwen/status/2122148131982946642
-https://www.qwencloud.com/models/qwen4-max
-
-腾讯混元推出 Hy4 flash，官方称迄今最高性价比 00:35
-https://hunyuan.tencent.com/research/100145?langVersion=zh
-
-Antigravity 上下文窗口翻倍，压缩次数大减 00:50
-https://x.com/_mohansolo/status/2122119826575646918
-
-OpenAI 启动嵌入式评估，引入外部机构审查安全 01:04
-https://openai.com/index/our-first-phase-of-embedded-assessments
-https://x.com/OpenAI/status/2122359930628063248
-
-字节跳动 Seedance 2.5 4K API 全面开放 01:19
-https://mp.weixin.qq.com/s/c6pWJXD6YXf8lcwLdNu5zA
-https://ark.volcengine.com/ark/gallery
-
-上海AI实验室开源书生-S2.1 Flash 01:26
-https://internlm.github.io/Sage-S2.1-Flash/
-https://huggingface.co/internlm/Sage-S2.1-Flash
-https://mp.weixin.qq.com/s?new=1&amp;signature=ec-wFHN-shHuBpgo%2AbmIN28uslUvM-VvB0mKs2Vrg%2AudJ52tU%2Aeb29LZhK4LZYkhxeKomBNoaoHQySNHdGwarTzWxOaUafDcVVfyul4Kw9NyD-hyA7-3cSl1SV35Hddg&amp;src=11&amp;timestamp=1794872152&amp;ver=7093
-
-Tibo：Codex 容量报错或已修复 01:39
-https://x.com/thsottiaux/status/2122206990101536852
-
-Claude Code 适配 iPhone Duo 模拟器 01:49
-https://code.claude.com/docs/en/desktop-ios-simulator
-https://x.com/ClaudeDevs/status/2122439098740674839
-
-Perplexity Monitor API 现已开放 02:03
-https://x.com/perplexitydevs/status/2122408441042149853
-https://pplx.ai/monitor-api
-
-Google Ultra 5X 土区涨价 用户称涨 2.4 倍 02:17
-https://x.com/leo114119/status/2122286744263589971
-
-DeepSeek 被曝算力不足限流，App 网页版受限 02:35
-
-ChatGPT for Healthcare 宣布升级 02:47
-https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare/
-https://openai.com/index/advancing-computer-use-for-healthcare-teams/
-https://github.com/cvs-health/cua-agent-kit
-
-Gemini Notebook 可把笔记资料变成网站 03:00
-https://blog.google/innovation-and-ai/products/gemini-notebook/interactive-sites/
-https://x.com/Gemini_Notebook/status/2122436141282660596
-
-Google 为 Gemini 应用推出 66 种地区语音 03:10
-https://blog.google/innovation-and-ai/products/gemini-app/regional-voices/
-
-Hugging Face 携手 OpenRouter 03:24
-https://huggingface.co/blog/openrouter
-https://openrouter.ai/blog/announcements/hugging-face-inference-providers/
-
-豆包工作独家上线工作台，首批覆盖 21 个专业场景 03:36
-https://mp.weixin.qq.com/s?new=1&amp;signature=xV6XWmvavYCVevcDnXEOOrZytw61tNTNWlqNFkWlUhtBnP7mF4pwWJQ-aOKOey9T%2Aw0UmpmPRhy5h8Zf2OOaay9G09JrzT7HkgUDmqDPiJaH%2AqsVqMmPHaMCd-HmrRwD&amp;src=11&amp;timestamp=1794805510&amp;ver=7091
-
-Claude Code 团队发文详解 AI 编程验证方法 03:45
-https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/
-
-Google 称首次发现攻击者让 AI 全自动利用漏洞 04:01
-https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold
-
-OpenAI 将科学家免费访问计划扩至最多 20 万人 04:16
-https://openai.com/index/expanding-chatgpt-for-academic-researchers
-
-OpenAI 免费开放 CSAM 图像检测分类器 04:29
-https://openai.com/index/strengthening-online-child-safety
-https://deploymentsafety.openai.com/csam-image-classifier
-https://x.com/OpenAINewsroom/status/2122375519853559954
-
-加州总检察长起诉 OpenAI，指控测试失控危害公众 04:45
-https://www.theverge.com/ai-artificial-intelligence/1034815/california-openai-hugging-face-lawsuit
-
-World Labs 并入 AMD，李飞飞出任首席科学家 04:54
-https://ir.amd.com/news-events/press-releases/detail/1306/amd-completes-acquisition-of-world-labs
-https://x.com/AMD/status/2122372612320092239
-https://x.com/drfeifei/status/2122375532163866756
-
-IMF：全球经济过度依赖 AI，循环融资超 1 万亿美元 05:06
-https://www.cnbc.com/2026/11/16/imf-georgieva-warning-ai-circular-financing.html
-
-传美国将指定 AI National Champions 05:19
-https://www.wsj.com/tech/ai/trump-administration-to-name-nvidia-among-ai-national-champions-c9284344</media:description>
-   <media:community>
-    <media:starRating count="27" average="5.00" min="1" max="5"/>
-    <media:statistics views="2251"/>
    </media:community>
   </media:group>
  </entry>

@@ -107,17 +107,6 @@
       "name": "Dan Shipper",
       "source": "x",
       "tweets": {
-        "id:2126397711033438535": {
-          "createdAt": "2026-11-27T19:28:15.000Z",
-          "id": "2126397711033438535",
-          "isQuote": false,
-          "likes": 114,
-          "quotedTweetId": null,
-          "replies": 34,
-          "retweets": 15,
-          "text": "if you like me have looked at the exponential increase in AI capabilities you see in graphs with awe, fear, and foreboding\n\nI wrote about why they’re an effective way to measure AI capabilities in a lab. And why they’re nonsense when used to predict the future of human work: https://t.co/DTnGiO0SZs",
-          "url": "https://x.com/danshipper/status/2126397711033438535"
-        },
         "id:2126858909289947276": {
           "createdAt": "2026-11-29T02:00:53.000Z",
           "id": "2126858909289947276",
@@ -233,17 +222,6 @@
       "name": "Aaron Levie",
       "source": "x",
       "tweets": {
-        "id:2126389098227376238": {
-          "createdAt": "2026-11-27T18:54:02.000Z",
-          "id": "2126389098227376238",
-          "isQuote": true,
-          "likes": 232,
-          "quotedTweetId": "2126069220504981935",
-          "replies": 92,
-          "retweets": 16,
-          "text": "This is the diffusion challenge and opportunity in a nutshell. Most people will probably get stuck with the use-cases that initially wowed them with AI, and have little incentive to move onto the next thing that will unlock another level of productivity.\n\nEven a large number of organizations can get stuck by being “satisfied” with AI gains, well before having full blown agents that can do any amount of work in the background or agent swarms that can take on complex, ambiguous problems.\n\nMuch of this comes down to the technical complexity of implementing the architectures around this. Despite lots of effort to simplify the UXes, there’s still a lot of system work, data pipelines, MCPs, and security that needs to be worked through to get the most out of agents. But even when you’re done with that, you still need to redesign your workflow or process overall to get the full benefits from agents.\n\nThis is why there’s so much opportunity to be an organization that figures this out early. It’s also why there’s going to be massive services and FDE opportunities right now as well, since most companies can’t do this on their own.",
-          "url": "https://x.com/levie/status/2126389098227376238"
-        },
         "id:2126799282208710821": {
           "createdAt": "2026-11-28T22:03:57.000Z",
           "id": "2126799282208710821",
@@ -285,17 +263,6 @@
       "name": "Matt Turck",
       "source": "x",
       "tweets": {
-        "id:2126477464947892367": {
-          "createdAt": "2026-11-28T00:45:10.000Z",
-          "id": "2126477464947892367",
-          "isQuote": false,
-          "likes": 35,
-          "quotedTweetId": null,
-          "replies": 15,
-          "retweets": 3,
-          "text": "It’s really quite obvious why agents will accelerate the economy. \n\nThanksgiving, without agents: food coma, watch Netflix, some work, too tired \n\nThanksgiving, with agents:  that, plus email a bunch of electricians for that long overdue home project, plus Black Friday shopping, plus, plus, plus \n\nMultiply by millions of others doing the same, the economic impact is gigantic.",
-          "url": "https://x.com/mattturck/status/2126477464947892367"
-        },
         "id:2126711130697703808": {
           "createdAt": "2026-11-28T16:13:40.000Z",
           "id": "2126711130697703808",
@@ -326,28 +293,6 @@
       "name": "Nikunj Kothari",
       "source": "x",
       "tweets": {
-        "id:2126326428522442812": {
-          "createdAt": "2026-11-27T14:45:00.000Z",
-          "id": "2126326428522442812",
-          "isQuote": false,
-          "likes": 711,
-          "quotedTweetId": null,
-          "replies": 73,
-          "retweets": 50,
-          "text": "The greatest tragedy right now in Silicon Valley that NO one wants to talk about is how some startups are \"reselling\" compute and calling it revenue.. not inference, just straight up selling compute to other companies. And, no their primary business is NOT selling compute. \n\nIn this era, where everyone wants to show high \"annualized run rate\" growth as that's the story that gets marked up, companies are now being even more creative in how to lump \"revenue\" into a month.\n\nIt started with GMV-like revenue with low margins, then inference at negative gross margins and now straight up reselling compute. All lumped into a tidy \"ARR\". \n\nNaive investors will lap it up since it allows them to pass deals through IC, and seed investors will celebrate their markups - but zero shot this ends well.",
-          "url": "https://x.com/nikunj/status/2126326428522442812"
-        },
-        "id:2126422715905311210": {
-          "createdAt": "2026-11-27T21:07:37.000Z",
-          "id": "2126422715905311210",
-          "isQuote": false,
-          "likes": 17,
-          "quotedTweetId": null,
-          "replies": 0,
-          "retweets": 1,
-          "text": "If I was a journalist posting revenue numbers from “hot” startups, this is the number one question I’d ask. \n\nBut then I won’t have a job anymore since no one is a) incentivized to give this to me and b) ever want to talk to me again 😂\n\nMy DMs are on fire regardless! https://t.co/tHa9KqaGT4",
-          "url": "https://x.com/nikunj/status/2126422715905311210"
-        },
         "id:2126703532082639356": {
           "createdAt": "2026-11-28T15:43:28.000Z",
           "id": "2126703532082639356",
@@ -411,39 +356,6 @@
       "name": "Peter Yang",
       "source": "x",
       "tweets": {
-        "id:2126355734720135215": {
-          "createdAt": "2026-11-27T16:41:27.000Z",
-          "id": "2126355734720135215",
-          "isQuote": false,
-          "likes": 6,
-          "quotedTweetId": null,
-          "replies": 0,
-          "retweets": 0,
-          "text": "Also, I still have a few Claude Max ($100 value) codes left for my newsletter's annual subscription, plus $600+ in codes for other top AI tools like Granola, Lovable, and more.\n\nSubscribe here to support my writing: https://t.co/aK8JeKZXgV https://t.co/uK7SHbK1VA",
-          "url": "https://x.com/petergyang/status/2126355734720135215"
-        },
-        "id:2126483723759882600": {
-          "createdAt": "2026-11-28T01:10:02.000Z",
-          "id": "2126483723759882600",
-          "isQuote": false,
-          "likes": 62,
-          "quotedTweetId": null,
-          "replies": 22,
-          "retweets": 1,
-          "text": "GTA 6: Lucia is a much better character than Jason. Jason is boring as hell and feels like he was meant to be a player avatar.",
-          "url": "https://x.com/petergyang/status/2126483723759882600"
-        },
-        "id:2126494096793760032": {
-          "createdAt": "2026-11-28T01:51:15.000Z",
-          "id": "2126494096793760032",
-          "isQuote": false,
-          "likes": 45,
-          "quotedTweetId": null,
-          "replies": 11,
-          "retweets": 0,
-          "text": "I have to confess that instead of turkey we had wagyu hotpot for Thanksgiving. It was delicious.\n\n(eating the leftovers now)",
-          "url": "https://x.com/petergyang/status/2126494096793760032"
-        },
         "id:2126744236087468258": {
           "createdAt": "2026-11-28T18:25:13.000Z",
           "id": "2126744236087468258",
@@ -551,39 +463,6 @@
       "name": "Guillermo Rauch",
       "source": "x",
       "tweets": {
-        "id:2126416639344472142": {
-          "createdAt": "2026-11-27T20:43:28.000Z",
-          "id": "2126416639344472142",
-          "isQuote": false,
-          "likes": 140,
-          "quotedTweetId": null,
-          "replies": 5,
-          "retweets": 3,
-          "text": "I love asking agents to investigate and describe the never-seen-before simulated universe they're in. https://t.co/pLBfp8Mzxt",
-          "url": "https://x.com/rauchg/status/2126416639344472142"
-        },
-        "id:2126434620816384451": {
-          "createdAt": "2026-11-27T21:54:55.000Z",
-          "id": "2126434620816384451",
-          "isQuote": true,
-          "likes": 95,
-          "quotedTweetId": "2126432291123777876",
-          "replies": 20,
-          "retweets": 3,
-          "text": "Wow! @floraai is incredible, so this is high praise https://t.co/w31uccw3hF",
-          "url": "https://x.com/rauchg/status/2126434620816384451"
-        },
-        "id:2126503317786530105": {
-          "createdAt": "2026-11-28T02:27:54.000Z",
-          "id": "2126503317786530105",
-          "isQuote": false,
-          "likes": 259,
-          "quotedTweetId": null,
-          "replies": 20,
-          "retweets": 15,
-          "text": "Everyday is breakthrough day",
-          "url": "https://x.com/rauchg/status/2126503317786530105"
-        },
         "id:2127116788391616847": {
           "createdAt": "2026-11-29T19:05:36.000Z",
           "id": "2127116788391616847",
@@ -605,36 +484,6 @@
           "retweets": 92,
           "text": "Fascinating to watch verifiably-high-IQ people I know refuse to ① acknowledge and ② maximally leverage the supremacy of agentic superintelligence.\n\nNot that I ever put IQ on a pedestal, but it’s a reminder that many built up a self-image based on having a great “classical computer” on their shoulders.\n\nIt’s clear now that the puzzle-solving, logic-labyrinth-navigating part of the human brain which once conferred a significant premium in science & engineering skill is now commoditizing.\n\nThe leverage is elsewhere now, it hasn’t ceased to exist. If I had to summarize the metric I’d be optimizing for now, it’s one’s ability to correctly allocate tokens (capital) and to successfully distribute the value they create. To scale intelligence.",
           "url": "https://x.com/rauchg/status/2127185069630713936"
-        }
-      }
-    },
-    "ryolu_": {
-      "bio": "Designed @Cursor_ai, @NotionHQ, @Stripe, built startups. I make a world where anyone can make software. Aspiring k-pop idol.",
-      "handle": "ryolu_",
-      "name": "Ryo Lu",
-      "source": "x",
-      "tweets": {
-        "id:2126382660780167304": {
-          "createdAt": "2026-11-27T18:28:27.000Z",
-          "id": "2126382660780167304",
-          "isQuote": false,
-          "likes": 1744,
-          "quotedTweetId": null,
-          "replies": 90,
-          "retweets": 188,
-          "text": "the race is not inevitable\n\nlast year was fun.\n\nthe models weren't that good yet, so i had to care about every detail. i pushed each thing until it had my thoughts and my designs. the tool helped. i did the driving.\n\nnow the roles have flipped. we describe and watch things come back finished. we used to drive our dreams. more and more, we just watch.\n\nwe set out to make things that give us more freedom. now we're racing toward something we might not be able to control.\n\nrecursive self-improvement. intelligence building more intelligence, until we're no longer the ones who understand what's happening.\n\nthat's the end game. the point where nobody is driving.\n\nthe big labs are racing to get there first. the same system that cures a disease could design a new virus, or find every hole in the internet all at once. only the selected few with access could do anything about it.\n\nand somehow the possibility of losing everything we love becomes an argument for going faster.\n\nbecause someone else might get there first, and they might be less careful.\nbecause the company needs to survive.\nbecause too much money is already committed.\n\neveryone has a good reason to keep going toward an outcome nobody wants. so we call it inevitable. then nobody has to answer for it.\n\nbut a race is made of decisions. someone approves the budget. someone decides the next model will help build the one after it.\n\nand we practice living inside the race long before we build it at the scale of civilization.\n\nsleep becomes recovery for work. friendship becomes a network. curiosity has to become a project before we let ourselves spend time on it.\n\nwe get very rational. we start acting like the machines we're building.\n\neven our feelings have to defend themselves.\nwhy are you sad? is that useful?\n\nsometimes the feeling is how i begin to find out.\n\nthere's a line in Zhuangzi.\n大知閑閑，小知閒閒。\n\ngreat knowledge is wide and unhurried. small knowledge is busy, always measuring.\n\ni don't think you can hurry your way to the first kind.\n\ni moved to Taipei to slow down and experience life.\n\nwalking around Da'an. going into a cafe, or a cheap buffet. meeting new friends by accident, who brought me to a shisha bar. a 24-hour tea house, talking about life and the world we're in. getting closer to someone and feeling my heart beat faster...\n\nnone of it was planned. none of it would show up in a report.\n\ni don't want to become so certain about where i'm going that nothing can reach me along the way.\n\nthere's a tree in Zhuangzi too. a carpenter walks past a giant oak and calls it useless wood.\n\nthat night the tree comes to him in a dream. the fruit trees you call useful get stripped every year, it says. being of no use is how i got to grow this big.\n\nthe race looks at the world the way the carpenter looks at the tree. a night in a tea house is useless wood. so is a feeling you can't explain yet.\n\nthat's most of what i want to protect.\n\nand there's a cook. after nineteen years his knife moves fast and easy, because he follows the openings between the joints. but at a hard knot, he slows down. when it's done, he stands there holding the knife and looks around.\n\nthe people building these systems are some of the best cooks alive. this is the hardest knot anyone has come to. it's where a master slows down.\n\nwe cloned a sheep thirty years ago, and we still don't clone people.\n\nwe can slow down. change direction. decide something isn't worth building, even if it would make someone very rich.\n\na probability can help us think about a risk. it can't decide what we have the right to risk on behalf of everyone else.\n\ni want what we build to stay answerable to the people who have to live with it. most of them will never be in the room.\n\nthere are no stands in this race. whatever happens, happens to us.\n\ni'd like the people in that room to come out and sit for a while. it's harder to gamble with ordinary life once you've spent an evening in the middle of it.\n\nthe tea house is open all night.",
-          "url": "https://x.com/ryolu_/status/2126382660780167304"
-        },
-        "id:2126382726400123137": {
-          "createdAt": "2026-11-27T18:28:42.000Z",
-          "id": "2126382726400123137",
-          "isQuote": false,
-          "likes": 59,
-          "quotedTweetId": null,
-          "replies": 0,
-          "retweets": 4,
-          "text": "https://t.co/HwqaRnpRNp",
-          "url": "https://x.com/ryolu_/status/2126382726400123137"
         }
       }
     },
@@ -726,39 +575,6 @@
       "name": "Swyx",
       "source": "x",
       "tweets": {
-        "id:2126522235334832346": {
-          "createdAt": "2026-11-28T03:43:04.000Z",
-          "id": "2126522235334832346",
-          "isQuote": true,
-          "likes": 0,
-          "quotedTweetId": "2125008996583018609",
-          "replies": 1,
-          "retweets": 0,
-          "text": "https://t.co/utPSHkHtFx",
-          "url": "https://x.com/swyx/status/2126522235334832346"
-        },
-        "id:2126528882262348003": {
-          "createdAt": "2026-11-28T04:09:29.000Z",
-          "id": "2126528882262348003",
-          "isQuote": true,
-          "likes": 114,
-          "quotedTweetId": "2126458072596140248",
-          "replies": 14,
-          "retweets": 5,
-          "text": "worthwhile talk on whats going on with the neolab reinventions https://t.co/OHtWw6m1Vp https://t.co/gJ228bXl5V",
-          "url": "https://x.com/swyx/status/2126528882262348003"
-        },
-        "id:2126528949073453544": {
-          "createdAt": "2026-11-28T04:09:45.000Z",
-          "id": "2126528949073453544",
-          "isQuote": false,
-          "likes": 1,
-          "quotedTweetId": null,
-          "replies": 0,
-          "retweets": 0,
-          "text": "@michellechen https://t.co/ldgYNSN8lY",
-          "url": "https://x.com/swyx/status/2126528949073453544"
-        },
         "id:2126821295296036897": {
           "createdAt": "2026-11-28T23:31:25.000Z",
           "id": "2126821295296036897",
@@ -844,39 +660,6 @@
       "name": "Nan Yu",
       "source": "x",
       "tweets": {
-        "id:2126404412604334391": {
-          "createdAt": "2026-11-27T19:54:53.000Z",
-          "id": "2126404412604334391",
-          "isQuote": true,
-          "likes": 51,
-          "quotedTweetId": "2126342639117287880",
-          "replies": 3,
-          "retweets": 1,
-          "text": "you met me at a very chinese time in my life https://t.co/jIJdhzRmcQ",
-          "url": "https://x.com/thenanyu/status/2126404412604334391"
-        },
-        "id:2126406463803592972": {
-          "createdAt": "2026-11-27T20:03:02.000Z",
-          "id": "2126406463803592972",
-          "isQuote": true,
-          "likes": 3,
-          "quotedTweetId": "2126191866827726966",
-          "replies": 0,
-          "retweets": 0,
-          "text": "https://t.co/D30u3ko1NB https://t.co/CPVPked3GP",
-          "url": "https://x.com/thenanyu/status/2126406463803592972"
-        },
-        "id:2126468550437261706": {
-          "createdAt": "2026-11-28T00:09:44.000Z",
-          "id": "2126468550437261706",
-          "isQuote": false,
-          "likes": 33,
-          "quotedTweetId": null,
-          "replies": 5,
-          "retweets": 1,
-          "text": "I wish the larping would stop",
-          "url": "https://x.com/thenanyu/status/2126468550437261706"
-        },
         "id:2126814733441589457": {
           "createdAt": "2026-11-28T23:05:21.000Z",
           "id": "2126814733441589457",
@@ -970,39 +753,6 @@
       "name": "Thariq",
       "source": "x",
       "tweets": {
-        "id:2126386932989210714": {
-          "createdAt": "2026-11-27T18:45:25.000Z",
-          "id": "2126386932989210714",
-          "isQuote": false,
-          "likes": 4791,
-          "quotedTweetId": null,
-          "replies": 254,
-          "retweets": 196,
-          "text": "Models should be scored more like an RPG stat sheet than a leaderboard. https://t.co/dVkFqXXgNE",
-          "url": "https://x.com/trq212/status/2126386932989210714"
-        },
-        "id:2126386934918651919": {
-          "createdAt": "2026-11-27T18:45:26.000Z",
-          "id": "2126386934918651919",
-          "isQuote": false,
-          "likes": 482,
-          "quotedTweetId": null,
-          "replies": 60,
-          "retweets": 7,
-          "text": "for example I asked both Claude (left) and Codex (right) to generate images for this tweet \n\nClaude's looks better and has thought about the problem ore (+creativity, +endurance) but Codex sticks to the spirit of what I want more (+ wisdom, +alignment) https://t.co/RQVXsJ3R2O",
-          "url": "https://x.com/trq212/status/2126386934918651919"
-        },
-        "id:2126386936579600522": {
-          "createdAt": "2026-11-27T18:45:26.000Z",
-          "id": "2126386936579600522",
-          "isQuote": false,
-          "likes": 252,
-          "quotedTweetId": null,
-          "replies": 17,
-          "retweets": 3,
-          "text": "this is also a call for evals",
-          "url": "https://x.com/trq212/status/2126386936579600522"
-        },
         "id:2126714525894533192": {
           "createdAt": "2026-11-28T16:27:10.000Z",
           "id": "2126714525894533192",
