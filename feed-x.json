@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-03T09:12:21.000Z",
+  "generatedAt": "2026-12-03T22:09:37.000Z",
   "lookbackHours": 96,
   "upstream": {
     "url": "https://raw.githubusercontent.com/zarazhangrui/follow-builders/main/feed-x.json",
     "generatedAt": "2026-12-03T06:41:17.053Z",
-    "ageHours": 2.52
+    "ageHours": 15.47
   },
   "x": [
     {
@@ -95,17 +95,6 @@
           "retweets": 54,
           "text": "This is the one issue that censorship, cancellation, and AI/algorithmic manipulation remains acceptable. \n\nWoke 2.0: https://t.co/gmK7LacAbp",
           "url": "https://x.com/amasad/status/2127190298052968806"
-        },
-        {
-          "createdAt": "2026-11-29T19:44:13.000Z",
-          "id": "2127126504438214988",
-          "isQuote": false,
-          "likes": 846,
-          "quotedTweetId": null,
-          "replies": 152,
-          "retweets": 107,
-          "text": "The Paradox of AI-Accelerated Science\n\nMy current mental model for frontier AI is that these models are incredibly good at searching and recombining existing human knowledge. They can combine ideas across seemingly unrelated fields to arrive at solutions that would be exceedingly hard for humans to discover (especially given how siloed academia is today).\n\nThere’s likely tons of valuable, undiscovered knowledge latent in our collective literature. AI could be a massive accelerant for science.\n\nBut searching a conceptual space is qualitatively different from expanding it—or questioning its basic premises.\n\nI haven’t seen much evidence that LLMs are particularly good at the latter. This is the kind of discovery that often looks like divine inspiration.\n\nThere’s a potentially deleterious effect on science, however. If machines get so good at combining existing ideas that they pick all the low-hanging fruit, it might become increasingly difficult for human scientists to compete. And in the process, our capacity for fundamental discovery might slowly atrophy.\n\nIt would be ironic if an unprecedented acceleration in scientific output ends up trapping civilization in a local optimum.",
-          "url": "https://x.com/amasad/status/2127126504438214988"
         }
       ],
       "source": "x",
@@ -328,17 +317,6 @@
           "retweets": 4,
           "text": "Switched my agent swarm to Neon but hitting rate limits even on our enterprise key *sigh* https://t.co/8SrygnVCuY",
           "url": "https://x.com/garrytan/status/2127257333114036375"
-        },
-        {
-          "createdAt": "2026-11-29T13:43:40.000Z",
-          "id": "2127035767616876652",
-          "isQuote": false,
-          "likes": 374,
-          "quotedTweetId": null,
-          "replies": 82,
-          "retweets": 40,
-          "text": "You can just find planets now\n\nThe era of the gentleman scientist is here\n\nhttps://t.co/4IH34YuEqV https://t.co/5iYYA9N8RP",
-          "url": "https://x.com/garrytan/status/2127035767616876652"
         }
       ],
       "source": "x",
@@ -399,17 +377,6 @@
           "retweets": 15,
           "text": "“For real-world key sizes, the method is still dramatically slower than the methods that already exist. We tested whether it could be extended to pose a practical threat to widely-deployed security schemes—it could not.”\n\nThe Internet survives another day. https://t.co/NglagGun0i",
           "url": "https://x.com/levie/status/2127539948891050155"
-        },
-        {
-          "createdAt": "2026-11-29T19:30:20.000Z",
-          "id": "2127123010494865813",
-          "isQuote": true,
-          "likes": 435,
-          "quotedTweetId": "2126750247309426780",
-          "replies": 134,
-          "retweets": 39,
-          "text": "This post captures the applied AI opportunity quite well. Long-running agents beyond coding have a range of issues that make it very hard to just set and forget them in a general purpose way.\n\nIntegrations, upgrades, evals, context rot, human in the loop decisions, and so on all become challenges that need to be thoughtfully figured out almost every time for each use-case you have with AI. Some degree of this will be solved by the bitter lesson as AI models get better, but other parts are just endemic to non-deterministic systems.\n\nPlatforms will emerge for solving agent swarms and background agents in almost every domain of work. There will certainly be overlap architecturally between these systems, but there is a ton of domain depth and custom implementation required for each vertical. \n\nWhen it was just a basic chat system getting implemented, the change management was trivial. When it comes to reengineering a loan process or insurance claims, you have to figure out what should be agentic vs. deterministic, wiring up a variety of data platforms, evaling the models for each use-case, upgrading the system reliably as model improvements arrive, deciding the human-in-the-loop moments, and so on.\n\nThis is also why we’re going to see a ton of FDE work in the years ahead. The more complex the work is that agents can solve, the more implementation work and change management is required. Lots and lots of opportunity here even as the models get better.",
-          "url": "https://x.com/levie/status/2127123010494865813"
         }
       ],
       "source": "x",
@@ -547,17 +514,6 @@
           "retweets": 1,
           "text": "Played with a LOT of products this past week.. but none wilder than this one. \n\nThis will be the next @reatools - will spark a million side projects 👏 https://t.co/wXiVdEPl9P",
           "url": "https://x.com/nikunj/status/2127261837637148904"
-        },
-        {
-          "createdAt": "2026-11-29T14:46:20.000Z",
-          "id": "2127051541094002935",
-          "isQuote": false,
-          "likes": 36,
-          "quotedTweetId": null,
-          "replies": 3,
-          "retweets": 0,
-          "text": "Excited to have @jeff_weinstein, product extraordinaire at @stripe this Wednesday, Dec 2nd at noon for our next event! \n\nFor this session, we'll be chatting about all money.. agent payments, commerce, company formation, taxes and more. \n\nSame format as always:\n> 60 minute sessions (IRL only) in SF\n> For the first 45 mins, I get to ask the guest spicy questions about their expertise\n> For the last 15 mins, they get to ask me anything they want to learn about venture\n> All off the record, chatham house rules\n> Open to 15 guests who listen in and can ask some of their own questions\n\nRegister here if you want to join, and subscribe to the Luma for future guests: https://t.co/OHfESFHkBh sew",
-          "url": "https://x.com/nikunj/status/2127051541094002935"
         }
       ],
       "source": "x",
@@ -676,28 +632,6 @@
           "retweets": 0,
           "text": "I think the type of newsletter posts I want to read (vs get my agent to read) are really personal and vulnerable essays that create some emotional response in me.\n\nIf it's pure news/advice/tips, I rather get my agent to read it and then I can question the AI to get more details. \n\nI rarely write personal essays, but I notice that they tend to get the most email replies. Maybe I should do more.",
           "url": "https://x.com/petergyang/status/2127235086038995064"
-        },
-        {
-          "createdAt": "2026-11-29T19:55:13.000Z",
-          "id": "2127129272435548259",
-          "isQuote": true,
-          "likes": 13,
-          "quotedTweetId": "2127071479305285875",
-          "replies": 0,
-          "retweets": 0,
-          "text": "Great advice https://t.co/kJlswTfR3v",
-          "url": "https://x.com/petergyang/status/2127129272435548259"
-        },
-        {
-          "createdAt": "2026-11-29T18:14:47.000Z",
-          "id": "2127103998767579172",
-          "isQuote": false,
-          "likes": 375,
-          "quotedTweetId": null,
-          "replies": 182,
-          "retweets": 6,
-          "text": "Honestly I love the Trump accounts (and billionaires giving free money to kids) but I bet they will be alot more popular if they weren't called Trump accounts",
-          "url": "https://x.com/petergyang/status/2127103998767579172"
         }
       ],
       "source": "x",
@@ -772,17 +706,6 @@
           "retweets": 92,
           "text": "Fascinating to watch verifiably-high-IQ people I know refuse to ① acknowledge and ② maximally leverage the supremacy of agentic superintelligence.\n\nNot that I ever put IQ on a pedestal, but it’s a reminder that many built up a self-image based on having a great “classical computer” on their shoulders.\n\nIt’s clear now that the puzzle-solving, logic-labyrinth-navigating part of the human brain which once conferred a significant premium in science & engineering skill is now commoditizing.\n\nThe leverage is elsewhere now, it hasn’t ceased to exist. If I had to summarize the metric I’d be optimizing for now, it’s one’s ability to correctly allocate tokens (capital) and to successfully distribute the value they create. To scale intelligence.",
           "url": "https://x.com/rauchg/status/2127185069630713936"
-        },
-        {
-          "createdAt": "2026-11-29T19:05:36.000Z",
-          "id": "2127116788391616847",
-          "isQuote": false,
-          "likes": 972,
-          "quotedTweetId": null,
-          "replies": 55,
-          "retweets": 37,
-          "text": "The emergent creativity resulting from @uisdk has greatly surpassed my expectations. Great work by @kostyniuk00: https://t.co/SbppgWDg8y  https://t.co/HWL45yx8WB",
-          "url": "https://x.com/rauchg/status/2127116788391616847"
         }
       ],
       "source": "x",
@@ -1074,25 +997,6 @@
       "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @smol_ai\n- @cognition\n- @temporalio\n- @aidotengineer\n- @latentspacepod"
     },
     {
-      "handle": "thenanyu",
-      "name": "Nan Yu",
-      "tweets": [
-        {
-          "createdAt": "2026-11-29T17:49:42.000Z",
-          "id": "2127097685966819830",
-          "isQuote": false,
-          "likes": 20,
-          "quotedTweetId": null,
-          "replies": 9,
-          "retweets": 0,
-          "text": "Is the google banhammer problem mitigated by creating a dedicated Gmail act?",
-          "url": "https://x.com/thenanyu/status/2127097685966819830"
-        }
-      ],
-      "source": "x",
-      "bio": "codex @openai. prev @linear"
-    },
-    {
       "handle": "thsottiaux",
       "name": "Thibault Sottiaux",
       "tweets": [
@@ -1202,17 +1106,6 @@
           "retweets": 78,
           "text": "I think a similar dynamic applies to building/coding. \n\nYou can have an idea, but until you sit down to actually tease it apart and understand the tensions in that idea and how different audiences want different things, you don't really understand what you're making. https://t.co/VQp1ucgjyP",
           "url": "https://x.com/trq212/status/2127804889002566007"
-        },
-        {
-          "createdAt": "2026-11-29T19:06:39.000Z",
-          "id": "2127117052590891357",
-          "isQuote": true,
-          "likes": 5851,
-          "quotedTweetId": "2127026403514413261",
-          "replies": 146,
-          "retweets": 139,
-          "text": "videos like this but for explaining a legacy codebase https://t.co/vVXq5nWbBb",
-          "url": "https://x.com/trq212/status/2127117052590891357"
         }
       ],
       "source": "x",
@@ -1243,17 +1136,6 @@
           "retweets": 0,
           "text": "Any suggestions for cafes in SF that I can book out for a popup event (~30 ppl) on a weekend?? 🙏🏻",
           "url": "https://x.com/zarazhangrui/status/2128000475371102678"
-        },
-        {
-          "createdAt": "2026-11-29T17:21:36.000Z",
-          "id": "2127090614806393265",
-          "isQuote": false,
-          "likes": 274,
-          "quotedTweetId": null,
-          "replies": 97,
-          "retweets": 6,
-          "text": "Curious: how many people want to make talking videos but have procrastinated forever because \n\n- you’re self-conscious about how you look on camera \n- you’re worried about not having a great environment/lighting to film in\n- you think it requires professional equipment that you don’t have",
-          "url": "https://x.com/zarazhangrui/status/2127090614806393265"
         }
       ],
       "source": "x",
@@ -1261,8 +1143,8 @@
     }
   ],
   "stats": {
-    "xBuilders": 19,
-    "xTweets": 100,
-    "windowSpanHours": 88.86
+    "xBuilders": 18,
+    "xTweets": 90,
+    "windowSpanHours": 78.98
   }
 }
