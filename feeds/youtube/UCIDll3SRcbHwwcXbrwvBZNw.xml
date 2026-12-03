@@ -11,6 +11,138 @@
  </author>
  <published>2025-07-23T22:22:35+00:00</published>
  <entry>
+  <id>yt:video:upKBNp7ZdE0</id>
+  <yt:videoId>upKBNp7ZdE0</yt:videoId>
+  <yt:channelId>UCIDll3SRcbHwwcXbrwvBZNw</yt:channelId>
+  <title>OpenAI 向 ChatGPT Plus 及欧洲用户开放 Dots【AI 早报 2026-12-03】</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=upKBNp7ZdE0"/>
+  <author>
+   <name>橘鸦Juya</name>
+   <uri>https://www.youtube.com/channel/UCIDll3SRcbHwwcXbrwvBZNw</uri>
+  </author>
+  <published>2026-12-03T01:36:19+00:00</published>
+  <updated>2026-12-03T08:22:43+00:00</updated>
+  <media:group>
+   <media:title>OpenAI 向 ChatGPT Plus 及欧洲用户开放 Dots【AI 早报 2026-12-03】</media:title>
+   <media:content url="https://www.youtube.com/v/upKBNp7ZdE0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/upKBNp7ZdE0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Intro 00:00
+
+OpenAI 向 ChatGPT Plus 及欧洲用户开放 Dots 00:08
+https://openai.com/index/bringing-dots-to-more-people-in-chatgpt
+https://deploymentsafety.openai.com/expanding-dots-to-chatgpt-plus
+https://help.openai.com/en/articles/20001530-getting-started-with-your-dot
+
+谷歌将 Gemini Tasks 免费开放范围扩大至 190 个国家和地区 00:21
+https://support.google.com/gemini/answer/17094507
+https://x.com/GeminiApp/status/2128202754875441383
+
+OpenAI Codex 额度重置已完成，Tibo 预告次日再重置 00:28
+https://x.com/thsottiaux/status/2127987172976529572
+https://x.com/thsottiaux/status/2127647342405054646
+
+Google 发布 Gemini 4 Live 对话与翻译模型 00:44
+https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/
+https://x.com/Google/status/2128176096277328194
+
+智谱上线GLM-5.4 API 01:00
+https://docs.bigmodel.cn/cn/guide/start/pricing
+
+Subquadratic 发布超长上下文推理模型 SubQ Savant 01:08
+https://subq.ai/introducing-subq-savant
+
+蚂蚁百灵开源Ming-Image-0.2-Design-Layer模型 01:18
+https://modelscope.cn/models/inclusionAI/Ming-Image-0.2-Design-Layer
+https://huggingface.co/inclusionAI/Ming-Image-0.2-Design-Layer
+https://x.com/AntLingAGI/status/2128099863154044996
+
+Fish Audio 发布文字转语音模型 S3 Pro，支持 68 种语言 01:28
+https://docs.fish.audio/developer-guide/models-pricing/models/s3-pro
+https://fish.audio/blog/fish-audio-s3-pro
+
+字节跳动发布 Seedance Space 沉浸视频生成模型 01:40
+https://www.picoxr.com/cn/products/pico-space-pro
+
+ChatGPT 在美国推出电影及现场活动搜索 01:52
+https://help.openai.com/en/articles/6825453-chatgpt-release-notes
+
+Anthropic 推出 Apple Watch 版 Claude 应用 02:07
+https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch
+https://x.com/RobertJBye/status/2127960837868634450
+
+腾讯混元单日调用达 100 万亿 token，Hy4 flash 限免一个月 02:14
+https://x.com/TencentAI_News/status/2128107368093511899
+
+WorkBuddy上线中科院、知网、万方等科研Buddy应用 02:28
+https://mp.weixin.qq.com/s/Rbad--F60L-3Dgrb8Pi0AA
+
+字节跳动PICO发布旗舰MR头显PICO Space Pro 02:38
+https://www.picoxr.com/cn/products/pico-space-pro
+
+Claude Code 将大多数 1M 模型的自动压缩默认阈值调至约 400K 02:49
+https://code.claude.com/docs/en/changelog
+https://x.com/lydiahallie/status/2127937350835806672
+
+阶跃星辰推出 Step 5 福利：实名认证领 200M 体验额度 02:58
+https://mp.weixin.qq.com/s/bvZtSrpJrtP1VX3Zwhp4Lg
+
+阿里旗下 Qoder 发布 QBot 03:11
+https://forum.qoder.com/t/introducing-qbot-a-24-7-ai-team-that-completes-tasks-on-its-own/14445
+
+OpenAI 与 SpaceX 达成新协议，GPT-6 留在 Grok Build 03:23
+https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/
+https://x.com/build/status/2128274521883054094
+
+OpenClaw 更新加入 Google AI Ultra 订阅登录方式 03:29
+https://docs.openclaw.ai/providers/google-ai-ultra-plan
+
+AWS 开放 Claude Managed Agents 公开预览 03:42
+https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock
+https://platform.claude.com/docs/en/build-with-claude/claude-in-amazon-bedrock
+https://x.com/ClaudeDevs/status/2128168045449548261
+
+Anthropic 公布内部 Claude 模型构造的不变子空间问题反例 03:51
+https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces
+
+Jeff Dean 宣布 Discovery Loop 完成 12 亿美元种子轮融资 04:06
+https://www.discoveryloop.com/blog/our-seed-round/
+https://x.com/JeffDean/status/2128148742809497633
+
+OpenAI 与 Salesforce 扩大合作推出 ChatGPTforce 04:18
+https://openai.com/index/expanding-our-salesforce-partnership
+https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/
+
+AWS 与 Anthropic 扩大合作，Claude 首次进驻企业数据中心 04:32
+https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories
+https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents
+
+韩国政府 12 月 15 日推出免费「全民 AI」服务 04:41
+https://newsis.com/view/NISX20261201_0003890569
+
+Google DeepMind 成员称 Gemini 新动作不在 12 月 2 日推出 04:56
+https://x.com/patloeber/status/2128148056843469251
+https://x.com/osanseviero/status/2128152125360197714
+https://x.com/OfficialLoganK/status/2123657759896007035
+
+传 Claude Opus 5.6 与 Sonnet 5.6 测试结束，临近发布 05:09
+https://x.com/TokenGremlin/status/2128084881066340855
+
+Grok Imagine 据称获得升级，用户分享视频示例 05:19
+https://x.com/tetsuoai/status/2128049009701044492
+
+Anthropic 团队成员 Ado 启动 Advent of Claude 05:31
+https://x.com/adocomplete/status/2127494546796003784
+https://x.com/adocomplete/status/2128204195820175467
+
+韩国男子因不满 Claude 回答扬言炸毁 Anthropic 总部 05:43
+https://www.yna.co.kr/view/AKR20261202125700060</media:description>
+   <media:community>
+    <media:starRating count="13" average="5.00" min="1" max="5"/>
+    <media:statistics views="682"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
   <id>yt:video:Jg0X7QUwRK8</id>
   <yt:videoId>Jg0X7QUwRK8</yt:videoId>
   <yt:channelId>UCIDll3SRcbHwwcXbrwvBZNw</yt:channelId>
@@ -21,7 +153,7 @@
    <uri>https://www.youtube.com/channel/UCIDll3SRcbHwwcXbrwvBZNw</uri>
   </author>
   <published>2026-12-02T01:47:20+00:00</published>
-  <updated>2026-12-02T07:37:47+00:00</updated>
+  <updated>2026-12-03T01:32:48+00:00</updated>
   <media:group>
    <media:title>Amazon 发布其首款自研开放权重模型 Ergo【AI 早报 2026-12-02】</media:title>
    <media:content url="https://www.youtube.com/v/Jg0X7QUwRK8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -114,8 +246,8 @@ OpenAI 要求研究人员停止用 AI 破解加密，称突破可能熔毁互联
 https://x.com/kimmonismus/status/2127670344068542592
 https://theinformation.com/articles/openai-tells-researchers-steer-clear-cryptography-breaking-math</media:description>
    <media:community>
-    <media:starRating count="16" average="5.00" min="1" max="5"/>
-    <media:statistics views="957"/>
+    <media:starRating count="18" average="5.00" min="1" max="5"/>
+    <media:statistics views="1024"/>
    </media:community>
   </media:group>
  </entry>
@@ -239,7 +371,7 @@ https://github.com/ROCm/aiter/pull/8940
 https://orcarouter.ai/blog/qwen4-35b-a3b-leak</media:description>
    <media:community>
     <media:starRating count="17" average="5.00" min="1" max="5"/>
-    <media:statistics views="1105"/>
+    <media:statistics views="1107"/>
    </media:community>
   </media:group>
  </entry>
@@ -297,7 +429,7 @@ https://x.com/aitrackerbot/status/2126790982247022748
 https://x.com/_LuoFuli/status/2102766365190901957</media:description>
    <media:community>
     <media:starRating count="21" average="5.00" min="1" max="5"/>
-    <media:statistics views="1225"/>
+    <media:statistics views="1236"/>
    </media:community>
   </media:group>
  </entry>
@@ -312,7 +444,7 @@ https://x.com/_LuoFuli/status/2102766365190901957</media:description>
    <uri>https://www.youtube.com/channel/UCIDll3SRcbHwwcXbrwvBZNw</uri>
   </author>
   <published>2026-11-29T00:57:49+00:00</published>
-  <updated>2026-11-30T00:49:30+00:00</updated>
+  <updated>2026-12-01T22:57:20+00:00</updated>
   <media:group>
    <media:title>MiniMax 称内部模型等价重构知名闭源软件大部分功能【AI 早报 2026-11-29】</media:title>
    <media:content url="https://www.youtube.com/v/UfQixSbdmPc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -339,7 +471,7 @@ Anthropic 否认训练 Claude 破坏用户工作 01:22
 https://x.com/edwinarbus/status/2126507795642187855</media:description>
    <media:community>
     <media:starRating count="14" average="5.00" min="1" max="5"/>
-    <media:statistics views="1321"/>
+    <media:statistics views="1326"/>
    </media:community>
   </media:group>
  </entry>
@@ -410,7 +542,7 @@ https://x.com/_mohansolo/status/2126103908347236760
 元宝 AI 个人助手小元开启限量招募，可问卷报名体验 02:54</media:description>
    <media:community>
     <media:starRating count="21" average="5.00" min="1" max="5"/>
-    <media:statistics views="1708"/>
+    <media:statistics views="1712"/>
    </media:community>
   </media:group>
  </entry>
@@ -465,7 +597,7 @@ https://www.wsj.com/tech/nvidia-tells-partners-to-pause-shipments-to-southeast-a
 https://www.ft.com/content/7838a715-07d4-4605-aa60-21f5af2b2370?accessToken=zwAAAaKuNQQ-lc82jEUmoM5JUdOoR_A5rypRr894OKcVB9RGBdOqYCH1rysjcM8_V3g53u1A9NOvn7-PtUiQ488yW5PWvC5N09OZQc9GiKyhHdO5lhOroTBLn9OMFcQdt82IlAE.MEUCIAPJOFlcs0Bojv5ln7BmjmdLTj5dPHWXAdsn-FuOch_SAiEA5Eu4HIM2_h5rJDnldWxSlTi5axDZdg9vO7b_UplS1Nk&amp;segmentId=7d4bcc2e-e664-92ba-62e3-5590579f1902&amp;syn-25a6b1a6=1</media:description>
    <media:community>
     <media:starRating count="15" average="5.00" min="1" max="5"/>
-    <media:statistics views="1134"/>
+    <media:statistics views="1136"/>
    </media:community>
   </media:group>
  </entry>
@@ -540,7 +672,7 @@ https://x.com/sama/status/2125638790593274259
 https://openai.com/de-DE/form/private-intelligence-interest/</media:description>
    <media:community>
     <media:starRating count="25" average="5.00" min="1" max="5"/>
-    <media:statistics views="1527"/>
+    <media:statistics views="1528"/>
    </media:community>
   </media:group>
  </entry>
@@ -665,7 +797,7 @@ https://x.com/theo/status/2125332390239494211
 https://github.com/pingdotgg/t3code/pull/15028</media:description>
    <media:community>
     <media:starRating count="23" average="5.00" min="1" max="5"/>
-    <media:statistics views="1734"/>
+    <media:statistics views="1749"/>
    </media:community>
   </media:group>
  </entry>
@@ -767,7 +899,7 @@ https://openai.com/openworks
 https://x.com/OpenAI/status/2124922133545714160</media:description>
    <media:community>
     <media:starRating count="22" average="5.00" min="1" max="5"/>
-    <media:statistics views="2023"/>
+    <media:statistics views="2026"/>
    </media:community>
   </media:group>
  </entry>
@@ -1085,7 +1217,7 @@ https://x.com/thdxr/status/2123216909931864355
 https://x.com/opencode/status/2123214984389771684</media:description>
    <media:community>
     <media:starRating count="23" average="5.00" min="1" max="5"/>
-    <media:statistics views="1789"/>
+    <media:statistics views="1792"/>
    </media:community>
   </media:group>
  </entry>
@@ -1202,131 +1334,7 @@ Nginx 发布安全更新，修复 10 处漏洞 05:45
 https://nginx.org/en/security_advisories.html</media:description>
    <media:community>
     <media:starRating count="20" average="5.00" min="1" max="5"/>
-    <media:statistics views="2065"/>
-   </media:community>
-  </media:group>
- </entry>
- <entry>
-  <id>yt:video:yFGyelcqMr4</id>
-  <yt:videoId>yFGyelcqMr4</yt:videoId>
-  <yt:channelId>UCIDll3SRcbHwwcXbrwvBZNw</yt:channelId>
-  <title>OpenAI 发布 GPT-6.2 Astra 与 Sol，分别面向复杂任务和日常工作【AI 早报 2026-11-18】</title>
-  <link rel="alternate" href="https://www.youtube.com/watch?v=yFGyelcqMr4"/>
-  <author>
-   <name>橘鸦Juya</name>
-   <uri>https://www.youtube.com/channel/UCIDll3SRcbHwwcXbrwvBZNw</uri>
-  </author>
-  <published>2026-11-18T02:25:35+00:00</published>
-  <updated>2026-11-20T22:03:03+00:00</updated>
-  <media:group>
-   <media:title>OpenAI 发布 GPT-6.2 Astra 与 Sol，分别面向复杂任务和日常工作【AI 早报 2026-11-18】</media:title>
-   <media:content url="https://www.youtube.com/v/yFGyelcqMr4?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
-   <media:thumbnail url="https://i2.ytimg.com/vi/yFGyelcqMr4/hqdefault.jpg" width="480" height="360"/>
-   <media:description>Intro 00:00
-
-OpenAI 发布 GPT-6.2 Astra 与 Sol，分别面向复杂任务和日常工作 00:08
-https://openai.com/index/introducing-gpt-6-2-astra-sol/
-
-微软在 Ignite 上公布七款新模型 00:31
-https://microsoft.ai/news/microsoft-ignite-2026-mai-keynote/
-https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/
-https://microsoft.ai/news/introducing-mai-cyber-2-flash/
-
-Gemini Tasks 在美日韩加澳印六国免费开放 00:57
-https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/
-https://x.com/GeminiApp/status/2122737922600485207
-
-Antigravity 重置所有模型配额，Carbon 首词元响应提速 01:06
-https://x.com/_mohansolo/status/2122836883877347836
-https://x.com/_mohansolo/status/2122821676249625014
-
-OpenCode Go GLM 5.3 额度升至 200 美元 01:17
-https://x.com/opencode/status/2122763721923559595
-
-可灵 AI 发布 Kling Image 4.0 01:30
-https://mp.weixin.qq.com/s/p3_DIBRUUgmxShjD5Wp27w
-
-商汤正式开源 SenseNova-Loop-9B 01:42
-https://github.com/OpenSenseNova/SenseNova-Loop
-https://huggingface.co/sensenova/SenseNova-Loop-9B
-
-Google AI Studio 更新 Android 应用开发功能 01:54
-https://x.com/GoogleAIStudio/status/2122752241887068565
-
-Google AI Studio Build 支持自定义域名 02:06
-https://aistudio.google.com/docs/aistudio-custom-domains
-https://x.com/GoogleAIStudio/status/2122817812200555003
-
-Google DeepMind 推出机器人插件 02:19
-https://x.com/GoogleDeepMind/status/2122767528933925363
-https://goo.gle/4eHJVez
-
-Claude Code 实验性 Code Mode 上线 02:29
-http://code.claude.com/docs/en/code-mode
-https://x.com/ClaudeDevs/status/2122801681939234950
-
-Claude Platform 上线关联计费测试版 02:43
-https://claude.com/blog/linked-billing-on-claude-platform
-https://x.com/ClaudeDevs/status/2122751844455956760
-
-Cognition 推出 Devin Bots 02:53
-https://x.com/cognition/status/2122737511684587551
-
-Perplexity 推出 45+ 模型统一 API 03:01
-https://www.perplexity.ai/hub/blog/orchestrator-one-api-for-reliable-inference
-
-OpenAI 发布新版法律 Astra，称多项基准领先 03:09
-https://openai.com/zh-Hans-CN/index/astra-law-6-2/
-
-OpenAI 推出 ChatGPT for Sales 03:23
-https://openai.com/index/introducing-chatgpt-for-sales
-https://x.com/ChatGPT/status/2122818162995634504
-
-Google AI Mode 推出不留痕的私密对话功能 03:31
-https://blog.google/products-and-platforms/products/search/temporary-threads-ai-mode/
-
-Google Vids 虚拟形象功能向个人账号免费开放 03:41
-https://blog.google/products-and-platforms/products/workspace/vids-personal-avatars-no-cost/
-
-Isomorphic Labs 完成 50 亿美元 C 轮融资 03:48
-https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round
-
-美国披露对 Megaspeed 出口管制调查进展 03:58
-https://commerce.gov/news/press-releases/2026/11/joint-statement-department-commerce-and-department-justice-megaspeed
-
-报道称 SEC 正调查 NVIDIA 披露是否误导投资者 04:10
-https://www.wsj.com/business/sec-is-probing-nvidia-amid-departure-of-ceo-jensen-huang-ee7643f8
-
-NVIDIA 董事会成立国家安全与出口管制监督委员会 04:21
-https://nvidianews.nvidia.com/news/nvidia-board-of-directors-establishes-national-security-and-export-control-oversight-committee
-
-黄仁勋称愿回归，英伟达董事长称无意让其复任 04:31
-https://x.com/JensenHuang/status/2122726005219737649
-https://www.axios.com/2026/11/17/nvidia-earnings-jensen-huang-colette-kress
-https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition
-
-OpenAI 向北约等开放安全工具 Daybreak 04:44
-https://openai.com/index/strengthening-nato-allied-cyber-defences-ai
-
-OpenAI 加强对 GPT-6.2 未公开推理内容的保护 04:51
-https://deploymentsafety.openai.com/gpt-6-2-astra-sol
-
-Anthropic 收紧漏洞披露，高危期限缩至 30 天 05:07
-https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines
-
-微软联合超 40 家组织制定 AI 透明度、安全开放标准 05:25
-https://news.microsoft.com/source/2026/11/17/microsoft-and-organizations-across-industries-launch-ai-transparency-initiative-to-strengthen-enterprise-trust-in-ai-models-and-agents/
-https://x.com/Microsoft/status/2122760748849914041
-
-dot 将拥有独立邮箱，OpenAI 员工称已开始测试 05:39
-https://x.com/_samirism/status/2122481776547516446
-
-GPT-6.2 新模型引来差评，Altman 与 Tibo 回应 05:56
-https://x.com/sama/status/2122798042734633452
-https://x.com/thsottiaux/status/2122816458711548126</media:description>
-   <media:community>
-    <media:starRating count="22" average="5.00" min="1" max="5"/>
-    <media:statistics views="1893"/>
+    <media:statistics views="2066"/>
    </media:community>
   </media:group>
  </entry>
