@@ -11,6 +11,137 @@
  </author>
  <published>2025-07-23T22:22:35+00:00</published>
  <entry>
+  <id>yt:video:B1moil8tZFs</id>
+  <yt:videoId>B1moil8tZFs</yt:videoId>
+  <yt:channelId>UCIDll3SRcbHwwcXbrwvBZNw</yt:channelId>
+  <title>MiniMax 发布旗舰模型 M4：2.74T 参数【AI 早报 2026-12-04】</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=B1moil8tZFs"/>
+  <author>
+   <name>橘鸦Juya</name>
+   <uri>https://www.youtube.com/channel/UCIDll3SRcbHwwcXbrwvBZNw</uri>
+  </author>
+  <published>2026-12-04T01:40:26+00:00</published>
+  <updated>2026-12-04T09:42:42+00:00</updated>
+  <media:group>
+   <media:title>MiniMax 发布旗舰模型 M4：2.74T 参数【AI 早报 2026-12-04】</media:title>
+   <media:content url="https://www.youtube.com/v/B1moil8tZFs?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/B1moil8tZFs/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Intro 00:00
+
+MiniMax 发布旗舰模型 M4：2.74T 参数 00:08
+https://mp.weixin.qq.com/s/W7QO62j4ltKKipv5VIgD9w
+https://github.com/MiniMax-AI/MiniMax-M4
+
+Google Antigravity 向香港和澳门开放 00:36
+https://antigravity.google/docs/faq
+
+TRAE 独家上线匿名模型 Kuka-T，全部用户限免两周 00:43
+https://mp.weixin.qq.com/s/ulzv3V4s3beInUaRj1eZ_A
+
+抖音开放平台提供实验性 CLI，支持 Agent 授权调用创作与账号能力 00:54
+https://lf3-cdn-tos.draftstatic.com/obj/ies-hotsoon-draft/microapp/86028a46-aa98-44d8-96eb-7b6add11cbe9.html
+https://lf-aihub.douyinpic.com/obj/developer/douyin-open-cli/douyin-open-cli-installation-guide.md
+https://lf-aihub.douyinpic.com/obj/developer/douyin-open-cli/douyin-open-cli-0.0.39-linux-amd64.tar.gz
+https://open.douyin.com/api/douyin/v1/cli/version/
+
+PaddleOCR 发布 VL-1.8 模型，新增支持 8 种少数民族文字 01:08
+https://mp.weixin.qq.com/s/XWTqe6OM2BylOjAo6--HcA
+https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8
+
+OpenBMB 发布并开源 MiniCPM5-15B-A2.5B 01:22
+https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B
+
+Google 发布开放医疗模型 MedGemma 2，手机可完全离线运行 01:32
+https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/
+https://huggingface.co/google/medgemma-2-26b-a4b-it
+https://huggingface.co/google/medgemma-2-e4b-it
+
+BFL 发布 FLUX 3.1 Image 图像模型 01:41
+https://bfl.ai/blog/flux-3-1
+https://docs.bfl.ai/flux_3_1/flux31_image_overview
+https://x.com/ArtificialAnlys/status/2128584872960888950
+
+微软发布语音识别模型 MAI Transcribe 2.5，开启公开预览 01:49
+https://microsoft.ai/news/mai-transcribe-2-5/
+https://microsoft.ai/models/mai-transcribe-2-5/
+https://microsoft.ai/pdf/MAI-Transcribe-2.5-Model-Card-Memo.pdf
+
+Mistral AI 发布 Crashtral：数秒预测车辆正面碰撞变形 02:00
+https://mistral.ai/news/mistral-crash-dynamics/
+https://mistral.ai/news/mistral-crash-dynamics
+https://www.koreaherald.com/article/10958013
+https://arxiv.org/abs/2612.04257
+https://arxiv.org/html/2612.04257v1
+
+Ai2 发布 Molmo 3，增强三维空间理解 02:09
+https://huggingface.co/blog/allenai/molmo3
+
+阶跃星辰 Step 5 Pro 完成预训练 02:18
+https://www.stepfun.com/step-5
+
+Google 推出实验性游戏创作工具 Pillowfort，打破编程门槛 02:31
+https://labs.google.com/pillowfort/about
+https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/
+https://x.com/GoogleLabs/status/2128643929201586491
+
+Claude财务功能测试版向美国全部Pro、Max和Ultra用户开放 02:43
+https://claude.com/resources/articles/introducing-personal-finance-in-claude
+https://support.claude.com/en/articles/18185620-use-personal-finance-with-claude
+https://claude.com/resources/articles/dashboards-and-motion
+https://privacy.claude.com/en/collections/10663362-consumers
+https://claude.ai/settings/privacy
+https://x.com/claudeai/status/2128554320027066723
+https://x.com/claudeai/status/2118403114890137895
+
+Anthropic 推出 Claude 更新日志，集中展示产品新功能 02:49
+https://claude.com/changelog
+https://x.com/dfeinition/status/2128573256319844440
+
+Figma 更新插件，可在 ChatGPT 中打开 Figma Design 02:56
+https://help.figma.com/hc/en-us/articles/45488977986455-Figma-Design-in-ChatGPT
+https://x.com/figma/status/2128584174324031709
+
+即梦 PC 客户端正式上线：内置本地 Agent 03:07
+
+Google 预览 Gemini API 对话中更新指令功能 03:15
+https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/
+
+Antigravity 上线设置搜索 03:23
+https://x.com/antigravity/status/2128617488246071456
+
+Artificial Analysis 开源 Tokedex 路由网关 03:30
+https://github.com/ArtificialAnalysis/Tokedex
+https://tokedex.artificialanalysis.ai/
+
+Anthropic 调整可解释性研究重点 03:38
+https://transformer-circuits.pub/2026/priorities-update/index.html
+
+Arena 推出 Safety Leaderboard 预览版 03:54
+https://x.com/arena/status/2128557035193266654
+
+SemiAnalysis：Claude Ultra 按 API 价月值超万美元 04:04
+https://newsletter.semianalysis.com/p/anthropic-subscriptions-offer-5x
+https://x.com/SemiAnalysis_/status/2128294231831613707
+
+NSA 呼吁加快迁移后量子密码，八家科技公司联合支持 04:18
+https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/
+https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities
+https://anthropic.com/news/joint-statement-post-quantum-cryptography
+https://x.com/eastdakota/status/2128329678633287903
+
+报道：NSA 要求 OpenAI 和 Anthropic 暂停密码学研究 04:38
+https://x.com/dnvolz/status/2128549602718884346
+
+DeepSeek 近日公开风险管理政策，官网撤下相关展示 04:50
+https://www.deepseek.com/transparency/
+https://fe-static.deepseek.com/chat/transparency/a683d4a380e91fbd</media:description>
+   <media:community>
+    <media:starRating count="14" average="5.00" min="1" max="5"/>
+    <media:statistics views="890"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
   <id>yt:video:upKBNp7ZdE0</id>
   <yt:videoId>upKBNp7ZdE0</yt:videoId>
   <yt:channelId>UCIDll3SRcbHwwcXbrwvBZNw</yt:channelId>
@@ -137,8 +268,8 @@ https://x.com/adocomplete/status/2128204195820175467
 韩国男子因不满 Claude 回答扬言炸毁 Anthropic 总部 05:43
 https://www.yna.co.kr/view/AKR20261202125700060</media:description>
    <media:community>
-    <media:starRating count="18" average="5.00" min="1" max="5"/>
-    <media:statistics views="1868"/>
+    <media:starRating count="20" average="5.00" min="1" max="5"/>
+    <media:statistics views="2011"/>
    </media:community>
   </media:group>
  </entry>
@@ -247,7 +378,7 @@ https://x.com/kimmonismus/status/2127670344068542592
 https://theinformation.com/articles/openai-tells-researchers-steer-clear-cryptography-breaking-math</media:description>
    <media:community>
     <media:starRating count="19" average="5.00" min="1" max="5"/>
-    <media:statistics views="1059"/>
+    <media:statistics views="1089"/>
    </media:community>
   </media:group>
  </entry>
@@ -371,7 +502,7 @@ https://github.com/ROCm/aiter/pull/8940
 https://orcarouter.ai/blog/qwen4-35b-a3b-leak</media:description>
    <media:community>
     <media:starRating count="17" average="5.00" min="1" max="5"/>
-    <media:statistics views="1115"/>
+    <media:statistics views="1121"/>
    </media:community>
   </media:group>
  </entry>
@@ -386,7 +517,7 @@ https://orcarouter.ai/blog/qwen4-35b-a3b-leak</media:description>
    <uri>https://www.youtube.com/channel/UCIDll3SRcbHwwcXbrwvBZNw</uri>
   </author>
   <published>2026-11-30T00:52:49+00:00</published>
-  <updated>2026-11-30T07:31:14+00:00</updated>
+  <updated>2026-12-02T21:37:12+00:00</updated>
   <media:group>
    <media:title>Gemini 订阅负责人回应黑五优惠：需求旺盛，未能扩大范围【AI 早报 2026-11-30】</media:title>
    <media:content url="https://www.youtube.com/v/1UXkFxoYPi8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -429,7 +560,7 @@ https://x.com/aitrackerbot/status/2126790982247022748
 https://x.com/_LuoFuli/status/2102766365190901957</media:description>
    <media:community>
     <media:starRating count="21" average="5.00" min="1" max="5"/>
-    <media:statistics views="1245"/>
+    <media:statistics views="1248"/>
    </media:community>
   </media:group>
  </entry>
@@ -471,7 +602,7 @@ Anthropic 否认训练 Claude 破坏用户工作 01:22
 https://x.com/edwinarbus/status/2126507795642187855</media:description>
    <media:community>
     <media:starRating count="14" average="5.00" min="1" max="5"/>
-    <media:statistics views="1332"/>
+    <media:statistics views="1334"/>
    </media:community>
   </media:group>
  </entry>
@@ -542,7 +673,7 @@ https://x.com/_mohansolo/status/2126103908347236760
 元宝 AI 个人助手小元开启限量招募，可问卷报名体验 02:54</media:description>
    <media:community>
     <media:starRating count="21" average="5.00" min="1" max="5"/>
-    <media:statistics views="1714"/>
+    <media:statistics views="1718"/>
    </media:community>
   </media:group>
  </entry>
@@ -597,7 +728,7 @@ https://www.wsj.com/tech/nvidia-tells-partners-to-pause-shipments-to-southeast-a
 https://www.ft.com/content/7838a715-07d4-4605-aa60-21f5af2b2370?accessToken=zwAAAaKuNQQ-lc82jEUmoM5JUdOoR_A5rypRr894OKcVB9RGBdOqYCH1rysjcM8_V3g53u1A9NOvn7-PtUiQ488yW5PWvC5N09OZQc9GiKyhHdO5lhOroTBLn9OMFcQdt82IlAE.MEUCIAPJOFlcs0Bojv5ln7BmjmdLTj5dPHWXAdsn-FuOch_SAiEA5Eu4HIM2_h5rJDnldWxSlTi5axDZdg9vO7b_UplS1Nk&amp;segmentId=7d4bcc2e-e664-92ba-62e3-5590579f1902&amp;syn-25a6b1a6=1</media:description>
    <media:community>
     <media:starRating count="15" average="5.00" min="1" max="5"/>
-    <media:statistics views="1136"/>
+    <media:statistics views="1137"/>
    </media:community>
   </media:group>
  </entry>
@@ -797,7 +928,7 @@ https://x.com/theo/status/2125332390239494211
 https://github.com/pingdotgg/t3code/pull/15028</media:description>
    <media:community>
     <media:starRating count="23" average="5.00" min="1" max="5"/>
-    <media:statistics views="1770"/>
+    <media:statistics views="1774"/>
    </media:community>
   </media:group>
  </entry>
@@ -899,7 +1030,7 @@ https://openai.com/openworks
 https://x.com/OpenAI/status/2124922133545714160</media:description>
    <media:community>
     <media:starRating count="22" average="5.00" min="1" max="5"/>
-    <media:statistics views="2027"/>
+    <media:statistics views="2028"/>
    </media:community>
   </media:group>
  </entry>
@@ -946,7 +1077,7 @@ OpenAI 团队：ChatGPT/Codex 桌面应用又将迎来重大更新 01:55
 https://x.com/thsottiaux/status/2124322968499282388</media:description>
    <media:community>
     <media:starRating count="14" average="5.00" min="1" max="5"/>
-    <media:statistics views="755"/>
+    <media:statistics views="756"/>
    </media:community>
   </media:group>
  </entry>
@@ -1007,7 +1138,7 @@ https://appleinsider.com/articles/26/11/20/apple-supplier-tsmc-cuts-off-china-ch
 https://mp.weixin.qq.com/s/LHZxKjzVkEpnsCDcNlaMXw</media:description>
    <media:community>
     <media:starRating count="17" average="5.00" min="1" max="5"/>
-    <media:statistics views="1596"/>
+    <media:statistics views="1598"/>
    </media:community>
   </media:group>
  </entry>
@@ -1217,124 +1348,7 @@ https://x.com/thdxr/status/2123216909931864355
 https://x.com/opencode/status/2123214984389771684</media:description>
    <media:community>
     <media:starRating count="23" average="5.00" min="1" max="5"/>
-    <media:statistics views="1795"/>
-   </media:community>
-  </media:group>
- </entry>
- <entry>
-  <id>yt:video:bst5RVlKNFY</id>
-  <yt:videoId>bst5RVlKNFY</yt:videoId>
-  <yt:channelId>UCIDll3SRcbHwwcXbrwvBZNw</yt:channelId>
-  <title>Google 发布 Gemini 4 Neon【AI 早报 2026-11-19】</title>
-  <link rel="alternate" href="https://www.youtube.com/watch?v=bst5RVlKNFY"/>
-  <author>
-   <name>橘鸦Juya</name>
-   <uri>https://www.youtube.com/channel/UCIDll3SRcbHwwcXbrwvBZNw</uri>
-  </author>
-  <published>2026-11-19T00:36:05+00:00</published>
-  <updated>2026-11-21T21:47:42+00:00</updated>
-  <media:group>
-   <media:title>Google 发布 Gemini 4 Neon【AI 早报 2026-11-19】</media:title>
-   <media:content url="https://www.youtube.com/v/bst5RVlKNFY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
-   <media:thumbnail url="https://i3.ytimg.com/vi/bst5RVlKNFY/hqdefault.jpg" width="480" height="360"/>
-   <media:description>Intro 00:00
-
-Google 发布 Gemini 4 Neon 00:08
-https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/
-https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Neon-Model-Card.pdf
-https://artificialanalysis.ai/agents/coding-agents#coding-agents-index
-
-谷歌新版 Project Genie 开放 Genie 4 00:32
-https://deepmind.google/blog/genie-4-is-now-available
-https://labs.google/projectgenie
-https://x.com/GoogleLabs/status/2123118145552749015
-
-DeepSeek：模型触发的搜索和抓取不再单独计费 00:55
-https://api-docs.deepseek.com/zh-cn/guides/search/
-
-Antigravity Pro 免费试用仅剩 3.8 Flash 01:08
-https://antigravity.google/docs/models
-
-OpenCode：10 美元购 500 美元 GLM 5.3 01:19
-https://x.com/opencode/status/2122969474571583885
-
-Perplexity 推出 Context API 01:26
-https://www.perplexity.ai/hub/blog/context-api-extracts-full-context-from-any-web-page
-
-ChatGPT 语音实时转文字，移除 10 分钟录音上限 01:37
-https://help.openai.com/en/articles/6825453-chatgpt-release-notes
-https://x.com/ChatGPT/status/2123114715257946334
-
-ChatGPT 推出会计插件 协助结账和对账 01:51
-https://openai.com/business/solutions/accounting
-https://x.com/ChatGPT/status/2123159134963196357
-
-Artificial Analysis 推理力度可筛选 02:03
-https://x.com/ArtificialAnlys/status/2123121873555013816
-https://artificialanalysis.ai/models/comparisons
-
-Gemini app 支持低内存 Android 设备 02:17
-https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/
-https://x.com/GeminiApp/status/2123100943604707606
-
-Google 推出 Stitch Loop 持续改进产品 02:27
-https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-loop/?ref=testingcatalog.com
-http://stitch.google.com/loop
-https://x.com/stitchbygoogle/status/2123100817863663686
-
-腾讯混元开放 Hy4 flash 权重 02:38
-https://mp.weixin.qq.com/s/yaFPaQL6MNVz01GD2sIlRw
-https://huggingface.co/tencent/Hy4-flash
-
-OpenAI 披露 AI 芯片设计进展，AMD GPU 电路指标最高改善 14% 02:49
-https://openai.com/index/advancing-chip-design-with-our-models
-https://x.com/OpenAI/status/2123100386638877054
-
-OpenAI 详解 Codex 沙箱：默认禁网、按域放行 03:03
-https://openai.com/index/inside-the-codex-sandbox/
-https://x.com/OpenAIDevs/status/2123129477047718171
-
-Arena 推出智能体新总榜，六个细分指数同步上线 03:17
-https://arena.ai/blog/introducing-the-agent-arena-index
-
-多方人士签署声明，质疑 Anthropic 安全形象 03:30
-https://safe.ai/news/anthropic-is-not-a-safe-ai-company
-https://x.com/hendrycks/status/2123070133522350176
-
-微信小微测试范围扩大，日活跃用户达 3000 万 03:47
-https://mp.weixin.qq.com/s?new=1&amp;signature=GkY4LUyI94UXi1l66mrLzaa7-y1DIchSHVECXgighUt-lpxGQr7q7QTTIlLKtzJm17MzVGdum9NlPLD5X1TcD7agJ5jpCbX02vIfLiiVBGJyRt28U7rBjBqS-7zrL4z1&amp;src=11&amp;timestamp=1795004416&amp;ver=7096
-
-腾讯财报：WorkBuddy 日活超 1000 万 04:02
-https://static.www.tencent.com/website-2026-upload/Tencent-Announces-2026-Third-Quarter-Results-1800-6d9a2a.pdf
-
-豆包工作日活破 800 万，企业 ARR 破 20 亿元 04:11
-https://mp.weixin.qq.com/s/x1Ec7R9b4O2Eg096TRvtdQ
-
-报道称小米大模型面临分拆抉择，罗福莉不排除创业 04:19
-https://mp.weixin.qq.com/s?new=1&amp;signature=z5S4ma3mhodpEp3hokJS8MLSeyOMllPCOprybpXg5Rzc3IeUOXIrF5NWBffLID7PND3cEHvPLq-xRnFtMFuzRg1VWAVxdp5aB-t0g3qOz7IzM2EYygj%2AjzTHuKuRn1QH&amp;src=11&amp;timestamp=1794981262&amp;ver=7095
-
-报道称白宫拟要求美企在网站披露使用中国AI模型 04:36
-https://reuters.com/world/china/trump-administration-weighs-forcing-us-firms-disclose-chinese-ai-use-2026-11-18
-
-OpenAI 员工 Tibo 解释 GPT 6.2 体验分歧 04:50
-https://x.com/thsottiaux/status/2122929634916679820
-
-开发者吐槽 Codex 英语表达，OpenAI 成员回应 05:01
-https://x.com/theo/status/2122934242648932366
-https://x.com/thsottiaux/status/2122949739708809619
-
-GPT-6.2 差评引串通质疑，Tibo 称怀疑串通 05:15
-https://x.com/mattshumer_/status/2122895253468295605
-https://x.com/thsottiaux/status/2122954129094111394
-
-NVIDIA 621.24 驱动被曝闲置时大量写日志 05:31
-https://troublegrid.com/fix/nvidia-driver-constant-ssd-writes-nvdisplay-container
-
-Nginx 发布安全更新，修复 10 处漏洞 05:45
-https://nginx.org/en/security_advisories.html</media:description>
-   <media:community>
-    <media:starRating count="20" average="5.00" min="1" max="5"/>
-    <media:statistics views="2067"/>
+    <media:statistics views="1800"/>
    </media:community>
   </media:group>
  </entry>
