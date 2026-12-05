@@ -110,28 +110,6 @@
       "name": "Claude",
       "source": "x",
       "tweets": {
-        "id:2127510153205608636": {
-          "createdAt": "2026-11-30T21:08:42.000Z",
-          "id": "2127510153205608636",
-          "isQuote": true,
-          "likes": 6725,
-          "quotedTweetId": "2100632677904744716",
-          "replies": 333,
-          "retweets": 331,
-          "text": "Projects are now in beta on Team and Enterprise plans.\n\nGive Claude a large job, like answering an RFP or a code migration, and it splits the work into threads and runs them in parallel. https://t.co/KrYDjPeH9Z",
-          "url": "https://x.com/claudeai/status/2127510153205608636"
-        },
-        "id:2127510156435169708": {
-          "createdAt": "2026-11-30T21:08:43.000Z",
-          "id": "2127510156435169708",
-          "isQuote": false,
-          "likes": 184,
-          "quotedTweetId": null,
-          "replies": 7,
-          "retweets": 3,
-          "text": "Admins decide whether it's on for their organization.\n\nRead more: https://t.co/m4s3KQ2Oiw",
-          "url": "https://x.com/claudeai/status/2127510156435169708"
-        },
         "id:2128148913991397700": {
           "createdAt": "2026-12-02T15:26:54.000Z",
           "id": "2128148913991397700",
@@ -195,39 +173,6 @@
       "name": "Dan Shipper",
       "source": "x",
       "tweets": {
-        "id:2127477880775164332": {
-          "createdAt": "2026-11-30T19:00:28.000Z",
-          "id": "2127477880775164332",
-          "isQuote": false,
-          "likes": 367,
-          "quotedTweetId": null,
-          "replies": 29,
-          "retweets": 16,
-          "text": "frontier AI writing output has passed a critical point recently: it's actually good enough to use as a professional writer\n\n@lauraentis compiled all of the best practices from top internet writers @every and elsewhere to help you get started:\nhttps://t.co/sVyHieKkkM https://t.co/lczylfgkdG",
-          "url": "https://x.com/danshipper/status/2127477880775164332"
-        },
-        "id:2127563872374796323": {
-          "createdAt": "2026-12-01T00:42:10.000Z",
-          "id": "2127563872374796323",
-          "isQuote": false,
-          "likes": 81,
-          "quotedTweetId": null,
-          "replies": 34,
-          "retweets": 5,
-          "text": "i have a benchmark task where i ask models to turn a full-length book into a 3D world + story\n\nsort of the equivalent of a sparknotes, but as a 3d game\n\nhere's a visual comparison of where Claude vs. GPT models spent time\n\nSO telling: https://t.co/TPxVGNMm7B",
-          "url": "https://x.com/danshipper/status/2127563872374796323"
-        },
-        "id:2127586565237150117": {
-          "createdAt": "2026-12-01T02:12:20.000Z",
-          "id": "2127586565237150117",
-          "isQuote": true,
-          "likes": 21,
-          "quotedTweetId": "2127506882172731486",
-          "replies": 4,
-          "retweets": 0,
-          "text": "disturbing lack of annie dillard on here https://t.co/vd7pp86YpI",
-          "url": "https://x.com/danshipper/status/2127586565237150117"
-        },
         "id:2128176755274113260": {
           "createdAt": "2026-12-02T17:17:32.000Z",
           "id": "2128176755274113260",
@@ -436,17 +381,6 @@
       "name": "Aaron Levie",
       "source": "x",
       "tweets": {
-        "id:2127539948891050155": {
-          "createdAt": "2026-11-30T23:07:06.000Z",
-          "id": "2127539948891050155",
-          "isQuote": true,
-          "likes": 315,
-          "quotedTweetId": "2127538548119339339",
-          "replies": 31,
-          "retweets": 15,
-          "text": "“For real-world key sizes, the method is still dramatically slower than the methods that already exist. We tested whether it could be extended to pose a practical threat to widely-deployed security schemes—it could not.”\n\nThe Internet survives another day. https://t.co/NglagGun0i",
-          "url": "https://x.com/levie/status/2127539948891050155"
-        },
         "id:2127974157589860732": {
           "createdAt": "2026-12-02T03:52:29.000Z",
           "id": "2127974157589860732",
@@ -488,17 +422,6 @@
       "name": "Matt Turck",
       "source": "x",
       "tweets": {
-        "id:2127493223421460805": {
-          "createdAt": "2026-11-30T20:01:26.000Z",
-          "id": "2127493223421460805",
-          "isQuote": false,
-          "likes": 19,
-          "quotedTweetId": null,
-          "replies": 4,
-          "retweets": 7,
-          "text": "The depth of the cyber issue ahead of us is hard to fathom (from Dario).  AI will hopefully fix the issues it identifies, but the ride is going to be bumpy for a while. https://t.co/j29lBVXO1c",
-          "url": "https://x.com/mattturck/status/2127493223421460805"
-        },
         "id:2127806352030634392": {
           "createdAt": "2026-12-01T16:45:41.000Z",
           "id": "2127806352030634392",
@@ -573,17 +496,6 @@
       "name": "Nikunj Kothari",
       "source": "x",
       "tweets": {
-        "id:2127562833680544097": {
-          "createdAt": "2026-12-01T00:38:02.000Z",
-          "id": "2127562833680544097",
-          "isQuote": false,
-          "likes": 31,
-          "quotedTweetId": null,
-          "replies": 3,
-          "retweets": 0,
-          "text": "New Zoom background just dropped for work.. (cc @lolawajs &amp; @mhdempsey) https://t.co/NHZUK75Q7c",
-          "url": "https://x.com/nikunj/status/2127562833680544097"
-        },
         "id:2127810835884208490": {
           "createdAt": "2026-12-01T17:03:30.000Z",
           "id": "2127810835884208490",
@@ -680,39 +592,6 @@
       "name": "Peter Yang",
       "source": "x",
       "tweets": {
-        "id:2127542229313196080": {
-          "createdAt": "2026-11-30T23:16:09.000Z",
-          "id": "2127542229313196080",
-          "isQuote": false,
-          "likes": 29,
-          "quotedTweetId": null,
-          "replies": 22,
-          "retweets": 0,
-          "text": "Most of the takes I see on how to adjust for newsletters \"dying\" are \"just write better content people want to read.\"\n\nI think that's certainly true but there's also a fundamental shift going on where we'll soon see agents consume more content vs. people.\n\nMaking your content good for agents is fundamentally different from making it good for humans. \n\nAgents already read most code and websites - it's not going to be different for newsletters.\n\nAs a writer, you have to think about both types of customers.",
-          "url": "https://x.com/petergyang/status/2127542229313196080"
-        },
-        "id:2127543291755610555": {
-          "createdAt": "2026-11-30T23:20:23.000Z",
-          "id": "2127543291755610555",
-          "isQuote": false,
-          "likes": 7,
-          "quotedTweetId": null,
-          "replies": 2,
-          "retweets": 0,
-          "text": "And just to not vague post here's one example:\n\nHumans fundamentally are lazy and don't want to read too much. They want the tl:dr version unless it's something they're reading to get some emotion out of the content.\n\nAgents are the opposite - they'll happily read 100+ pages and parse everything and (as far as I know) they don't give a crap about emotions or feelings.",
-          "url": "https://x.com/petergyang/status/2127543291755610555"
-        },
-        "id:2127608222068695370": {
-          "createdAt": "2026-12-01T03:38:23.000Z",
-          "id": "2127608222068695370",
-          "isQuote": false,
-          "likes": 4,
-          "quotedTweetId": null,
-          "replies": 0,
-          "retweets": 0,
-          "text": "Why is @theinformation still running this dumb ad? https://t.co/yM1GdIME6u",
-          "url": "https://x.com/petergyang/status/2127608222068695370"
-        },
         "id:2127875894249480476": {
           "createdAt": "2026-12-01T21:22:01.000Z",
           "id": "2127875894249480476",
@@ -946,39 +825,6 @@
       "name": "Sam Altman",
       "source": "x",
       "tweets": {
-        "id:2127475421830852976": {
-          "createdAt": "2026-11-30T18:50:41.000Z",
-          "id": "2127475421830852976",
-          "isQuote": false,
-          "likes": 10254,
-          "quotedTweetId": null,
-          "replies": 2830,
-          "retweets": 984,
-          "text": "We need limits on how smart superintelligence can get relative to people; these limits can increase over time as confidence in safety measures increases and as human capabilities grow.\n\nWe need this because we must ensure that people remain in control of the future.\n\nAI systems vastly beyond our understanding may also be beyond our control. In the immediate term, the limiters on progress will be around monitorability and alignment, but soon society will have to decide how much smarter than people we are comfortable with AI becoming, and this is a very deep question.\n\nThis is a high-level idea, and the details will matter a lot, but it seems quite important.  It is not a natural position for me to be excited about, but I am. I love technology, and I love technological acceleration, but I love people more.\n\nhttps://t.co/DrJH4BF1jE",
-          "url": "https://x.com/sama/status/2127475421830852976"
-        },
-        "id:2127481816756216165": {
-          "createdAt": "2026-11-30T19:16:06.000Z",
-          "id": "2127481816756216165",
-          "isQuote": true,
-          "likes": 20103,
-          "quotedTweetId": "1598038815599661056",
-          "replies": 1454,
-          "retweets": 1607,
-          "text": "ChatGPT launched 4 years ago today.\n\nAI has progressed astonishingly far from this bumbling preview. Society has something genuinely great.\n\nI'm excited for the next 4 years too, but with more reservations. We must proceed with some limits that ensure people remain in control. https://t.co/F0uWRIdNmi",
-          "url": "https://x.com/sama/status/2127481816756216165"
-        },
-        "id:2127482054468386835": {
-          "createdAt": "2026-11-30T19:17:03.000Z",
-          "id": "2127482054468386835",
-          "isQuote": true,
-          "likes": 15523,
-          "quotedTweetId": "1598038818472759297",
-          "replies": 793,
-          "retweets": 676,
-          "text": "(For example, I don't really know how to make a prediction like this for the next 4 years.) https://t.co/Ud9pvTR4tZ",
-          "url": "https://x.com/sama/status/2127482054468386835"
-        },
         "id:2128248766792618217": {
           "createdAt": "2026-12-02T22:03:41.000Z",
           "id": "2128248766792618217",
@@ -998,39 +844,6 @@
       "name": "Peter Steinberger",
       "source": "x",
       "tweets": {
-        "id:2127518604203864384": {
-          "createdAt": "2026-11-30T21:42:17.000Z",
-          "id": "2127518604203864384",
-          "isQuote": false,
-          "likes": 5631,
-          "quotedTweetId": null,
-          "replies": 615,
-          "retweets": 108,
-          "text": "Cursor-&gt; Grok Build rename is a puzzling move. Grok brand to me is low-guardrails, unhinged NSFW anime Annie, not a serious enterprise product.",
-          "url": "https://x.com/steipete/status/2127518604203864384"
-        },
-        "id:2127601591977164996": {
-          "createdAt": "2026-12-01T03:12:03.000Z",
-          "id": "2127601591977164996",
-          "isQuote": true,
-          "likes": 2371,
-          "quotedTweetId": "2127401341572337778",
-          "replies": 103,
-          "retweets": 53,
-          "text": "I did this for 18 months.\n\nEventually realized ~everyone’s building the same thing and whatever’s hard/slow now will be easy/fast in n+1 time.\n\nBeen fun tho. https://t.co/wHWWmXuw57",
-          "url": "https://x.com/steipete/status/2127601591977164996"
-        },
-        "id:2127619116639162653": {
-          "createdAt": "2026-12-01T04:21:41.000Z",
-          "id": "2127619116639162653",
-          "isQuote": true,
-          "likes": 70,
-          "quotedTweetId": "2127550175057248365",
-          "replies": 10,
-          "retweets": 4,
-          "text": "The most impressive part if this story is that it all was done with GPT Instant. https://t.co/N7EjC3pa7M",
-          "url": "https://x.com/steipete/status/2127619116639162653"
-        },
         "id:2127976238937784585": {
           "createdAt": "2026-12-02T04:00:45.000Z",
           "id": "2127976238937784585",
