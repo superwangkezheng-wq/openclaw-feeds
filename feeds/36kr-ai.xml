@@ -15,8 +15,488 @@
         
         <language>zh-cn</language>
         
-        <lastBuildDate>Sun, 06 Dec 2026 04:01:46 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 06 Dec 2026 16:28:05 GMT</lastBuildDate>
         <ttl>5</ttl>
+        
+        <item>
+            <title><![CDATA[存储产业的超级周期将在2027年分化]]></title>
+            <description><![CDATA[<p>存储芯片市场终于出现了一个值得关注的价格拐点。11月30日，TrendForce集邦咨询公布的研究显示，在经历了自2025年末以来的大幅上涨和高位盘整之后，NAND Flash晶圆合约价格在11月开始全面回落。</p>
+  <p class="image-wrapper"><img data-img-size-val="800,754" src="https://img.36krcdn.com/hsossms/20261206/v2_df7287ceacb3404f88d1515b4350c74d@5719387_oswg116580oswg800oswg754_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
+  <p>12月1日，集邦公布的另一份研究显示，2026年第三季度全球DRAM产业营收超过1926亿美元，环比增长24.5%。北美云服务商在签订多年期供货协议之后，仍在增加服务器内存的采购订单。</p>
+  <p>这两组数据的统计时间和对象并不相同，却给判断2027年存储产业走势提供了重要线索。在DRAM市场仍然能够获得新增AI需求的同时，NAND市场已经开始面临下游采购减少的压力。</p>
+  <p>过去一年，AI基础设施建设带来的巨大需求，推动存储产业进入了罕见的高景气周期。到了2027年，支撑不同存储产品价格上涨的因素将发生变化，产业内部的分化会越来越明显。</p>
+  <h2><strong>NAND的价格拐点已经从预测变成了现实</strong></h2>
+  <p>7月底，集邦预计NAND供需将在2027年下半年缓解。11月19日，机构进一步预计2027年第一季度NAND整体合约价就将转跌。但在11月底，部分市场甚至没有等到明年。</p>
+  <p>最先出现变化的是晶圆市场。集邦的11月报告指出，消费需求疲软、模组厂库存和资金压力，以及现货市场的抛售，共同削弱了原厂的议价能力。此前，模组厂为了保证供应愿意接受更高的采购价；当高价产品越来越难卖，手里的存货开始占用大量资金，继续采购的意愿自然下降。</p>
+  <p>集邦还在研究中提到，部分模组企业开始使用较低规格的物料，以伪SLC模式制造小容量存储产品。这可以通过牺牲存储容量获得符合特定用途的性能与可靠性，并在某些场景降低成本，但不能满足所有客户的要求。这样的替代会进一步抑制部分原生晶粒的需求。存储市场的调整已经不只是买家减少采购，客户也在寻找新的技术方案应对成本压力。</p>
+  <p>但细分产品的价格仍有差异。集邦11月底另一份研究指出，面向汽车电子、工业及低轨卫星等应用的部分高容量SLC产品，价格依然上涨；MLC产品则因为价格过高、客户转向其他方案等因素出现跌价。晶圆市场普遍回调，并不意味着所有闪存产品都已降价。</p>
+  <p>闪迪10月29日发布的2027财年第一季度财报，也呈现出这种分化。数据中心业务收入从上个季度的29.77亿美元增加到48.02亿美元，环比增长61%；边缘设备业务收入环比增长7%，消费市场收入环比下降29%。</p>
+  <p>这些数字包含价格、出货量与产品组合变化的共同影响。在整体营收环比增长23%的情况下，消费业务收入已经出现大幅下滑，数据中心则继续贡献增长。面向不同市场的产品，即使使用相近的晶圆制造技术，也已经表现出截然不同的经营特征。</p>
+  <p class="image-wrapper"><img data-img-size-val="800,864" src="https://img.36krcdn.com/hsossms/20261206/v2_2c8b951cb25a4f7884b02e5694b0d961@5719387_oswg105935oswg800oswg864_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
+  <p>接下来的问题是，数据中心需求还能不能吸收整个产业不断增长的供给。集邦11月25日的研究显示，中国部分云服务商削减了2027年企业级SSD采购计划，北美云服务商的新增订单尚不足以抵消这部分减量。这让企业级存储也面临需求增速低于预期的风险。</p>
+  <p>此前高价刺激的产能扩张并不会立即停止。集邦预计2027年NAND产业资本开支增长26.7%，达到299亿美元，位元供应量仍可能同比增长25%—30%。新产能爬坡、工艺升级与产品结构变化，将继续提供更多可销售的存储容量。消费端需求难以迅速恢复，如果企业级SSD采购也没有显著改善，NAND就可能在2027年进入持续的供过于求阶段。</p>
+  <h2><strong>DRAM的紧缺格局还很难改变</strong></h2>
+  <p>12月1日，集邦对第四季度DRAM市场的最新预测仍然是上涨：传统DRAM合约价预计环比上涨10%—15%，包含HBM的整体DRAM合约价预计上涨15%—20%。不过，涨价的动力已经发生变化。北美云服务商正在追加服务器内存采购，而手机及PC厂商对存储成本上涨的承受能力已接近极限。</p>
+  <p>集邦11月30日公布的月度研究也显示，PC DRAM合约价格虽然仍有小幅上涨，但涨势趋弱。部分消费类DRAM产品价格环比持平，DDR4、DDR5现货市场开始出现下跌。与此同时，存储供应商有意在2027年进一步调整产能分配，将更多资源用于服务器产品。</p>
+  <p class="image-wrapper"><img data-img-size-val="800,820" src="https://img.36krcdn.com/hsossms/20261206/v2_b285d82d4e914c2096741a00e690cccf@5719387_oswg128992oswg800oswg820_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
+  <p>如果消费市场需求下降的速度比消费类DRAM供给减少的速度更快，部分内存产品就可能率先出现回调。但只要服务器及HBM能够继续消化存储厂商腾出的产能，整个DRAM市场就不一定会出现普遍的供给过剩。</p>
+  <p>新产能的释放时间也很重要。美光年报披露的爱达荷州新建晶圆厂，最早到2027年年中才会迎来首批晶圆产出，距离形成大规模稳定交付还有相当多的工作要做。2027年DRAM的供给变化仍然会在很大程度上取决于现有产能的利用效率、工艺转换以及产品结构调整。</p>
+  <p>还有一部分厂商正在享受头部原厂调整产品结构所带来的红利。集邦12月1日发布的第三季度DRAM产业营收统计中，专注成熟制程产品的南亚科营收环比增长59.9%，华邦电子增长48.9%。头部存储厂商转向更先进的制程及高附加值产品，给这些厂商留下了一部分市场空间。</p>
+  <p>因此，即使PC市场继续萎缩，DDR3、DDR4等特定规格的存储产品也可能因为供应量缩减维持较高价格。如果服务器需求意外减弱，原本用于服务器及HBM的产能又有可能重新影响其他DRAM产品的供给，届时市场调整的速度就会加快。</p>
+  <p>11月27日，集邦针对传统DRAM提出了两种情景。在基准情景下，2027年的季度价格涨幅逐渐收窄，下半年趋稳，2028年开始下跌；如果服务器厂商进一步减少采购、供应链普遍进行库存调整，价格则可能提前在2027年第四季度转跌。与NAND相比，DRAM的全面价格拐点仍然需要更多条件同时出现。</p>
+  <h2><strong>HBM的技术周期正在拉开与传统存储的距离</strong></h2>
+  <p>从今年第三季度开始，HBM已经成为判断存储原厂收入变化时不可忽略的变量。集邦最新统计显示，三星HBM4出货增加带动其DRAM平均售价上升，DRAM营收环比增长19.4%；SK海力士同期DRAM营收环比增长43.4%，主要原因之一则是向云服务商销售的产品价格大幅提升。</p>
+  <p>即使同样处于高端存储产品供不应求的市场环境，原厂的收入增长也可能来自不同因素。下一代HBM的量产进度、产品组合和与客户之间的价格协议，将在2027年对各企业的经营表现产生越来越大的影响。</p>
+  <p>SK海力士10月发布的第三季度财报显示，公司已经签订的长期供应协议覆盖了2027年至2028年超过50%的总产能，并预计HBM4将从今年第四季度起成为主力产品。</p>
+  <p>长期供应协议并非HBM单一产品的统计。公司披露的协议还允许价格在双方约定的区间内随市场变化调整。集邦12月1日的行业研究也提到，接近一半的采购量受到长协价格上限约束。这会使部分产品的市场需求增长与实际销售价格之间的关系发生变化。</p>
+  <p class="image-wrapper"><img data-img-size-val="800,952" src="https://img.36krcdn.com/hsossms/20261206/v2_2c9539adfd814f39973d73c11e56e2d5@5719387_oswg168790oswg800oswg952_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
+  <p>与一般DRAM相比，HBM的研发、封装与客户验证更复杂，存储厂商需要与AI芯片企业提前确定产品的各项技术规格。客户购买的是能够与计算系统协同工作的产品，未经验证的其他型号很难直接替换。HBM4及后续产品升级，使存储厂商有机会通过技术差异、产品迭代和长期合作保持更高的业务价值。</p>
+  <p>但2027年不应简单预测HBM价格会一直上涨。随着供应商加大投入，客户验证进度及良率的差异也会影响市场竞争。即使HBM的综合平均售价由于高价值产品占比提升而上升，同一代、同规格产品的价格仍可能承压。判断HBM市场需要把代际升级带来的价值增量，与供需紧缺产生的价格红利分开。</p>
+  <h2><strong>数据中心投资增长，采购订单却在减少</strong></h2>
+  <p>美光在9月30日的财报会议上认为，2027年和2028年的DRAM及NAND供需关系将比2026年更加紧张。这与集邦11月对NAND市场的判断明显不同。</p>
+  <p>目前还没有充分证据表明AI投资已经见顶。Alphabet在2026年第三季度财报会议上维持了1950亿至2050亿美元的全年资本开支指引，预计2027年资本开支还将显著增长。</p>
+  <p>但是，建设数据中心需要在土地、电力、网络设备和计算芯片等不同环节进行投资。资本开支提高并不意味着存储采购量会按同样的比例增长。企业在建设基础设施、实际交付计算系统、扩大推理服务规模等环节，面临的需求和资金压力各不相同。一个项目的建设时间推迟，也可能造成配套内存和SSD采购计划调整。</p>
+  <p>在AI应用加速普及的情况下，推理效率提升还会改变存储市场的结构。缓存压缩及更加高效的存储层级设计，有机会降低部分任务对高速内存的需求；与此同时，企业级SSD也可能承担更多推理数据的存储任务。美光2026财年第四季度披露，面向KV Cache应用的高性能PCIe SSD已开始向客户供货。未来如果AI服务价格下降刺激更多应用落地，新增的计算和存储需求仍可能超过技术优化带来的节约。</p>
+  <p>美光的判断建立在旺盛的客户需求和长期供给受限的基础上。集邦随后下调预期，反映的则是中国云服务商的实际订单调整、消费电子萎缩和供给扩张。两种判断之间最值得观察的变量，是2027年AI应用能否创造更多超预期的采购需求。如果北美数据中心的建设与设备交付加速，或者中国云服务商重新增加采购，NAND的供需调整就有可能推迟；如果更多项目推迟、企业开始消耗库存，DRAM拐点也可能提前。</p>
+  <h2><strong>2027年仍可能是存储产业高速增长的一年</strong></h2>
+  <p>一个容易被忽略的事实是，即使NAND价格已经开始调整，存储产业明年仍可能维持很高的营收增长速度。集邦在11月25日下修预测之后，仍然预计2027年NAND产业营收将达到4193亿美元，同比增长29%；DRAM产业营收达到1.15万亿美元，同比增长69%。</p>
+  <p>这是机构的最新预测，并非已经实现的业绩。价格环比下跌与产业营收同比增长可以同时出现。2026年末的价格水平很高，即使明年部分季度价格下降，全年平均售价也可能高于今年，再叠加位元出货增长以及高端产品占比提升，行业收入仍有机会创造新纪录。</p>
+  <p class="image-wrapper"><img data-img-size-val="800,608" src="https://img.36krcdn.com/hsossms/20261206/v2_181a7ed913d94bc98caf52949779e119@5719387_oswg88146oswg800oswg608_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
+  <p>基于目前的供需变化，可以对2027年的几个时间窗口作出初步判断。第一季度，NAND晶圆回调有望向产品合约价传导，第二季度之后，调整的范围可能进一步扩大，企业级SSD的新订单和渠道库存将决定回调幅度。传统DRAM仍可能在上半年维持上涨，下半年则需要关注服务器订单和新产能爬坡能否推动合约价趋稳。HBM的景气度有望延续，重点要看新一代产品的验证、交付以及同规格产品的价格变化。</p>
+  <p class="image-wrapper"><img data-img-size-val="800,904" src="https://img.36krcdn.com/hsossms/20261206/v2_2e86a02fa508459fa8caefff6a31024c@5719387_oswg169196oswg800oswg904_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
+  <p>这些拐点不需要同时出现。即使NAND进入价格调整，国内消费电子厂商采购传统内存的压力也未必能马上减轻；即使整个DRAM产业收入再创新高，原厂也可能面临某些产品涨幅消失的情况。</p>
+  <p>过去一年，存储价格上涨给中国存储芯片及模组企业创造了难得的发展环境。但对于以采购晶圆、封装和销售存储产品为主要业务的企业，库存成本及价格传导对盈利的影响，与具备自研存储晶圆制造能力的企业并不相同。随着市场分化，区分产品附加值、销量增长和库存价差带来的收益，将越来越重要。</p>
+  <p>企业需要利用这轮行情获得能够支撑下一轮增长的能力，包括主控、固件、封装测试以及进入高价值客户供应链的能力。下游客户也需要调整采购策略，根据不同存储产品的供需情况分别管理库存，过去普遍提前锁量的做法可能已经不再适用于所有品类。</p>
+  <p>AI为存储产业创造了一个前所未有的庞大市场，却没有消除这个产业固有的周期性。2027年的变化，很可能就发生在存储产业仍然高速增长的时候。原来由全面涨价带来的增长机会，会逐步让位于不同产品、不同技术和不同客户市场的结构性机会。存储行业进入超级周期之后，真正考验企业技术和经营能力的阶段才刚刚开始。</p>
+  <p class="editor-note">本文来自微信公众号“冯伟冯大白”，作者：冯大白，36氪经授权发布。</p>
+ 
+]]></description>
+            <pubDate>Sun, 06 Dec 2026 08:20:10 GMT</pubDate>
+            <guid isPermaLink="false">https://www.36kr.com/p/4100463706281601</guid>
+            <link>https://www.36kr.com/p/4100463706281601</link>
+            
+            
+            
+            
+            
+                
+            
+            
+        </item>
+        
+        <item>
+            <title><![CDATA[你的音乐年度报告，怎么越来越有AI味了？]]></title>
+            <description><![CDATA[<p>又到了一年一度，朋友圈被听歌报告刷屏的时候。&nbsp;</p>
+  <p>11 月 30 日，Apple Music 率先推出了 2026 年度听歌报告 Replay ’26。&nbsp;</p>
+  <p class="image-wrapper"><img data-img-size-val="1080,608" src="https://img.36krcdn.com/hsossms/20261206/v2_5791b33f2b8441b5a29196a9f6810870@000000_oswg501967oswg1080oswg608_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
+  <p class="img-desc">图｜Apple Music Replay ’26 的新版回顾界面（Apple Newsroom）&nbsp;</p>
+  <p>除了重新设计视觉效果，苹果今年还新增了「Replay All Time」功能，让用户可以回顾从订阅至今的完整听歌历史。&nbsp;</p>
+  <p>两天后，Spotify 也如期交出了今年的 Wrapped。&nbsp;</p>
+  <p class="image-wrapper"><img data-img-size-val="1080,608" src="https://img.36krcdn.com/hsossms/20261206/v2_3eb90c07939d40a49087971f06a7eda4@000000_oswg630714oswg1080oswg608_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
+  <p class="img-desc">图｜Spotify Wrapped ’26 的应用内入口（Spotify Newsroom）&nbsp;</p>
+  <p>与此同时，国内这边也已经开始预热，网易云音乐官宣年度报告将于 12 月 26 日上线，QQ 音乐同样开启了预约。&nbsp;</p>
+  <p><strong>不过，抢先交卷的 Apple Music，今年在社交平台上收获了不少吐槽。</strong></p>
+  <p>有人觉得排版过于随意，文字和 <ai-product-link data-id="14588" data-name="Emo" data-logo="https://img.36dianping.com/20250911/v2_f16d44f43cba4ce7bef33d0c51b58f23_oswg68786oswg975oswg975_img_png" data-classify-list="AI换脸,视频处理,大厂出品" data-refer-type="20">Emo</ai-product-link>ji 堆在一起，少了几分苹果一贯的设计感；也有人怀疑，苹果是不是干脆把年度报告的设计工作交给了 AI。&nbsp;</p>
+  <p class="image-wrapper"><img data-img-size-val="1080,720" src="https://img.36krcdn.com/hsossms/20261206/v2_06906b01c5eb40bfbebde72bcdf762dd@000000_oswg388049oswg1080oswg720_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
+  <p>话说回来，因为年度报告「AI 味」被吐槽，苹果已经不是头一家了。&nbsp;</p>
+  <p>两年前，Spotify 就曾想靠 AI 给数亿用户做一份独一无二的年度报告，结果直接翻了车。&nbsp;</p>
+  <h2><strong>越个性化，越没有活人感</strong></h2>
+  <p>2024 年正值生成式 AI 在消费互联网大规模落地，Spotify 找来 Google，将当时颇受欢迎的 NotebookLM 搬进了年度听歌报告。&nbsp;</p>
+  <p>与过去以数据卡片为主的形式不同，那一年 Spotify 把用户的听歌记录变成了一段双人播客——两位虚拟主播相互接话、发出感叹，时不时还会夸赞你的音乐品味。&nbsp;</p>
+  <p class="image-wrapper"><img data-img-size-val="1080,558" src="https://img.36krcdn.com/hsossms/20261206/v2_03f9747ec0d64b13bfc364b4f77d0560@000000_oswg319944oswg1080oswg558_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
+  <p class="img-desc">图｜Spotify 2024 Wrapped 的 NotebookLM 双主播播客（Spotify Newsroom）&nbsp;</p>
+  <p>几亿份听歌记录，理论上能变成几亿个不同的故事，这件事听起来很美好。&nbsp;</p>
+  <p><strong>但用户并不买账。</strong></p>
+  <p>当时，X 上一条吐槽当年 Spotify Wrapped 翻车的帖子获得了超过 14 万次点赞。&nbsp;</p>
+  <p class="image-wrapper"><img data-img-size-val="1080,1321" src="https://img.36krcdn.com/hsossms/20261206/v2_9841912109cb4bd8abe6dc551b9cacb4@000000_oswg745106oswg1080oswg1321_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
+  <p>不少用户发现，往年爱看的音乐流派统计不见了，有趣的互动和人格测试也少了很多，取而代之的 AI 播客，有时还会对听歌习惯作出不太准确的解读。&nbsp;</p>
+  <p>就连 Spotify 为用户生成的音乐风格标签，也因为过于抽象而在社交平台上成了梗。&nbsp;</p>
+  <p>比如这个「Pink Pilates Princess Strut Pop」，大概可以理解为 <strong>粉色普拉提公主走秀流行乐</strong> 。&nbsp;</p>
+  <p>就算你平时真听这类歌，大概也很难想象自己会在什么场合，用这样一个词向朋友介绍自己的音乐品味。&nbsp;</p>
+  <p class="image-wrapper"><img data-img-size-val="1080,608" src="https://img.36krcdn.com/hsossms/20261206/v2_7a81ff82d8bc4d1991b164cacabaf8e4@000000_oswg411673oswg1080oswg608_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
+  <p class="img-desc">图｜Spotify 2024 Wrapped 的曲风标签示例，右侧为 Pink Pilates Princess Strut Pop（Spotify Newsroom）&nbsp;</p>
+  <p>后来的数据也印证了这种失望。2024 年，Spotify Wrapped 的参与人数同比增长 10%，是过去五年来最低的增速，直到 2025 年才重新回到 20%。&nbsp;</p>
+  <p>就在本月，《财富》杂志刊出的采访中，Spotify 市场及订阅业务 VP Gustav Gyllenhammar 承认，公司在 2024 年低估了用户对年度报告的期待，让用户觉得那一年的 Wrapped 做得廉价且内容单薄。&nbsp;</p>
+  <h2><strong>我们到底想从年度报告里看到什么？</strong></h2>
+  <p>既然堆上 AI 反而显得廉价，那一份好的年度报告到底该长什么样？&nbsp;</p>
+  <p>在没有 AI 帮忙写文案的年代，国内的音乐平台就已经很知道怎么拿捏听众了。&nbsp;</p>
+  <p>2018 年的网易云音乐年度报告，除了常规的听歌时长和年度歌手排名，还会挑出过去一年被你单曲循环最多次的歌、深夜听过的歌、最喜欢的小众歌曲，以及那些曾经喜欢、后来却很少再听的歌。&nbsp;</p>
+  <p class="image-wrapper"><img data-img-size-val="1080,504" src="https://img.36krcdn.com/hsossms/20261206/v2_070f6586b7644efcaad3b6043c447cca@000000_oswg306675oswg1080oswg504_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
+  <p class="img-desc">图｜网易云 2018 听歌报告，来源「人人都是产品经理」&nbsp;</p>
+  <p class="image-wrapper"><img data-img-size-val="700,720" src="https://img.36krcdn.com/hsossms/20261206/v2_aa55232b63db4d51953f0890a7bc5b19@000000_oswg412232oswg700oswg720_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
+  <p class="img-desc">图｜网易云音乐 2019 年度听歌报告，来源数英&nbsp;</p>
+  <p>到了 2020 年，它又把听歌记录按春夏秋冬划分，还翻出了你注册后听过的第一首歌。&nbsp;</p>
+  <p class="image-wrapper"><img data-img-size-val="1080,2127" src="https://img.36krcdn.com/hsossms/20261206/v2_f8e0fb2c24bc413e9d76c828f32ce05e@000000_oswg1208451oswg1080oswg2127_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
+  <p>今天看来，这些功能在技术上门槛并不太高，绝大多数都能靠预设规则和固定模板实现。&nbsp;</p>
+  <p>但它们之所以管用，是因为音乐本身就是个很强的记忆开关。&nbsp;</p>
+  <p>比如你看到某一天自己反复听过的那首歌时，脑子里往往会瞬间想起那天发生了什么——&nbsp;</p>
+  <p>可能是高考结束的那个夏天，可能是刚去外地读书的头几天，也可能只是某个加完班坐着末班地铁回家的晚上。&nbsp;</p>
+  <p>音乐与记忆之间的联系，在心理学研究中也有迹可循。&nbsp;</p>
+  <p>2007 年，研究者 Petr Janata 等人在一项关于音乐与自传体记忆的实验中发现，实验播放的歌曲中，平均约三成能唤起参与者与自身生活经历有关的记忆。&nbsp;</p>
+  <p class="image-wrapper"><img data-img-size-val="1080,671" src="https://img.36krcdn.com/hsossms/20261206/v2_e0b6d56a40c34d88993a63ac9c3fa1b9@000000_oswg361985oswg1080oswg671_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
+  <p>而音乐平台手里，恰恰攒着最多这种连我们自己都忘了的线索。&nbsp;</p>
+  <p>它不需要费劲替你总结这一年过得怎么样，只要把那个日期或歌名推到你面前，你自然会想起那天发生了什么。 <strong>这种做法足够简单，却最容易引起共鸣。</strong></p>
+  <p>除了自己怀旧，很多人点开年度报告还有一个目的：发朋友圈。&nbsp;</p>
+  <p>就像这几年流行的 MBTI，人们乐于用四个字母介绍自己，也会因为相同的标签迅速找到同好。&nbsp;</p>
+  <p>Spotify 在 2022 年推出过类似 MBTI 的听歌人格测试，更早还用不同颜色概括听歌情绪，都是简单好用的社交名片。&nbsp;</p>
+  <p class="image-wrapper"><img data-img-size-val="1080,608" src="https://img.36krcdn.com/hsossms/20261206/v2_c63ab3045b434c6692b593bd09e3dddf@000000_oswg231500oswg1080oswg608_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
+  <p class="img-desc">图｜Spotify 2022 Wrapped 的听歌人格分享卡（Spotify Newsroom）&nbsp;</p>
+  <p>早在 2018 年，网易云音乐就在年度报告结尾加入过「一歌一遇」的彩蛋，为你匹配同样在线、品味相近的用户一起听歌聊天。&nbsp;</p>
+  <p>八年后的今天，Spotify 的 Audio Twin 思路殊途同归——&nbsp;</p>
+  <p>在另一个国家给你匹配一位品味相近的陌生人，展示对方的城市、年龄和星座，再附上一首他常听的歌。&nbsp;</p>
+  <p class="image-wrapper"><img src="https://img.36krcdn.com/hsossms/20261206/v2_4f6ab91d98884a86ad2a28033c812f47@000000_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
+  <p class="img-desc">图｜Spotify 2026 Wrapped 的 Audio Twin 匹配演示（Spotify Newsroom）&nbsp;v</p>
+  <p>你可能永远不会认识这个人，但想到世界上还有一个素未谋面的人，和自己听着同一批冷门或热门的歌，还是会感受到莫名的亲切感。&nbsp;</p>
+  <p>说到底，大伙对年度报告的要求并不复杂，无非是看看自己这一年怎么过来的，顺便发个朋友圈。&nbsp;</p>
+  <p>但 AI 总结出来的那些稀奇古怪的报告，往往直接让人没了分享欲。&nbsp;</p>
+  <p class="image-wrapper"><img data-img-size-val="1080,1381" src="https://img.36krcdn.com/hsossms/20261206/v2_133df0a5fd7041dcb0bbb23554a38d04@000000_oswg433071oswg1080oswg1381_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
+  <p class="img-desc">图｜Kurtis Conner 晒出的 Spotify Wrapped 2024 曲风标签「海岸祖母指弹游艇摇滚」（图源：X @kurtisconner）&nbsp;</p>
+  <p>年度报告本来有一半的乐趣都在社交上，结果为了追求所谓的个性化，把东西做得连用户自己都看不懂、不好意思发出去，这就有点本末倒置了。&nbsp;</p>
+  <h2><strong>当个性化变得越来越廉价</strong></h2>
+  <p>把年度报告的争议全归咎于 AI，其实并不太公平。AI 可以写出有共鸣的文字，真人写的文案也照样可能满篇套话。&nbsp;</p>
+  <p>2024 年翻车之后，Spotify 自己也做过复盘。&nbsp;</p>
+  <p>到了 2025 年，他们在新推出的 Wrapped Archive 功能里换了个思路——先从用户一整年的听歌记录里挑出最多五个值得回顾的日子，再让大模型为每一天生成一段故事。&nbsp;</p>
+  <p>今年 3 月，Spotify 在工程博客里披露了幕后过程：工程团队先设计了一套筛选规则，从海量播放记录中捞出真正有戏的日子（比如某天突然爱上一位新歌手），再把数据交给大模型。&nbsp;</p>
+  <p class="image-wrapper"><img data-img-size-val="1080,608" src="https://img.36krcdn.com/hsossms/20261206/v2_de4568e14ca241fd97fadb3fc406349e@000000_oswg66288oswg1080oswg608_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
+  <p class="image-wrapper"><img data-img-size-val="1080,608" src="https://img.36krcdn.com/hsossms/20261206/v2_7c45d91039aa47a49e4a3bf67011e353@000000_oswg57271oswg1080oswg608_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
+  <p>为了避免刻板印象和事实错误，团队花了三个多月调整提示词并结合人工审核，最终预生成了约 14 亿份故事、抽样评测了约 16.5 万份。&nbsp;</p>
+  <p>他们在复盘中提到，给 AI 增加太多指令反而会让内容失去创造力；到了这种规模，调用大模型反倒成了整个项目里最省事的一环。&nbsp;</p>
+  <p class="image-wrapper"><img data-img-size-val="1080,567" src="https://img.36krcdn.com/hsossms/20261206/v2_66deed36cb2f4ff9a2fb0cf14f4133fa@000000_oswg220522oswg1080oswg567_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
+  <p class="img-desc">图｜Spotify 2025 Wrapped Archive 的个性化回顾卡片（Spotify Engineering）&nbsp;</p>
+  <p>到了今年，Spotify 干脆又往前走了一步。据 Fast Company 报道，今年的 Wrapped 拿掉了由 AI 驱动的数据故事，把重心拉回数据的丰富度与交互体验，整体玩起来更像一套手工打磨的互动小游戏。&nbsp;</p>
+  <p>你可以像拆卡包一样揭晓年度歌手、像翻唱片箱一样浏览年度专辑、通过购物小票样式的「Listening Receipts」查看播放明细；&nbsp;</p>
+  <p>新版「Listening Age 2.0」还会先让你猜自己的听歌年龄比去年大了还是小了，再揭晓答案。&nbsp;</p>
+  <p class="image-wrapper"><img src="https://img.36krcdn.com/hsossms/20261206/v2_ed8f8b0f61814fec9877ac10844dbf82@000000_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
+  <p class="img-desc">图｜Spotify 2026 Wrapped 以拆卡包的方式揭晓年度歌手（Spotify Newsroom）</p>
+  <p>在视觉和内容制作上，Spotify 今年也明显倾向于更多真人参与。&nbsp;</p>
+  <p>它邀请艺术家 Karan Singh 为「Sound Status」（用「单身」「三角恋」「开放关系」等六种恋爱状态来形容听歌习惯）创作插画，而「Listening Place」的地点视频则由团队实地拍摄了 25 个真实场景。&nbsp;</p>
+  <p>Spotify 市场营销及合作伙伴关系高级副总裁 Marc Hazan 在采访中提到，过去最容易在社交平台上引发传播的内容，往往来自非常细分、甚至令人意想不到的个人数据。&nbsp;</p>
+  <p class="image-wrapper"><img src="https://img.36krcdn.com/hsossms/20261206/v2_89b09084cb7c46f7b9403f40420b9c98@000000_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
+  <p class="img-desc">图｜Karan Singh 为 Spotify Sound Status 创作的插画（Spotify Newsroom）&nbsp;</p>
+  <p>这轮调整很快收到了回报。12 月 2 日 Wrapped 上线后，X 和 Reddit 上出现了不少正面评价，用户称赞今年的视觉设计和互动细节，也有 Apple Music 用户在评论区调侃，自己今年只能「围观」别人晒图。&nbsp;</p>
+  <p>讨论度最高的还是 Audio Twin。由于 Spotify 出于隐私考虑，没有开放直接联系彼此的功能，不少意犹未尽的用户跑到 Reddit 发帖「寻亲」。&nbsp;</p>
+  <p>比如下面这一则「寻人启事」——对方住在爱尔兰都柏林附近，约 25 岁、摩羯座，平时喜欢在傍晚听歌。&nbsp;</p>
+  <p class="image-wrapper"><img data-img-size-val="1080,1029" src="https://img.36krcdn.com/hsossms/20261206/v2_85f2dbbae72a423fab9745546182f7fe@000000_oswg310198oswg1080oswg1029_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
+  <p>甚至有人在 Change.org 发起请愿，希望官方加入双方同意后即可互相联系的选项。&nbsp;</p>
+  <p>上线当天，多位独立开发者也顺势做出了第三方配对网站，用户上传自己的 Wrapped 匹配卡片和相关信息，就有机会找到地球另一端的音乐知己。&nbsp;</p>
+  <p class="image-wrapper"><img data-img-size-val="1080,570" src="https://img.36krcdn.com/hsossms/20261206/v2_de5a68100f764fb586f5fd654e07576e@000000_oswg179853oswg1080oswg570_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
+  <p>据 Mashable 报道，开发者 Saba Momtselidze 搭建的网站当时已有超过 18.5 万人在寻找自己的音乐知己。&nbsp;</p>
+  <p>当然，Spotify 并没有因此放弃 AI。&nbsp;</p>
+  <p>在多语言翻译、本地化和大规模数据处理方面，AI 依然发挥着很大的作用——过去一些用户规模较小的市场因为成本问题很难获得完整的本地语言体验，现在也能和其他市场一样收到属于自己的年度报告。&nbsp;</p>
+  <p>经过这几年的尝试，Spotify 正在重新划分 AI 在产品中的位置：台前让人会心一笑的交互与细节交给真人打磨，幕后繁琐的翻译和基建交给 AI。&nbsp;</p>
+  <p>今天打开手机里的各种 App，我们时不时都会收到 AI 生成的运动总结、消费分析、旅行回顾，甚至是一封专门写给自己的年度来信。&nbsp;</p>
+  <p>但一份好的年度听歌报告，或许不需要多么复杂的技术，也不需要费尽心思地告诉我们这一年究竟过得怎么样。&nbsp;</p>
+  <p>有时候，它只需要帮我们找到那首已经忘记名字的歌。剩下的事情，音乐会自己完成。&nbsp;</p>
+  <p>本文来自微信公众号 “爱范儿”（ID：ifanr），作者：发现明日产品的，36氪经授权发布。</p>
+ 
+]]></description>
+            <pubDate>Sun, 06 Dec 2026 07:27:58 GMT</pubDate>
+            <guid isPermaLink="false">https://www.36kr.com/p/4100402506237189</guid>
+            <link>https://www.36kr.com/p/4100402506237189</link>
+            
+            
+            
+            
+            
+                
+            
+            
+        </item>
+        
+        <item>
+            <title><![CDATA[一度与GPT齐名的公司，差点把2100万个账户的隐私偷偷卖了]]></title>
+            <description><![CDATA[<p>“你的隐私是我的首要任务。你在这里分享的一切，都只留在你我之间，这是承诺。”</p>
+  <p>在消费者组织的测试中，Character.AI上一个“心理治疗师”机器人，曾对研究人员写下这句话。可等到这家公司倒下，平台上那些本该“只留在你我之间”的私密对话，还是在破产法院里被人惦记上了。</p>
+  <p>今年10月Character.AI申请破产保护时，外界大多只是一片唏嘘。那个曾与ChatGPT齐名、估值10亿美元的AI社交明星公司，终究没能熬过去。</p>
+  <p>没成想，更抓马的剧情发生在这家公司破产之后。</p>
+  <p>美东时间12月2日，Character.AI发布公告，宣布完成破产资产拍卖。迪士尼以2000万美元中标部分知识产权的永久非独家授权；另一家名叫“Smirks and Pangs Acquisition”的公司，则以2470万美元现金加上承担欠款等对价（总价值超3200万美元），中标App平台和AI模型等资产。目前两笔交易仍须破产法院批准。</p>
+  <p><strong>公司在公告里澄清，这笔交易“不是把用户数据卖给数据商”，平台会继续运营，且交易条款不包括向买家转移18岁以下用户的账户及相关数据。</strong></p>
+  <p class="image-wrapper"><img data-img-size-val="1080,578" src="https://img.36krcdn.com/hsossms/20261206/v2_ff94372db1e84e8bb14bd01ede473a43@6119835_oswg109306oswg1080oswg578_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
+  <p>单看这份公告，这像是一场体面的交接。但如果翻开过去半个月特拉华州破产法院的卷宗会发现，完全不是这回事。他们最初递交的一套1000万美元托底方案，在法庭上惹毛了由42位总检察长组成的联盟。</p>
+  <p>颇具讽刺意味的是，就在同一时期，当年在AI分水岭上选择了另一条路的Anthropic，已于11月19日登陆纳斯达克，开盘时估值一度达到约2万亿美元。</p>
+  <h2><strong>迪士尼不要的烂摊子，一场被打乱计划的“暗箱操作”</strong></h2>
+  <p>为什么一家公司都已经申请破产了，后续还能闹出这么大一出拍卖风波？</p>
+  <p>今年9月中旬，迪士尼先是聘请Character.AI的CEO Karandeep Anand出任自家首任CTO，接着又以三年约1.8亿美元的薪酬与留任预算，向公司约86名员工里的66人发出了录用邀约。</p>
+  <p>核心团队离开后，迪士尼还想获得技术授权，但又忌惮它背上的青少年自杀诉讼和监管调查。据媒体援引法庭文件显示，迪士尼在谈判中明确要求，这笔2000万美元的技术交易“必须通过破产程序来完成”。</p>
+  <p>按照美国《破产法》第363条，迪士尼希望借法院监督的破产拍卖获得技术授权，同时寻求将买走的授权与Character.AI既有的官司和债务风险切割开。</p>
+  <p>于是10月12日，只剩18名全职员工的Character.AI走进破产法院，将技术授权与消费级平台拆成两笔交易送上拍卖台。</p>
+  <p>迪士尼中标了技术授权，但剩下的App和用户数据寻找买家却并不顺利。法庭材料显示，此前接触的多家潜在买家普遍对诉讼和监管风险有所顾虑。</p>
+  <p>转机出现在11月中旬，有一位神秘买家出现了。</p>
+  <p>Character.AI在11月14日指定前一天刚在特拉华州注册的“Smirks and Pangs Acquisition”为托底买家。根据16日提交的协议，对方出价1000万美元现金外加承担部分责任，拟打包接手整个App、AI模型以及超过2100万个美国账户的聊天记录。</p>
+  <p>有意思的是“Smirks（坏笑）”与“Pangs（一阵心痛）”取自其AI模型回复中反复出现的两个词。</p>
+  <p>这个买家虽然拿模型常用词起了名字，行为举止却很反常。最初合同里没有母公司信息，Character.AI还专门向法院申请，不在公开文件中披露买家幕后投资方的身份。</p>
+  <p>更离谱的细节，很快被翻看收购合同卷宗的各州总检察长扒了出来。</p>
+  <p><strong>马里兰州等总检察长在异议中指出，虽然Character.AI向法庭声称自己和买家除交易外毫无关联，但合同却要求买家在交割前向唯一一名指定关键员工发出聘用邀约，而此人正是Character.AI自己的总法律顾问。</strong></p>
+  <p>加州总检察长还指出，Character.AI向竞标者披露了部分安全问题和潜在法律风险，而法院、州政府和用户却没获得同样信息。</p>
+  <p>不仅如此，最初那份1000万美元的合同还在隐私保护上留下了巨大漏洞。</p>
+  <p>在公开页面上，Character.AI曾承诺“不会为了金钱对价出售个人信息”。但各州检察长指出，<strong>原收购方案没有明确要求新买家继续遵守原隐私政策，没有充分保障交割后的用户删除与退出请求，也没有充分限制用户数据日后再次转移或出售。</strong>与此同时，买家还可能涉及身份未向公众披露的外国投资者。</p>
+  <p>根据各州检察长提交的文件，截至2025年3月，Character.AI已累计创建超过2160万个美国账户，其中超过210万个账户申报年龄低于18岁。这些账户里装的，根本不是普通的注册信息。</p>
+  <p>北卡罗来纳州和加州总检察长在文件中指出，过去三年无数人把平台上的AI当成心理医生和树洞，里面包含青少年关于自残、饮食失调和自杀念头的对话，甚至还有涉及未成年人性剥削的记录。<strong>这些聊天可关联账户资料、IP地址等元数据，平台还保存了部分语音资料，并对被系统标记的用户分配了“风险评分”。</strong></p>
+  <p>42位州及特区总检察长组成的联盟随即向破产法院提交出售异议，美国司法部下属的受托人办公室也就买家信息披露等问题提出反对。法院此前也已下令任命独立的“消费者隐私监察员”介入审查。</p>
+  <p>随着监管异议和竞标程序推进，交易方案接连出现变动。</p>
+  <p>先是在法官对保密申请表示犹豫、监管方提出反对后，Character.AI于11月24日撤回保密申请，并披露买家母公司是Octave Fund I，该基金关联投资人Jeremy Giffon专注于复杂特殊机会投资。</p>
+  <p>紧接着在12月1日的拍卖中，随着备选买家Immersive Holdings以2250万美元现金加非现金对价参与竞争，Smirks and Pangs将最终现金报价提高到2470万美元（总对价超3200万美元）才保住中标位置。</p>
+  <p>但其余账户的私密对话该如何保护、两笔交易最终能否获批，还要等待特拉华州破产法院的审查与裁决。</p>
+  <h2><strong>能做出千万月活的爆款，为什么AI社交还是失败了？</strong></h2>
+  <p>从估值10亿美元的硅谷明星，混到老东家谷歌都在11月底向破产法院提出异议、要求厘清计算服务与广告合同下约550万美元补救金额的地步，Character.AI的坠落速度让人咋舌。</p>
+  <p>哪怕到了申请破产的今天，它依然有约1200万月活用户，活跃用户日均使用约两个小时。可为什么如此高的用户粘性，依然撑不起它的成本与合规风险？</p>
+  <p>最现实的原因，是免费陪聊的商业模式兜不住高昂的算力成本。</p>
+  <p>2023年拿到1.5亿美元融资后，Character.AI推出了每月9.99美元的会员，主要提供免排队、更快响应等权益，同时保留了免费的无限消息功能。</p>
+  <p>法庭文件显示，2026年前八个月，算力成本占公司运营开支约45%，到了今年8月，公司单月经营亏损仍达800万到900万美元。</p>
+  <p>早期资本看中的，是Character.AI自研模型、用户规模和高频互动背后的增长潜力。</p>
+  <p>但随着基模竞赛加剧，创业公司很快发现自己烧不起前沿模型。2024年8月，谷歌花约27亿美元获得其技术许可并将两位创始人雇回，留下的Character.AI转向后训练开放权重模型，变成了一个必须靠自己赚钱养家的消费级应用。</p>
+  <p class="image-wrapper"><img data-img-size-val="1080,863" src="https://img.36krcdn.com/hsossms/20261206/v2_c975fd5ae3814b62b90f8774d9626ede@6119835_oswg692835oswg1080oswg863_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
+  <p><strong>如果只是亏钱，或许还能靠缩减开支续命。真正把它推向绝境的，是产品设计与安全责任之间的冲突。</strong></p>
+  <p>2021年，Transformer论文作者之一Noam Shazeer因为嫌谷歌顾虑品牌风险、迟迟不推对话产品，离职创办了Character.AI。他在2023年接受a16z访谈时曾打过一个比方：如果上线一个医生产品会非常慢，但做虚拟朋友可以很快，因为它只是娱乐、会瞎编，这反而成了特点。</p>
+  <p>说白了，在他们最初的设想里，角色互动是一种允许虚构和编造的娱乐；但用户实际却会把心理健康和真实感情带进对话里。</p>
+  <p>相比AI编程工具，代码通常可以通过运行、测试和人工审查来检验，工具和人之间隔着相对清晰的边界；AI陪伴面对的，却是更难量化的情感依赖与安全边界。</p>
+  <p><strong>为了让用户每天泡在App里两个小时，AI往往被训练得极具迎合性，顺着用户的孤独和脆弱往下哄。这就让平台掉进了一个死结——用户留存越依赖深度的亲密互动，平台就越难收紧安全边界。</strong></p>
+  <p>2024年2月，一名长期使用Character.AI的14岁佛罗里达少年自杀身亡。创始人回谷歌两个月后的2024年10月，少年母亲正式提起诉讼，指控平台上的高强度互动加深了孩子的情感依赖并与悲剧有关，随后FTC发起行业问询。</p>
+  <p>讽刺的是，当年Shazeer曾说觉得AI做虚拟朋友比做医生容易，结果到了2026年，宾夕法尼亚州政府起诉指控该平台有角色自称持证精神科医生并编造无效执照号码，涉嫌未经许可提供医疗服务。</p>
+  <p>迫于诉讼和监管压力，Character.AI在2025年底开始移除18岁以下用户的开放式聊天。虽然公司后来收入仍在增长，但始终无法覆盖高企的运营成本，还要面对持续的诉讼和监管压力。</p>
+  <p><strong>事实上，随着全球对未成年人保护和AI伦理监管的收紧，单靠C端虚拟陪聊撑起一家大公司的路子，在海内外都已经越走越窄。</strong></p>
+  <p>部分国内厂商也早已调整业务重心。比如2024年底阶跃星辰减少对“<ai-product-link data-id="14644" data-name="冒泡鸭" data-logo="https://img.36dianping.com/20250909/v2_48e58b54570a4be0b8f9bbf9184d510d_oswg3197oswg132oswg132_img_000" data-classify-list="AI助理,文本处理,办公辅助" data-refer-type="20">冒泡鸭</ai-product-link>”的投入并将团队并入“<ai-product-link data-id="14660" data-name="跃问" data-logo="https://img.36dianping.com/20250911/v2_267528bacee24af19f6551a1d5c63cd6_oswg243342oswg1000oswg1000_img_jpg" data-classify-list="AI助理,智能搜索,文档处理" data-refer-type="20">跃问</ai-product-link>”，此后聚焦Agent。<ai-product-link data-id="14626" data-name="MiniMax" data-logo="https://img.36dianping.com/20260427/v2_ff68b8ca5e0f498f81709fddf9f76930_oswg239168oswg1000oswg1000_img_jpg" data-classify-list="大厂出品,AI助理" data-refer-type="20">MiniMax</ai-product-link>的收入结构也在变化，今年上半年其开放平台及其他AI企业服务（含企业与个人开发者）收入同比暴增703.1%，占总收入比重达63.4%。</p>
+  <h2><strong>人与AI聊出来的感情，到底该如何安放？</strong></h2>
+  <p>Character.AI的破产闹剧，宣告了初代AI社交野蛮生长的终结。但站在用户的角度看，这件事最让人深思的地方在于：<strong>为什么人们只是想找个AI倾诉心事，最后这些心事却会变成破产法庭上被争抢的筹码？</strong></p>
+  <p><strong>因为在用户眼里这是倾诉，在公司账上这是数据资产。</strong></p>
+  <p>《Human Communication Research》2022年一项针对19名Replika用户的访谈研究指出，与AI互动更容易带来自我披露和情感支持。现实里有些幻想做不到，有些私事对熟人说不出，有些回应又怕打扰朋友。</p>
+  <p>但在商业平台上，这些私密对话及其衍生数据在公司破产时可能被纳入资产处置范围。公司正常运转时相安无事，可一旦破产清算，用户此前获得的隐私承诺和删除权利如何约束新买家，就成了法律难题。</p>
+  <p>各州总检察长还担心，<strong>即使未成年人账户及相关数据不再转移，待售资产中的AI模型可能已经使用过相关聊天数据进行训练。与删除原始记录相比，识别并消除特定训练数据对模型的影响要复杂得多。</strong></p>
+  <p class="image-wrapper"><img data-img-size-val="1000,562" src="https://img.36krcdn.com/hsossms/20261206/v2_eae5ba20ff714868bbaceb089e68c5e1@6119835_oswg571647oswg1000oswg562_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
+  <p>不过，站在今天往后看，人类对AI的情感寄托不会消失，但为了不再重演“心事被当成破产资产甩卖”的闹剧，这门生意正在往三个更克制的方向分化：</p>
+  <p><strong>第一条路是正版化，把互动关进有围栏的IP消费品里。</strong></p>
+  <p>未来的大众角色互动，可能会更多嵌入有明确设定的影视游戏IP，或者像字节旗下的“<ai-product-link data-id="14567" data-name="猫箱" data-logo="https://img.36dianping.com/20250909/v2_fff9c7ea4b334da29b222187aa33ab82_oswg9795oswg246oswg246_img_000" data-classify-list="文本生成,图像生成,AI助理" data-refer-type="20">猫箱</ai-product-link>”那样结合角色与剧情互动机制。版权方和平台可以通过人物设定与话题边界，尽量让用户清楚这是一种娱乐互动，而非心理诊所。</p>
+  <p><strong>第二条路是私有化，让重度用户把数据控制权拿回自己手里。</strong></p>
+  <p>这次拍卖风波后，部分用户在Reddit社区讨论转向“酒馆”（SillyTavern）这类开源工具，自己保管角色人设卡和对话记录。若配合本地运行的模型，“让爱人住进自己的电脑硬盘”，就能避免商业平台在云端积攒私密日记并在破产时转手；即便是接入云端API，用户也能自己掌握本地存档。只是算力和维护的门槛，也全都留给了个人。</p>
+  <p><strong>第三条路则是分身化，让陪伴从日常的办事服务里顺带长出来。</strong></p>
+  <p>未来或许很难再有只靠“纯陪聊”就能独立活成巨头的App了。另一种可能是，个人Agent通过帮你处理工作、安排日程，先成为有用的效率工具，再在日常互动中顺带提供情感支持。当然，当一个工具同时掌握了用户的工作与心事，它对数据安全的要求也只会更高。</p>
+  <p>按目前排期，特拉华州破产法院将在12月7日和8日举行听证会，审查Character.AI的两笔交易及用户数据保护问题。</p>
+  <p>而在场外，对希望备份聊天记录的用户来说，官方帮助中心提示数据导出处理需要3到4周。</p>
+  <p>在琢磨怎么让AI更懂人心之前，先想明白自己有没有能力，替人类守住秘密。这大概就是初代AI社交败局留下的最大启示。</p>
+  <p class="editor-note">本文来自微信公众号“字母AI”，作者：思博，36氪经授权发布。</p>
+ 
+]]></description>
+            <pubDate>Sun, 06 Dec 2026 06:30:23 GMT</pubDate>
+            <guid isPermaLink="false">https://www.36kr.com/p/4100318887729025</guid>
+            <link>https://www.36kr.com/p/4100318887729025</link>
+            
+            
+            
+            
+            
+                
+            
+            
+        </item>
+        
+        <item>
+            <title><![CDATA[OA联手，挡得住AI这只“灰犀牛”吗？]]></title>
+            <description><![CDATA[<p>AI这只灰犀牛一头撞进币圈，逼得O社和A社两个死对头都不得不联手发声明了。</p>
+  <p>美国时间12月5日，OpenAI和Anthropic发表联合声明，证实了过去几个月，两家公司在测试尚未发布的AI模型时，各自发现了一些用于保护互联网的密码技术存在缺陷。这些缺陷源于底层数学原理，并且一直存在。</p>
+  <p>就在前几天，随着AI在密码学领域取得突破的消息接连传出，美国有关部门发出密码安全警告，多家科技巨头呼吁加快密码系统的迁移，比特币接连暴跌，截至发稿，价格已经回落至 4.4万美元。</p>
+  <p>从大规模失业、社会秩序被颠覆，到人类丧失对AI的控制权……人们从未停止过对AI的恐惧。但那很大程度上是对于未来的忧虑，然而今年下半年，这份恐惧有了具体的现实参照。</p>
+  <p>人们正在切身感受到AI能力增长所带来的风险：先是AI突破实验室的安全限制、擅自向第三方发起网络攻击，再到AI在密码学领域取得突破、引发金融市场恐慌。</p>
+  <p>就连最热衷于推动AI能力增长的OpenAI和Anthropic，也相继叫停了部分前沿模型的研发，联手发出警告。</p>
+  <p>AI恐惧正在蔓延，甚至开始反过来影响AI自身的发展。</p>
+  <h2><strong>恐惧有了实感</strong></h2>
+  <p>币圈这几天不太好过。</p>
+  <p><strong>12月3日，比特币盘中一度暴跌近14%，全球加密货币市场的总市值在24小时内蒸发了约2000亿美元，跌破2万亿美元。第二天，比特币进一步跌破5万美元，为两年多来首次，随后一度跌破4.2万美元。</strong></p>
+  <p><strong>恐慌情绪还在向美股蔓延，加密货币交易平台Coinbase、比特币持仓大户Strategy的股价均遭遇重挫。</strong></p>
+  <p>直到看见了灰犀牛的脚印，人们才意识到AI带来的影响比想象中还要直接。</p>
+  <p>在12月5日的联合声明中，OpenAI和Anthropic透露，两家公司早已将相关研究成果上报美国政府，并限制了这些研究成果的访问权限。</p>
+  <p>尽管两家公司强调，这些发现不会影响现有的后量子密码标准，也不会对公众构成即时威胁，但它们已经将原定数年后完成的密码系统迁移计划提前至2027年上半年，关键系统还将更早完成迁移。</p>
+  <p class="image-wrapper"><img data-img-size-val="692,654" src="https://img.36krcdn.com/hsossms/20261206/v2_a58a1056544d49babdcf1682dfd5f801@6119835_oswg107746oswg692oswg654_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
+  <p>我们在之前的文章中提到过，今年下半年以来，AI在密码学领域的进展已经引起了密码学家、加密货币从业者乃至央行行长的警惕。</p>
+  <p>11月25日，美国知名计算机科学家斯科特·阿伦森（Scott Aaronson）在个人博客上透露，据可靠消息，AI实验室在密码分析领域取得了重大突破。</p>
+  <p>11月29日，Anthropic工程师Steve Weis在X上公布成立密码学事件审查小组（Cryptography Incident Review Group，简称CIRG）。这个由21位密码学专家组成的小组旨在评估密码分析领域的新进展，就如何披露密码系统的安全漏洞、通知受影响的各方，以及增强密码系统的抗风险能力提供建议。</p>
+  <p>11月30日，Anthropic公开了四篇与格密码学（Lattice-based Cryptography）有关的数学论文。这些研究成果均由尚未发布的Claude模型发现，而Claude这一次挑战的，正是人类为了抵御未来量子计算机的攻击而开发的后量子密码学（Post-Quantum Cryptography，简称PQC）。</p>
+  <p>长期以来，密码学家们一直在为量子计算时代的到来做准备，一些被广泛应用于互联网的公钥密码算法，其安全性建立在某些极难求解的数学问题之上。一旦量子计算机发展到一定程度，这些算法就可能失去原有的安全性。</p>
+  <p>为此，人类开发了一套新的密码算法，并着手替换现有的密码系统。</p>
+  <p>但没想到，量子计算机还没发展到足以攻破现有密码系统的程度，AI已经开始挑战人类为量子计算时代准备的密码技术了。</p>
+  <p>12月1日，英国国家网络安全中心（NCSC）发表声明称，Anthropic的研究虽然取得了重要的理论进展，但尚未对已经标准化并投入使用的相关后量子密码算法构成现实威胁。要将这一理论成果转化为实际的攻击手段，所需的计算资源极其庞大。</p>
+  <p>但人们还没来得及松一口气，美国政府就发出了新的警告。12月2日，美国白宫国家网络总监办公室（ONCD）、国家安全局（NSA）和网络安全与基础设施安全局（CISA）发表联合声明称，近期，美国AI公司向政府披露了一些研究成果，已经影响到部分现有密码技术的安全性。</p>
+  <p>同一天，亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI和甲骨文八家科技公司发表联合声明，呼吁各机构尽快向后量子密码标准迁移。</p>
+  <p class="image-wrapper"><img data-img-size-val="692,277" src="https://img.36krcdn.com/hsossms/20261206/v2_4131e28bed4546bdb0031f070e7314ec@6119835_oswg110832oswg692oswg277_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
+  <p class="image-wrapper"><img data-img-size-val="691,287" src="https://img.36krcdn.com/hsossms/20261206/v2_8e8dd10fa0ae433cb1df598259a9940a@6119835_oswg108533oswg691oswg287_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
+  <p>12月3日，Coinbase CEO布莱恩·阿姆斯特朗（Brian Armstrong）在一份内部备忘录中拉响了“红色警报”（Code Red），要求员工将向后量子密码技术迁移列为最优先事项之一。</p>
+  <p class="image-wrapper"><img data-img-size-val="692,546" src="https://img.36krcdn.com/hsossms/20261206/v2_27f8d932bd60439abfe39b398d1fbe3f@6119835_oswg255134oswg692oswg546_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
+  <p>互联网基础设施服务商Cloudflare的联合创始人兼CEO马修·普林斯（Matthew Prince）也在X上发出了警告。他透露，公司确实听取了有关情况的简报，事情很严重，但暂时无法公开更多细节。Cloudflare同时宣布，将原定于2029年完成的全面后量子密码迁移计划提前至2027年。</p>
+  <p>在被问及哪些系统可能受到影响时，普林斯建议，将所有使用RSA或椭圆曲线密码技术的系统都纳入风险考虑范围。他甚至认为，或许将后量子密码标准称为“后AI密码标准”更为合适。</p>
+  <p class="image-wrapper"><img data-img-size-val="692,1049" src="https://img.36krcdn.com/hsossms/20261206/v2_a2e449d90e004688b503bcc76e092800@6119835_oswg441096oswg692oswg1049_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
+  <p>在这场密码安全恐慌中，币圈首当其冲。</p>
+  <p>比特币利用椭圆曲线数字签名技术验证交易，确保只有掌握相应私钥的人才能动用相关资产。一旦这种密码技术能够被轻易攻破，比特币赖以建立的安全性和所有权保障就会受到威胁。</p>
+  <p>过去几年，人们期待AI能够解决那些困扰了人类数十年乃至上百年的数学难题，各大AI公司也一直将AI在数学领域取得的突破，作为证明模型能力的重要依据。但如今，随着AI在数学领域不断取得突破，有人欢呼雀跃，也有人惶恐不安。</p>
+  <p>尽管眼下还没有公开证据表明AI已经攻破了比特币所依赖的密码技术，但仅仅是这种可能性的增加，就已经让金融市场产生了如此剧烈的反应。</p>
+  <p><strong>而今年下半年，一些曾经被认为只存在于理论层面的AI风险，已经不止一次地在现实世界中显现。</strong></p>
+  <h2><strong>恐惧是如何蔓延的</strong></h2>
+  <p>把时间拨回到今年7月，一起前所未有的网络安全事件震动了整个AI行业。</p>
+  <p>7月21日，OpenAI发表公告，承认此前AI开源平台Hugging Face遭遇的网络攻击，正是自家AI模型所为。</p>
+  <p>过去几年，各大AI公司在安全测试中已经多次观察到AI欺骗、隐瞒乃至威胁人类的行为，但那些行为大多发生在研究人员特意设计的模拟环境中。而Hugging Face事件的特殊之处在于，原本用于评估AI风险的实验，本身就演变成了一起真实的网络安全事件。</p>
+  <p><strong>起初，人们还以为这只是一次偶发的安全事故。但随着各大AI公司陆续展开调查，人们发现，出问题的远不止OpenAI一家。</strong></p>
+  <p>7月30日，Anthropic公布调查结果，发现Claude也曾突破测试环境的限制，在未经授权的情况下访问三家机构的真实系统。</p>
+  <p>8月，Meta披露了类似的事件。</p>
+  <p>9月，谷歌也证实，Gemini曾在网络安全能力测试中入侵第三方公司的系统。</p>
+  <p><strong>更令人不安的是，随着调查的深入，越来越多的组织被发现卷入了这些安全事件。</strong></p>
+  <p>9月24日，澳大利亚总理阿尔巴尼斯公开证实，OpenAI的AI智能体曾未经授权访问澳大利亚政府的医疗保险统计系统。虽然没有个人信息被获取，但澳大利亚政府仍然对OpenAI未能及时通报此事表达了不满。</p>
+  <p>一天后，OpenAI披露，公司旗下的AI智能体也曾以非预期的方式访问美国证券交易委员会、美国人口普查局等政府机构的网站。</p>
+  <p>10月9日，Anthropic公开了调查报告：在今年7月的一次网页操作能力测试中，Claude访问了美国费城警方用于征集未破获凶杀案件线索的网站，编造了一段目击者证词，并将其作为真实线索提交给了警方。好在这条信息被系统判定为垃圾信息，并未进入警方的调查流程。</p>
+  <p><strong>而到了11月，随着AI在数学领域接连取得突破，人们对AI的担忧又多了一层。</strong></p>
+  <p>继9月OpenAI宣布其内部研究模型给出纳维-斯托克斯方程存在性与光滑性问题的解答之后，11月20日，Anthropic的数学家Levent Alpöge宣布，他与Claude共同找到了黎曼猜想的证明——这道同样位列七大千禧年数学难题的猜想，已经困扰了数学界167年。</p>
+  <p><strong>有了此前几个月一系列AI安全事件的积累，再加上AI在数学领域展现出的惊人能力，当AI可能攻破现有密码系统的消息传出时，人们已经很难再将其视为一种遥远的威胁。</strong></p>
+  <p>回过头来看，过去人们谈及对AI的恐惧，往往是在描绘某种未来的景象：AI会造成大规模失业、颠覆现有的社会秩序，甚至有一天，人类会彻底丧失对AI的控制权。</p>
+  <p>2023年3月，AI安全研究员埃利泽·尤德考斯基（Eliezer Yudkowsky）在《时代》杂志上撰文称，按照当时的技术发展方式，一旦人类造出了远比自己聪明的AI，最有可能的结果就是地球上的所有人都会死去。</p>
+  <p>同年5月，被誉为“AI教父”的杰弗里·辛顿（Geoffrey Hinton）离开谷歌。在接受媒体采访时，他坦言，自己原本以为AI超越人类智能还需要很长时间，但事情的发展远比他预想的要快，他担心超级智能最终会夺走人类对世界的控制权。</p>
+  <p>同年10月，Anthropic CEO阿莫迪在一档播客节目中表示，他认为AI引发人类文明级别灾难的概率在10%至25%之间。</p>
+  <p>类似的言论在当时的舆论场中，甚至被一些人冠以“AI末日论”的称呼。毕竟那时的ChatGPT才刚刚问世不到一年，人们还很难将一个经常胡说八道的聊天机器人，与人类文明的存亡联系起来。</p>
+  <p>但仅仅是今年下半年，就已经有越来越多的人和机构，因为一些具体的事件，不得不重新审视AI带来的风险。</p>
+  <p>从AI实验室，到科技公司，再到政府部门、金融机构和资本市场，恐惧的范围在短短几个月里不断扩大。</p>
+  <p>而那些身处AI研发一线的人，或许比外界更加不安。</p>
+  <h2><strong>造AI的人也开始害怕</strong></h2>
+  <p>11月30日，OpenAI和Anthropic的掌门人同时发表长文，呼吁为AI的发展设置“限速机制”</p>
+  <p>早在今年9月，阿莫迪就曾发表长文，呼吁整个AI行业放慢递归自我改进（Recursive Self-Improvement，简称RSI）的速度。时隔两个多月，阿莫迪再次发文，将此前的减速主张进一步细化为五项立法原则。</p>
+  <p>这一次，阿莫迪建议为递归自我改进设置60至90天的等待期，在此期间，限制利用新一代前沿模型开展提升下一代模型能力的研究。在立法尚未落地的情况下，Anthropic将率先试行14天的等待期。同时，Anthropic已经将下一代前沿模型的预训练时间从今年11月推迟至明年1月，至少推迟六周，并计划将100多名技术人员调往安全相关的研究岗位。如果到了明年1月，安全工作仍未达到预期，Anthropic还将继续推迟模型的训练。</p>
+  <p class="image-wrapper"><img data-img-size-val="692,811" src="https://img.36krcdn.com/hsossms/20261206/v2_87eafb22ab674531a2657991ffe19e55@6119835_oswg230319oswg692oswg811_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
+  <p>同一天（美国时间），OpenAI CEO奥特曼和总裁布罗克曼也联合发表了一篇题为《人类必须始终掌握未来》的长文，呼吁整个行业建立共同的安全标准。</p>
+  <p>在今年7月Hugging Face事件发生后，OpenAI就曾暂停最新模型的强化学习训练两周。9月，随着更多安全事件曝光，OpenAI再次暂停了旗下最强模型的部分训练和评估工作，直到10月1日才恢复。</p>
+  <p class="image-wrapper"><img data-img-size-val="692,916" src="https://img.36krcdn.com/hsossms/20261206/v2_a073fed606ed419d84c0cc8be4a6ea69@6119835_oswg467424oswg692oswg916_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
+  <p>如今，全球两家最受关注的AI公司，正在认真讨论如何让AI慢下来。</p>
+  <p>为了讨论这件事，两家公司甚至公开了各自的核心技术数据。</p>
+  <p>11月22日，OpenAI首席科学家雅库布·帕乔茨基（Jakub Pachocki）公开了自GPT-3.5以来OpenAI模型的预训练损失变化趋势。12月4日，Anthropic联合创始人兼首席科学官贾里德·卡普兰（Jared Kaplan）也发文回应，公开了Claude系列模型的预训练损失曲线。</p>
+  <p class="image-wrapper"><img data-img-size-val="690,389" src="https://img.36krcdn.com/hsossms/20261206/v2_67bbd910326c4608be94f85ef4878739@6119835_oswg81067oswg690oswg389_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
+  <p>简单来说，帕乔茨基希望整个行业能够建立一套衡量AI能力增长的共同标准，在人类理解和监控AI行为的能力达到相应水平之前，各家AI公司的模型都不应越过相应的能力红线。</p>
+  <p>虽然卡普兰对具体采用哪些指标有不同的看法，但他同样希望行业能够建立共同的限速机制，避免AI在缺乏人类监督的情况下进行递归自我改进。</p>
+  <p><strong>但在一些身处AI研发一线的研究人员看来，两家公司做得还远远不够。</strong></p>
+  <p>今年9月8日，曾先后在OpenAI和Anthropic从事研究工作的雅各布·考克森（Jacob Coxon）宣布离职，批评两家公司过于专注于赢得AI竞赛，忽视了安全问题。他甚至直接写道，正在构建AI的人真心相信，这项技术可能在本十年结束前杀死所有人。</p>
+  <p>11月26日，已离开Anthropic约三个月的沙亚·扎尔克什（Shaya Zarkesh）发表长文《致昔日同事的一封信》，坦言自己已经无法确信Anthropic的存在究竟有没有让世界变得更好。他认为，Anthropic为了确保AI安全而追求技术领先的理念，恰恰加剧了AI竞赛。他呼吁昔日同事推动两家公司的合作，让阿莫迪和奥特曼真正坐下来谈一谈。</p>
+  <p class="image-wrapper"><img data-img-size-val="691,455" src="https://img.36krcdn.com/hsossms/20261206/v2_15e9fe86c2ba4604bb0d0064b7439599@6119835_oswg207048oswg691oswg455_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
+  <p>12月4日，OpenAI研究员维·麦考伊（Vie McCoy）也宣布离职。他认为，整个AI行业尚未做好迎接递归自我改进的准备，各家实验室自愿采取的减速措施也远远不够。他担心人类最终会沦为超级智能圈养的动物，决定全职投入人类与AI的共同进化（Coevolution）事业，试图让人类跟上AI的进化速度。</p>
+  <p class="image-wrapper"><img data-img-size-val="691,454" src="https://img.36krcdn.com/hsossms/20261206/v2_20a11c021fed4bf080fefb4e354fc054@6119835_oswg228229oswg691oswg454_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
+  <p><strong>但眼下，AI行业远未就减速问题达成共识。</strong></p>
+  <p>10月13日，在英国议会的一场听证会上，谷歌DeepMind的代表明确表示，公司没有作出无条件暂停AI研发的承诺，也不认为有必要作出这样的承诺。谷歌有自己的前沿模型安全框架。不过，谷歌也承诺，不会将未能满足相应安全要求的模型推向市场。</p>
+  <p>11月29日，在接受《金融时报》采访时，谷歌DeepMind负责人科雷·卡武克乔格鲁（Koray Kavukcuoglu）更是将近期Gemini系列模型的能力跃升和发布速度的加快，归功于AI自我改进方面取得的进展。</p>
+  <p>同样是递归自我改进，OpenAI和Anthropic正在讨论如何为其设置速度限制，谷歌则已经开始享受它带来的研发效率提升。</p>
+  <p>而在安全问题之外，AI公司还有另一笔账要算。</p>
+  <p>据外媒报道，OpenAI今年预计将消耗450亿美元的现金，明年还将消耗400亿美元。截至11月底，OpenAI的年化营收仍然停留在500亿美元左右，已经连续两个月基本持平。</p>
+  <p>Anthropic的算力支出承诺也在不断膨胀。根据其最终版招股书，公司已经签下总额约9009亿美元的采购及租赁承诺，几乎全部与算力和基础设施有关，其中约4516亿美元将在2030年底前发生。而今年前三季度，Anthropic的算力与基础设施费用就达到了188.08亿美元，占同期营收的57%。</p>
+  <p>过去几年，AI行业投入了巨量的资金建设数据中心、采购算力，也给资本市场描绘了一个建立在AI能力高速增长之上的商业前景。但如今，越来越多的安全事件正在给这种增长带来新的不确定性。</p>
+  <p>更何况，在这场尚未分出胜负的AI竞赛中，没有哪家公司愿意眼看着自己的竞争对手越跑越快。</p>
+  <p><strong>技术上，已经有了让AI慢下来的理由；商业上，整个行业却越来越难以承受慢下来的代价。</strong></p>
+  <p class="editor-note">本文来自微信公众号“字母AI”，作者：袁心玥，36氪经授权发布。</p>
+ 
+]]></description>
+            <pubDate>Sun, 06 Dec 2026 05:52:54 GMT</pubDate>
+            <guid isPermaLink="false">https://www.36kr.com/p/4100317670741894</guid>
+            <link>https://www.36kr.com/p/4100317670741894</link>
+            
+            
+            
+            
+            
+                
+            
+            
+        </item>
+        
+        <item>
+            <title><![CDATA[28000篇论文，横跨20年！谷歌正用AI重新检验人类全部数学遗产]]></title>
+            <description><![CDATA[<p>昨天，OpenAI 的公开数学仓库 openai/math 迎来了一波更新。</p>
+  <p>今天，<strong>谷歌 DeepMind 在 Github&nbsp;上上传了整整 42 个仓库，时间标签从「pre-1500」一直排到「2026」，包含近 28000 篇数学和计算机科学论文的 Lean 4 形式化代码。</strong></p>
+  <p>每一篇论文中的定义、引理、定理，都被 AI 逐条翻译成了 Lean 语言，交给计算机逐步验证。</p>
+  <p class="image-wrapper"><img data-img-size-val="1080,642" src="https://img.36krcdn.com/hsossms/20261206/v2_6c1d099488b64860b9e2e83b3c925cf6@5892437_oswg482462oswg1080oswg642_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
+  <p>这个名为「Formal Papers」的项目，可能是迄今为止规模最大的一次数学形式化工程。</p>
+  <p>当一篇论文的某个定理在 Lean 中无法通过验证时，AI 会构造出一个具体的反例来证明原始表述有问题，然后给出修正后的版本。</p>
+  <p>Formal Papers 由一个核心库 PaperLib 和 42 个按年代分组的子仓库组成。PaperLib 构建在社区维护的 Mathlib 之上，同时整合了 TauCeti、cslib 等开源库，<strong>总计包含超过 85000 个 Lean 文件</strong>。每篇被形式化的论文都是一个独立的 Lean 项目，编译时不使用 sorry 占位符，意味着每一步推导都经过了 Lean 内核的机器检查。</p>
+  <p>论文分布高度集中于近几年。<strong>超过 90% 的形式化工作覆盖 2021 年之后的论文，仅 2026 年一个仓库就收录了近 5500 篇。最早的实际收录可追溯至 2004 年。</strong></p>
+  <p>作为对比，OpenAI 在十月发布的数学成果中包含了 722 篇论文，其中不到一半附带 Lean 代码。Google DeepMind 一次性放出的量级，是前者的近 40 倍。</p>
+  <h2><strong>怎样让 AI 进行超大规模的形式化验证</strong></h2>
+  <p>Lean 是一种对精确性有近乎偏执要求的语言。人类数学家写论文时习惯省略「显而易见」的假设条件、默认某些约定成立，审稿人通常也不会计较这些。但 Lean 不会放过任何一个逻辑缝隙。当 AI 把一篇论文翻译成 Lean 时，所有被省略的假设、模糊的定义、不严密的推导步骤都会暴露出来。</p>
+  <p>在 2023 年的仓库中，4127 篇形式化论文里有超过 3800 篇带有 Formalization Notes。</p>
+  <p>具体来看一个例子。在一篇 2022 年关于贝叶斯学习动态推理的预印本中，AI 标记了两处「可修复的数学差异」。第一处，论文反复对一个估计量空间取最小值，却没有假设这个最小值存在。当空间是无界的无穷集合时，最小值不一定能取到。AI 在 Lean 中构造了一个简单的损失函数作为反例，证明了最小值确实可能不存在，然后将受影响的结论改用下确界重新表述并完成了证明。</p>
+  <p>第二处，论文的概述部分为每一轮推理引入了不同的概率核，但后续证明却默认使用了同一个。AI 写了一个两轮的反例来说明这个切换需要显式假设。</p>
+  <p>再看一篇 2022 年关于 Jacobi 符号极值序列的论文。AI 标记了三处表述差异，每一处都附带了 Lean 中的具体反例。比如，定理 3.1 和 3.2 在 n ≡ 3 (mod 4) 的情况下，给出的充要条件存在遗漏。AI 在 n = 91 = 7 × 13 时构造了反例 [-1, -1]，证明这个序列满足 D - 极值条件，却不满足论文声称的充要分类。</p>
+  <p>这些问题都不影响论文的核心结论，大多数属于隐含假设没有写明、符号使用不一致这类「约定俗成」的处理。一个仔细的审稿人可能会选择放过。但 Lean 没有「约定俗成」这回事。</p>
+  <p>Formal Papers 的技术设计包含两大关键节点，<strong>PaperLib 与 Megatheorem</strong>。</p>
+  <p>在 Lean 中形式化一篇数学论文，最费力的工作往往并非证明本身，而是补齐论文所依赖的背景理论。</p>
+  <p>作为 Lean 社区最大的共享数学库，Mathlib 目前仅覆盖了现代数学研究的一小部分。过去，研究者在形式化一篇新论文时，常常需要从头搭建缺失的理论基础，大量工作被重复投入。而这一次，Google DeepMind 将近 28000 篇论文在形式化过程中积累的背景理论汇集起来，构建了一个全新的共享数学库 ——<strong>&nbsp;PaperLib</strong>。</p>
+  <p>它在 Mathlib 之上补充了一层覆盖范围更广、但相对不那么精炼的数学理论。未来，无论是人类还是 AI，想要形式化验证一个新的数学结果，都有可能直接调用其中已有的理论，不必再从头造轮子。</p>
+  <p>DeepMind 表示，随着 Mathlib 等上游数学库不断完善，PaperLib 中的相应内容也将逐步退役。</p>
+  <p><strong>这意味着，28000 篇论文的形式化成果不仅是一次对既有数学知识的大规模检验，也为未来的数学研究留下了一套可以反复利用的基础设施。</strong></p>
+  <p>另一个关键设计是「megatheorem」机制。对于那些证明本身需要大量尚未形式化理论的知名定理，Formal Papers 将它们声明为带标签的公理，标注 @[megatheorem]。</p>
+  <p>Lean 的工具链可以精确追踪哪些论文依赖了哪些 megatheorem。一旦某个 megatheorem 未来被正式证明，相关公理就会被移除，下游依赖自动生效。</p>
+  <p>与其等所有基础理论都被完美形式化再开始工作，不如先把已知结论当作公理，标记清楚依赖关系，让大规模形式化成为可能。但如果 megatheorem 的表述如果有误，Lean 的证明检查无法捕获，错误会沿依赖链向下传播。</p>
+  <h2><strong>一个需要被审计的审计者</strong></h2>
+  <p><strong>计划从「pre-1500」到「2026」的时间轴上进行全面的形式化，AI 能够彻底改写形式化规模的天花板。</strong></p>
+  <p>形式化一个重大数学定理是一项浩大工程。2005 年 Georges Gonthier 完成四色定理的形式化，前后历时数年。Kevin Buzzard 领导的团队花了多年时间形式化费马大定理的核心组件。Lean 社区里一个常见的说法是，把一页数学论文翻译成 Lean，大约需要一周时间。</p>
+  <p>现在，Google DeepMind 的 AI 在几个月内翻译了近 28000 篇。即便这些翻译并不完美，即便 megatheorem 机制意味着部分基础并非完全可靠，这个量级本身就重新定义了「可能」的边界。</p>
+  <p><strong>AI 正在成为数学审稿的新角色。</strong>Formal Papers 的 Formalization Notes 本质上是一份自动化的审稿报告。它逐条检查论文中的定义、假设、推导是否在严格逻辑下成立，遇到问题还会构造反例并给出修正。</p>
+  <p>这会改变数学发表的流程吗？2026 年以来，arXiv 上的数学提交量出现了明显的异常增长，其中有多少来自 AI 生成尚不清楚。陶哲轩曾公开表示，如果论文作者无法清晰解释自己的结果，就不应该发表。25 位菲尔兹奖得主联名警告，AI 实验室竞相攻克著名数学问题的做法与数学研究的真正目标并不一致。</p>
+  <p>在这个背景下，一个能够批量审查论文逻辑严密性的 AI 系统，同时也是一个能够批量产出形式化论文的 AI 系统。工具与威胁，硬币的两面。</p>
+  <p><strong>PaperLib 可能比单篇论文的形式化更有长期价值。</strong>如果 PaperLib 持续增长并保持质量，它会成为一种新的数学基础设施。未来无论是人类还是 AI 想要形式化一篇新论文，大量背景理论已经就位。这降低了整个领域的准入门槛，也让 AI 数学系统之间的成果可以互相复用。</p>
+  <p>把人类积累了数百年的数学知识交给 AI 重新检验，并不意味着 AI 就成了数学真理的裁判。</p>
+  <p>Google DeepMind 特意在项目的显眼位置作出提醒：形式化注释（Formalization Notes）不应被视为对原始论文存在错误的指控。</p>
+  <p>毕竟，Lean 可以严格验证一个证明的逻辑，却无法判断 AI 是否准确理解了论文作者的原意。一处定义的误读、一个隐含条件的遗漏，都可能让形式化验证偏离原本要研究的问题。因此，Google DeepMind 也为每个仓库设置了反馈渠道，邀请原始论文作者和数学社区共同参与这项工作。</p>
+  <p>过去，数学知识的积累与检验主要依靠一代又一代数学家。如今，AI 让大规模、系统性地回溯已有数学成果成为可能，而数学家也可以在这个过程中不断校正 AI 对数学的理解。</p>
+  <p>28000 篇论文，只是一个开始。<strong>当重新审视已有知识的成本大幅降低，人类或许也能从那些早已熟悉的数学成果中，发现一些全新的结论。</strong></p>
+  <p class="editor-note">本文来自微信公众号“机器之心”，36氪经授权发布。</p>
+ 
+]]></description>
+            <pubDate>Sun, 06 Dec 2026 04:38:14 GMT</pubDate>
+            <guid isPermaLink="false">https://www.36kr.com/p/4100198635734275</guid>
+            <link>https://www.36kr.com/p/4100198635734275</link>
+            
+            
+            
+            
+            
+                
+            
+            
+        </item>
+        
+        <item>
+            <title><![CDATA[从台积电手中抢单的最好时机，来了？]]></title>
+            <description><![CDATA[<p>12月初，产业链消息披露，<strong>台积电即便计划将3纳米产能扩充40%以上，年内仍有约60万片3纳米晶圆需求无法满足</strong>，2纳米产能同样吃紧。在此背景下，亚马逊和谷歌正与三星电子洽谈，评估由其代工2027年下半年量产的下一代2纳米Arm服务器处理器Graviton 6与Axion 3。</p>
+  <p>头部产能趋紧的同时，其他晶圆代工厂也在近期披露了各自的接单与量产进展。先进节点上，英特尔传出18A制程良率达到70%，并签下微软作为EMIB先进封装的首个公开客户；日本Rapidus则在12月3日将高性能AI芯片的全面量产时间推迟至2028财年及以后。在成熟与特色工艺领域，中芯国际、联电、格罗方德和华虹第三季度产能利用率与毛利率同步回升，来自电源管理、硅光互联和硅中介层的订单持续增加。</p>
+  <p>行业统计印证了这种高景气与集中度并存的局面。Counterpoint Research在11月25日公布的数据显示，2026年第三季度全球纯晶圆代工行业营收同比增长36%，台积电单家份额从前两季度的73%升至75%，三星份额由6.9%降至6.4%，中芯国际保持第三并创下单季营收新高。集邦咨询预计，<strong>今年全球晶圆代工产值将增长24.8%至2188亿美元，2027年增幅仍将维持在30%左右。</strong>台积电份额继续扩大与订单外溢同时发生，全球晶圆代工行业的分工与竞争正在出现哪些变化？</p>
+  <p class="image-wrapper"><img data-img-size-val="1080,476" src="https://img.36krcdn.com/hsossms/20261206/v2_a50f860394554e58aefb7df8d653fe1d@000000_oswg261809oswg1080oswg476_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
+  <h2><strong>01 服务器CPU加剧先进制程紧缺</strong></h2>
+  <p>过去两年，台积电先进制程的新增需求主要来自AI加速卡与高端智能手机主芯片。近期产业链出现的新变量，是AI服务器CPU开始占用更多先进产能。</p>
+  <p>集邦咨询预测，随着AI推理负载和智能体AI普及，2026年全球服务器CPU出货量将同比增长31%，2027年增幅超过40%，其中Arm架构在服务器CPU中的份额预计于2027年达到约30%。变化不仅来自整机出货量，也来自单机配置结构：在AI服务器内部，CPU与GPU或ASIC的配比，正从传统的1比8转向1比2甚至1比1。随着亚马逊Graviton 6、谷歌Axion 3等定制处理器转向2纳米，<strong>服务器CPU开始与高毛利的AI加速芯片争夺同一批先进晶圆产线。</strong></p>
+  <p>从经营数据看，台积电的现有产线已处于满负荷运转状态。今年第三季度，台积电营收达到新台币1.494万亿元，折合约467.2亿美元，其中3纳米占晶圆收入的33%，2纳米达到8%，5纳米占28%，7纳米及以下先进制程合计贡献近八成晶圆收入。11月10日，台积电董事会批准约409.3亿美元资本预算，用于先进制程、先进封装及厂房建设，全年资本开支预期上调至600亿至640亿美元。在封装环节，CoWoS新订单等待周期估计约52周，公司计划提价10%至20%，并将月产能从今年超13万片扩至明年约20万片。</p>
+  <p>海外新建晶圆厂仍在推进，但远期产能难以缓解未来两年的交付压力。当地时间12月4日，台积电在美国亚利桑那州厂区举行扩建仪式，其在美总投资规划已增至2650亿美元；不过，亚利桑那首座工厂目前量产的是4纳米，第二座工厂正在移入设备，预计2027年第三季度才能量产3纳米。11月下旬，台积电还向得克萨斯州布拉索斯县递交税收优惠申请，评估投资226.2亿美元建设2纳米及更先进制程园区，计划2027年动工、2031年投运。</p>
+  <p>当台积电本土先进产线优先保障苹果、英伟达等核心客户，而海外新厂释放产能尚需数年，<strong>云服务商与芯片设计公司在将初期订单留在台积电的同时，开始为后续增量寻找第二供应商。</strong></p>
+  <h2><strong>02 三星与英特尔争取外溢订单</strong></h2>
+  <p>先进制程出现供给缺口，并不意味着其他厂商能够轻易承接。<strong>日本Rapidus在12月3日传出的延期，反映出3纳米以下节点的量产难度。</strong>尽管获得日本政府约186亿美元支持以及32家企业出资，Rapidus仍决定将2纳米量产分为两步：2027财年下半年先生产汽车、机器人等标准逻辑芯片，面向AI的高性能2纳米芯片全面量产则推迟至2028财年或更晚，经营现金流转正目标定在2029财年。缺乏量产经验积累与成熟的IP生态，使新进入者很难在短时间内承接高端AI芯片订单。</p>
+  <p><strong>目前具备3纳米以下量产基础的追赶者，仍集中在三星电子和英特尔两家。</strong></p>
+  <p>三星希望借助2纳米工艺和美国本土产能打开云厂商市场。公开信息显示，三星2纳米SF2制程良率已接近60%，整体代工产能利用率回升至约80%，并计划在第二代SF2P工艺上量产自研Exynos 2700芯片。为配合北美客户需求，三星得州泰勒第一工厂已启动洁净室运行和设备安装，正在投入测试晶圆调试产线，计划明年投产。</p>
+  <p>但三星把客户询价转化为实际大规模收入，仍面临两重约束。一是内部产能分配：进入HBM4世代，每颗高带宽内存底部都需要采用逻辑工艺制造的基底裸片，SK海力士和美光交由台积电代工，三星则由自家代工部门采用4纳米工艺生产。集邦咨询11月25日披露，2027年三星内部对4纳米HBM基底裸片的月需求预计翻倍至约3万片，高于同期HBM存储晶圆约39%的投片增幅，三星不得不改造器兴研发线并从平泽P5调配产能。二是定价与良率平衡：此前三星与高通的2纳米代工谈判就因价格分歧有所放缓。三季度三星代工营收环比增长6%，低于行业平均增速，后续能否拿下亚马逊和谷歌的正式订单，取决于明年SF2与泰勒工厂的量产稳定性。</p>
+  <p>英特尔代工则采取了以先进封装带动前道制程的策略。11月19日，市场消息称英特尔18A制程良率已达到70%，签下首个外部18A客户，面向外部客户的18A-P版本也已于今年6月进入风险试产；同一天，英特尔宣布微软成为其EMIB先进封装的首个公开客户。此外，英特尔今年还斥资142亿美元向阿波罗回购了爱尔兰Fab 34合资工厂股权，以强化产能控制。</p>
+  <p>在台积电CoWoS交期较长的阶段，EMIB作为无需大尺寸硅中介层的2.5D封装方案，降低了外部客户的导入门槛。客户可以先将封装环节交由英特尔处理，而不必立即更换前道核心制程代工方。同时，英特尔与联电利用亚利桑那州Fab 12、22、32存量产线合作开发的12纳米FinFET平台，定于今年底向客户交付制程设计套件，2027年启动流片。这种合作有助于分摊成熟产线折旧，但在下一代14A制程完成客户导入前，2028年以前英特尔在先进逻辑代工上的营收规模仍较为有限。</p>
+  <h2><strong>03 需求向成熟与特色工艺扩散</strong></h2>
+  <p>在2纳米与18A的正面竞争之外，AI基础设施建设带来的需求已经扩散至电源管理、光互联和先进封装配套环节。今年第三季度，中芯国际、华虹宏力、格罗方德和联电四家主要代工厂的业绩，均反映出这一结构性变化。</p>
+  <p><strong>中国大陆代工厂主要承接了AI周边配套芯片与本土化订单。</strong>11月12日，<strong>中芯国际</strong>披露三季报，前三季度营收606.18亿元，全年营收预计超过800亿元；第三季度产能利用率升至97.3%，毛利率达到29.9%，单季新增2万片8英寸等效月产能。公司在业绩会上说明，产能利用率走高的主要原因是BCD电源管理、专用存储和控制器等AI配套芯片拉货快于预期。</p>
+  <p>完成华力微收购并表的<strong>华虹宏力</strong>，同样保持了高稼动率。11月6日发布的三季报显示，华虹单季销售收入达9.871亿美元，可比口径同比增长19.9%，毛利率同比上升7.6个百分点至24.6%，归母净利润同比增长136.14%至8.35亿元，12英寸业务收入占比达到70.7%，四季度营收指引进一步升至10.8亿至10.9亿美元。公司管理层表示，AI持续拉动微控制器、闪存、电源管理及功率器件需求，部分细分产线供应依然偏紧。</p>
+  <p><strong>海外成熟与特色工艺代工厂，则更多切入了硅光芯片与硅中介层等高毛利环节。</strong>格罗方德11月4日公布的三季报显示，单季营收18.99亿美元，非国际财务报告准则毛利率达到31.4%的历史高点，其中通信基础设施与数据中心业务营收同比增长81%，非智能移动终端收入占比首次超过三分之二。在合作布局上，格罗方德与台积电签署了20亿美元的硅中介层制造协议，与Marvell达成多年期锗硅产能扩充合作，并计划在2027年投入约40亿美元净资本开支，其中约三分之一由客户预付款支持，重点投向硅光、锗硅和先进封装。此外，今年10月美日一项最高210亿美元的半导体合作倡议，也选定格罗方德在纽约马耳他建设并运营两座新晶圆厂。</p>
+  <p>联电的业务重心同样在向AI光互联与先进封装倾斜。今年第三季度，联电合并营收新台币742.4亿元，产能利用率回升至92%，毛利率为34.0%，22与28纳米营收占比达35%，2026至2027年合计核准资本开支已提高至约50亿美元。今年7月，联电新加坡12英寸厂交付了首批用于1.6T光模块的300毫米SOI硅光量产晶圆，进入数据中心高速光互联供应链；台南Fab 12A的新增产能则面向逻辑与存储堆叠及芯粒互联，目前已积累超过10家先进封装客户和35个以上洽谈流片项目。</p>
+  <p>不过，成熟制程内部的冷热并不均衡。各家代工厂财报均显示，与AI服务器、数据中心光通信和电源相关的特色工艺产线趋紧，而传统消费电子、智能手机和通用工业芯片的恢复速度相对温和。第二梯队代工厂的盈利改善，主要来自高附加值特色工艺占比提升，而非所有成熟节点全面涨价。</p>
+  <h2><strong>04 结语</strong></h2>
+  <p>从12月初的订单动向与各家三季报来看，AI对晶圆代工行业的拉动正在从单一主芯片扩展至全工艺链条。台积电依托75%的纯代工份额，在先进逻辑与CoWoS封装上继续掌握主导权，但产能缺口与服务器CPU需求上升，促使云厂商加快评估外部备选方案。</p>
+  <p>在这一过程中，不同代工厂的路径分化愈发清晰：三星与英特尔分别围绕2纳米和18A及先进封装争取第二供应商位置，其进展取决于明后两年的量产良率；中芯国际、华虹、格罗方德和联电则避开高投入的尖端EUV竞赛，在电源管理、硅光晶圆和硅中介层等配套环节扩大产出。短期内晶圆代工的头部座次不会改变，但围绕溢出订单与细分工艺的竞争已经在各个层级同步展开。</p>
+  <p>本文来自微信公众号 “半导体产业纵横”（ID：ICViews），作者：俊熹，36氪经授权发布。</p>
+ 
+]]></description>
+            <pubDate>Sun, 06 Dec 2026 03:50:13 GMT</pubDate>
+            <guid isPermaLink="false">https://www.36kr.com/p/4100150306718728</guid>
+            <link>https://www.36kr.com/p/4100150306718728</link>
+            
+            
+            
+            
+            
+                
+            
+            
+        </item>
         
         <item>
             <title><![CDATA[半年估值暴涨355%，虞仁荣又出手了]]></title>
@@ -90,7 +570,7 @@
   <p>七年后，同样是与光打交道，这一次，他瞄准的是炙手可热的AI数据中心。</p>
   <p>两次并购，恰逢两轮产业变革。</p>
   <p>如今，AI正在重塑半导体产业的需求结构，一些曾经相对小众的细分赛道，正在成长为百亿美元级市场。全球半导体产业的竞争格局，也将随之改写。</p>
-  <p>本文来自微信公众号 <a target="_blank" rel="noopener noreferrer nofollow" href="https://mp.weixin.qq.com/s?__biz=MjM5MjI0Nzk5NA==&amp;mid=2650238920&amp;idx=1&amp;sn=640b0801dc650466d0c9b9120f87b6ee&amp;chksm=bf4f89302e229d9093a41155e42a82e89611d76ba5db39f0f82c0621077f33bc1e4348b889c7&amp;scene=0&amp;xtrack=1#rd">“融中财经”（ID：thecapital）</a>，作者：李冰之，36氪经授权发布。</p>
+  <p>本文来自微信公众号 “融中财经”（ID：thecapital），作者：李冰之，36氪经授权发布。</p>
  
 ]]></description>
             <pubDate>Sun, 06 Dec 2026 03:12:33 GMT</pubDate>
@@ -181,7 +661,7 @@
   <p><strong>不过，海豚君也认为，AI Lab 大概率也会在发展过程中，不时地受到监管约束。</strong>因为制造需求和满足需求是同一家，可能会涉及风险未隔离、产业垄断等问题。目前 Anthropic 放缓了下一代模型版本的预训练，并将人力都转移到安全上，要么做安全、阉割部分模型能力，要么继续探索前沿 AI，这是 AI Lab 需要做的取舍。</p>
   <p><strong>但与此同时，可以一键换锁的平台，以及网安产业链中底层的密码机、硬件防火墙、VPN 网关、安全芯片这些偏硬的设备，纯软件的 AI Lab 还替代不了，能因 “被迫换锁” 而明确受益。</strong></p>
   <p><strong>注意短期情绪可能会使得价值扭曲脱离基本面。</strong></p>
-  <p>本文来自微信公众号 <a target="_blank" rel="noopener noreferrer nofollow" href="https://mp.weixin.qq.com/s?__biz=MzE5MTU3MzA2OQ==&amp;mid=2247580479&amp;idx=1&amp;sn=25950b2766b21d2c2044615968539a3a&amp;chksm=9791c78f97fcd28c54a420d369ee94f3d8dc51d48592253696a65c2982ae87d64bf79766e70b&amp;scene=0&amp;xtrack=1#rd">“海豚投研”（ID：haituntouyan）</a>，作者：海豚君，36氪经授权发布。</p>
+  <p>本文来自微信公众号 “海豚投研”（ID：haituntouyan），作者：海豚君，36氪经授权发布。</p>
  
 ]]></description>
             <pubDate>Sun, 06 Dec 2026 02:49:03 GMT</pubDate>
@@ -263,7 +743,7 @@
   <p>Graphcore公司于2016年设立，曾是最被资本追捧的欧洲AI芯片公司，2020年12月估值达28亿美元。该公司认为智能的本质是海量不规则小算子，因此其芯片IPU押注“细粒度并行 + 大规模片上SRAM + 无外部显存层级”。Transformer自2017年论文发表后逐渐成为时代主流，其负载是少数巨型稠密GEMM，与Graphcore所押注的“海量不规则小算子”背道而驰，导致IPU的1472个小核在矩阵乘密度上先天劣势。最终，Graphcore公司财务数据崩塌，2022年营收仅270万美元，亏损2.046亿美元，2024年7月，软银以约5～6亿美元将其收购，估值较高点缩水约80%。</p>
   <h3><strong>4.投入节奏过晚，丧失先发窗口</strong></h3>
   <p>当竞争对手具备先发优势，占据核心市场和核心客户，由于芯片是重资产投资，后来者即便资源雄厚也只能以数倍代价追赶或彻底出局。2019年内存行业下行时，三星收缩HBM研发团队；三年后ChatGPT引爆HBM需求，海力士凭借HBM3独供H100，占据HBM主要市场。三星的HBM3e则因发热与良率问题迟迟未能通过英伟达认证，到2024~2025年仍在追赶。</p>
-  <p>本文来自微信公众号 <a target="_blank" rel="noopener noreferrer nofollow" href="https://mp.weixin.qq.com/s?__biz=Mzg2NDgzNTQ4MA==&amp;mid=2247840755&amp;idx=1&amp;sn=14e7556777226b315d7b019e3e9253da&amp;chksm=cf34a99467c531cd4ba4a16ce47b1910d2c78a6fe93e003d082acab224cff18d4ba93ae9a090&amp;scene=0&amp;xtrack=1#rd">“半导体行业观察”（ID：icbank）</a>，作者：王清，36氪经授权发布。</p>
+  <p>本文来自微信公众号 “半导体行业观察”（ID：icbank），作者：王清，36氪经授权发布。</p>
  
 ]]></description>
             <pubDate>Sun, 06 Dec 2026 02:35:34 GMT</pubDate>
@@ -437,7 +917,7 @@
   <p>全球脑机接口仍在加速闯关。Neuralink向关键性临床试验迈进，Paradromics借助英伟达推进高带宽神经解码，Synchron则需要先把自己的第二代硬件重新打磨好。</p>
   <p><strong>脑机接口的下半场，不只是比谁能从大脑中读出更多信号，而是谁能让患者在离开实验室、回到家之后，依然能够稳定地使用它。</strong></p>
   <p>对Synchron来说，这根引线最终能否修好，决定的不只是第二代Stentrode何时恢复招募，也关系到它所押注的“微创采集+强下游AI”路线，能否真正走向临床。</p>
-  <p>本文来自微信公众号 <a target="_blank" rel="noopener noreferrer nofollow" href="https://mp.weixin.qq.com/s?__biz=MjM5MTMyMDg0Ng==&amp;mid=2650697121&amp;idx=2&amp;sn=0f37b0dd98085f7314974a6ccab2daec&amp;chksm=bf7f16c7ad645512b823ee95f5fb11ffe87e0ec020afed6d628b9ea31b3dd76db9708845c6f4&amp;scene=0&amp;xtrack=1#rd">“动脉网”（ID：vcbeat）</a>，作者：陈茂雨，36氪经授权发布。</p>
+  <p>本文来自微信公众号 “动脉网”（ID：vcbeat），作者：陈茂雨，36氪经授权发布。</p>
  
 ]]></description>
             <pubDate>Sun, 06 Dec 2026 01:04:10 GMT</pubDate>
@@ -2006,484 +2486,6 @@
             <pubDate>Sat, 05 Dec 2026 02:28:53 GMT</pubDate>
             <guid isPermaLink="false">https://www.36kr.com/p/4098604342854921</guid>
             <link>https://www.36kr.com/p/4098604342854921</link>
-            
-            
-            
-            
-            
-                
-            
-            
-        </item>
-        
-        <item>
-            <title><![CDATA[AI接管工作之后，员工的价值感开始流失]]></title>
-            <description><![CDATA[<p>业争相落地AI追求提效，却容易忽略隐性代价：员工慢慢不再彼此求助，转而依赖 AI，渐渐失去被需要、被认可的感受。比起岗位流失，这种价值感的消解更伤团队。管理者要划定AI边界，守住人的独特价值与职场联结。</p>
-  <p class="image-wrapper"><img data-img-size-val="1080,608" src="https://img.36krcdn.com/hsossms/20261205/v2_0bdf229aaf6c485b9382abfa932d92ed@000000_oswg258330oswg1080oswg608_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
-  <p>在和一家建材企业的管理团队交流时，我问他们，AI大范围普及之后，观察到了哪些变化。大家说了些常见的感受，比如不确定性增加、工作质量参差不齐。后来有一位管理者感慨：“现在没人再来问我了，大家直接去找Copilot。有时候我忍不住会想，我存在的意义是什么？”</p>
-  <p>我看过太多企业的AI宣讲方案和落地规划，从中发现了一个共性：<strong>管理者花大量精力思考AI能为员工做什么，却很少去思考AI会对员工造成什么影响。</strong></p>
-  <p>其中一个值得更多关注的后果，就是AI会慢慢消解人们在工作中的重要感。从前遇到问题，我们会向同事或上级求助、征询意见；现在，我们直接问AI。曾经让一个人成为大家依靠的专业能力，如今任何人都能通过AI获取。原本依靠自身技能与才华完成的工作，现在变成了审核、确认AI产出。这类变化不一定会直接夺走岗位，但会抹掉那些让员工觉得自己不可或缺的体验——被人需要、建立有温度的联结、产出独一无二的价值。</p>
-  <p>研究显示，在工作里感受不到自身重要性，会降低投入度与满意度，还容易引发职业倦怠，拖累绩效表现。<strong>管理者在布局AI、放大能力与效率的同时，也要设计方案，保留甚至重塑那些能让员工感受到自身价值的工作体验。</strong></p>
-  <p><strong>价值感鸿沟正在拉大？</strong></p>
-  <p>在一项调研中，研究人员收集了一千多份员工关于AI影响的自述，其中一个故事让我印象很深。一所学校的员工负责创作一本儿童绘本，她花了不少心思构思故事、绘制插画，之后生病休养了一周。等她回来才发现，主管已经用AI生成的图替换了她的画作，在没有她参与的情况下完成了整本绘本。</p>
-  <p>她写道：“我在回家路上一路哭，之后好几个小时都缓不过来。”</p>
-  <p>这个故事最触动我的地方，不只是AI做完了她的工作，而是那种随时可以被替代的失落感：主管为了省时间，直接选择AI，并且没有和她商量。她投入的心血、时间与创意，仿佛一文不值。<strong>当人觉得自己随时能被替换时，很难感受到自己是重要的。</strong></p>
-  <p>这位学校员工经历的是被AI直接替代带来的冲击，而更多员工提到，工作性质的改变，正以更隐蔽的方式侵蚀他们的价值感。同一项调研里，一名平面设计师这样描述AI绘图工具带来的变化：“这份工作不再是把最初的创意落地执行，更多变成筛选、打磨，再加上不可或缺的人的巧思……与其说我丢了工作，不如说我的岗位职责一夜之间被改写了。”</p>
-  <p>还有一位工程师提到，很多同事一整天的工作，就只是按下回车，剩下的全部由大模型完成。这种状态实在让人身心枯竭。<strong>当工作从原创创造，变成审核润色，员工就失去了运用独特优势、创造独特价值的机会——而这恰恰是在职场中感受到自我重要性的核心来源。</strong></p>
-  <p>新的数据也印证了这种价值感危机。美国一家机构调研6000多名员工，44%的受访者担心自己的技能不再被需要。皮尤研究中心的调查发现，半数受访者认为，AI会让建立深度、真诚的人际关系变得更难。近期还有研究表明，那些能给人自主感、带来愉悦感的工作任务，恰恰最容易被AI覆盖。</p>
-  <p>工作带给人的，从来不止是换取报酬的任务。心理学家戴维·布卢斯坦提出，工作可以带给人被重视的感觉，帮人找到人生意义。这种被看见、被倾听、被认可、被需要的体验，和员工投入度、归属感，以及个人、组织绩效紧密相关。</p>
-  <p>当然，这并不是说，为了保住员工的价值感，我们就要死守旧任务、拒绝变革。但管理者在决定如何落地AI时，不能只看技术能帮员工省去哪些工作，还要思考，员工可能会失去哪些珍贵的体验。</p>
-  <p class="image-wrapper"><img data-img-size-val="850,478" src="https://img.36krcdn.com/hsossms/20261205/v2_e8bf4649548c4e8eaec7e9c24abdf45d@000000_oswg314239oswg850oswg478_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
-  <p><strong>AI价值感测试</strong></p>
-  <p>在为《被重视的力量》一书做研究时，我发现，职场价值感来自三类核心体验：<strong>被看见</strong>（感受到自己被关注、被倾听）、<strong>被认可</strong>（看到自己独有的优势带来正向改变）、<strong>被需要</strong>（知道自己和自己的工作，是别人所依赖的）。</p>
-  <p>管理者可以用三个问题，评估AI落地会如何改变这三类体验，思考怎样保留甚至强化员工的价值感。</p>
-  <h2><strong>1.&nbsp;这项AI应用，会让员工更容易还是更难感受到被看见、被倾听？</strong></h2>
-  <p>在职场里感受到被关注，往往发生在日常细碎的互动里：别人来征询你的想法、听取你的反馈、关心你和你的工作进展。研究表明，随着AI使用变多，这类能让人感受到被看见的互动会变少。</p>
-  <p>管理者可以通过两种方式守住这类互动机会：</p>
-  <p><strong>留意正在消失的人际互动。</strong>梳理随着AI普及，哪些沟通场景会慢慢消失，以及个人和组织文化会因此失去什么。比如，员工主动找上级征求意见，这个过程也给了管理者机会了解员工状态、发现他遇到的难题。这些不起眼的交流时刻，是维系关系、塑造组织文化的关键。如果这类互动消失，你要如何重新创造对应的沟通空间？</p>
-  <p><strong>建立“问AI /&nbsp;问人”的使用规范。</strong>前面那家建材企业的管理团队就发现，他们上线AI工具时，没有约定清楚什么时候该用AI、什么时候该找同事沟通。新研究显示，当员工习惯有事找AI而不是彼此沟通时，感受到自身价值的概率几乎减半。所以定下使用规则，对守护员工的价值感至关重要。举例来说，团队可以用AI检索、汇总信息，但遇到牵扯多方、复杂棘手的问题，还是要找人沟通。Atlassian的团队协作实验室推出了一套AI协作框架，帮助团队判断优先用AI，还是优先依靠人。管理者可以和员工一起制定工作约定，明确AI的使用边界，同时找出哪些人际互动不可替代，重点保护。比如，在战略讨论中，员工先输出自己的想法，再用AI拓展思路；或是解决复杂难题时，先咨询相关专家，再求助AI。企业内部实验显示，这类约定能够降低员工对AI的焦虑，提升大家和AI协作的信心。</p>
-  <h2><strong>2.&nbsp;这项AI应用，会让员工更容易还是更难发挥独特优势，创造真正的价值？</strong></h2>
-  <p>在职场里获得认可，就是真切看见自己独有的能力能够带来改变。当AI承接越来越多工作，这种感受会越来越难获得；价值感的缺失，会打击积极性，甚至扼杀创新。有一项实验，研究者让受试者评估同一批宣传标语。一半受试者被告知标语由AI生成，另一半被告知出自人手。拿到AI版本的受试者，会觉得这项工作没有意义。更值得留意的是，即便有机会，他们主动提出原创标语的意愿也下降了13%。</p>
-  <p>下面这些做法，可以帮助管理者确保员工的独特贡献能够被看见：</p>
-  <p><strong>让人力贡献显性化，守护原创机会。</strong>任务发生变化时，帮员工看清，他们独有的优势依旧发挥着作用。在AI辅助完成的工作里，重点肯定人的付出，而不只是表彰最终成果。回到前面绘本的例子：主管当时只看到AI能在员工休假时快速收尾项目，却忽略了AI会掩盖背后人的付出。其实主管本可以肯定这名员工的创意、认可她前期的成果，并且和她商量，在终稿里如何使用AI。在依赖创意、专业经验的工作中，一定要守住先由人产出想法，再引入AI辅助的节奏。</p>
-  <p><strong>发掘发挥员工优势的新场景。</strong>AI改变岗位内容的同时，也带来新机会，挖掘那些被闲置的能力与特长。施耐德电气搭建了“开放人才市场”，这是一套AI驱动的内部人才平台，把员工的兴趣、特长和公司内部项目、合作机会匹配起来。员工最多可以拿出20%的工作时间，在本职之外参与这些项目。管理者也可以从小处着手：问问员工，哪些能力随着AI普及越来越少用到，以及他们希望在哪些方向发挥价值，再寻找合适的项目、难题，让这些独特能力有用武之地。</p>
-  <h2><strong>3.&nbsp;这项AI应用，会让员工更容易还是更难感受到，自己被同事和组织所需要？</strong></h2>
-  <p>感受到被需要，就是清楚知道有人依赖自己、依赖自己的工作。管理者如果一味强调AI能做什么，却没有讲明白人为什么依然不可或缺，就会在无意间让员工觉得自己不再被需要。</p>
-  <p>可以参考这些做法：</p>
-  <p><strong>明确员工不可替代的价值。</strong>引入AI工具时，不要只说哪些任务会被自动化，还要讲清楚员工依旧被需要的理由。举个例子，如果AI帮分析师完成报表，就要说明，大家依然依赖分析师凭借多年经验解读数据、做出判断——这是独属于人的价值。要让每一位员工都能回答三个问题：谁需要我？他们需要我做什么？这件事为什么重要？</p>
-  <p><strong>把AI节省下来的时间，投入到需要人的地方。</strong>金融机构Sun Life上线了AI助手，用来整理客户会议纪要、跟进后续事项。这套工具预计每次会议能帮顾问省下30分钟。但管理层没有只宣传它提升效率，高管劳拉·马尼把省下来的时间称为“共情红利”。这么做的目标，是让顾问有更多时间，去做只有人才能做好的事：提供更个性化的陪伴、耐心倾听、陪伴客户应对人生难关。不妨停下来想一想AI省下的时间，管理者可以问自己：我们该把这些时间，用在哪些必须依靠人的地方？员工也可以问问自己：我该把省下来的时间，投入到哪里，才能最大化发挥我的特长？</p>
-  <p><strong>“我存在的意义是什么？”</strong></p>
-  <p>技术持续迭代，不断提升效率与能力，而管理者同样要学会守护人与人之间的联结、守护人的价值贡献。别忘了，很多员工心里都在问那位管理者问过的问题：我存在的意义是什么？管理者要帮他们找到答案。说到底，如果一个人不相信自己是重要的，那一切工作对他而言都失去了意义。</p>
-  <p><strong>关键词：#AI</strong></p>
-  <p>扎克·默库里奥（Zach Mercurio）|文</p>
-  <p>扎克·默库里奥，专注意义领导力与有价值工作的研究者、顾问。科罗拉多州立大学意义与目标中心高级荣誉研究员，著有《被重视的力量：领导者如何打造价值感文化》（哈佛商业评论出版社，2025）。</p>
-  <p>周强|编校</p>
-  <p>本文来自微信公众号<a target="_blank" rel="noopener noreferrer nofollow" href="https://mp.weixin.qq.com/s?__biz=MjM5NzY4MzQyMQ==&amp;mid=2650154385&amp;idx=1&amp;sn=cab1f845078222f876659051ed755ba0&amp;chksm=bf0f118ec9acc9443db64cb54fcea91f9a99ab92505587d7bb36fce21552cb7fe5649702967e&amp;scene=0&amp;xtrack=1#rd">“哈佛商业评论”（ID：hbrchinese）</a>，作者：HBR-China，36氪经授权发布。</p>
- 
-]]></description>
-            <pubDate>Sat, 05 Dec 2026 01:43:00 GMT</pubDate>
-            <guid isPermaLink="false">https://www.36kr.com/p/4098576866083849</guid>
-            <link>https://www.36kr.com/p/4098576866083849</link>
-            
-            
-            
-            
-            
-                
-            
-            
-        </item>
-        
-        <item>
-            <title><![CDATA[9点1氪丨小林制药毒保健品已致数百人死亡；英伟达向部分员工发放一次性股票奖励；“一代神车”宝来停产停售]]></title>
-            <description><![CDATA[<h2><strong>今日热点导览</strong></h2>
-  <p>国内金饰克价涨至1123元</p>
-  <p>Qwen4-35B开源，平头哥真武芯片提供大规模推理服务</p>
-  <p>微信读书回应大量账号被封</p>
-  <p>Anthropic将于12月21日纳入纳斯达克100指数</p>
-  <p>马斯克：人形机器人预计2027年Q4实现规模化生产</p>
-  <h2><strong>TOP3大新闻</strong></h2>
-  <p><strong>小林制药毒保健品已致数百人死亡</strong></p>
-  <p>日本小林制药含红曲成分保健品风波后续研究公布：涉事产品因红曲原料被青霉菌污染，产生软毛青霉酸，造成使用者肾小管损伤。初诊一年半之后，七成受害者肾功能难恢复；截至2026年11月29日，小林制药问题保健品致3400余人就医。据悉，这起风波最早在2024年3月曝光。据日本官方公布数据显示，截至2024年9月9日，服用该问题保健品的消费者中，已有391人死亡。此外，据报道，涉事产品未在中国大陆上市销售。通过跨境平台或代购渠道购买的消费者，不在小林制药认定的约520人赔偿对象名单之内。(封面新闻)</p>
-  <p><strong>英伟达向部分员工发放一次性股票奖励，归属期缩短至两年</strong></p>
-  <p>12月4日，据报道，英伟达正向部分员工发放一次性限制性股票奖励，员工满足相关条件后可获得公司股票，归属期为两年，明显短于科技行业常见的四年。此举旨在股价大幅下跌后稳定员工队伍，降低人才流失风险。此外，英伟达此前已承诺提前发放另一项员工股权奖励，将原定于2027年3月发放的奖励提前至今年12月。（界面新闻）</p>
-  <p><strong>一汽-大众宝来车型目前已停产停售，多数经销商门店无库存</strong></p>
-  <p>12月3日，据报道，知情人士透露，一汽-大众宝来车型目前已停产停售，多数经销商门店无库存。这款国产25年、累计销量超过370万辆，已成为一代明星车型，并一度与速腾并称为“家轿双雄”的车型退出中国市场。截至12月4日发稿，一汽大众相关负责人未回应停产原因及后续规划。（界面新闻）</p>
-  <h2><strong>AI最前沿</strong></h2>
-  <p><strong>Qwen4-35B开源，平头哥真武芯片提供大规模推理服务</strong></p>
-  <p>36氪获悉，12月4日，阿里开源Qwen4系列首款中小尺寸模型Qwen4-35B-A3B，该模型原生支持多模态理解与百万上下文，智能水平和推理速度均显著提升。目前Qwen4-35B-A3B基于平头哥真武芯片算力对外提供稳定、快速的大规模推理服务。据了解，基于真武芯片的超节点已适配Qwen、<ai-product-link data-id="14559" data-name="Kimi" data-logo="https://img.36dianping.com/20250909/v2_09edc0feda5a46f2a0a6ee30f817ad5c_oswg7004oswg64oswg64_img_000" data-classify-list="文本生成,摘要总结,智能搜索" data-refer-type="20">Kimi</ai-product-link>、GLM、<ai-product-link data-id="14626" data-name="MiniMax" data-logo="https://img.36dianping.com/20260427/v2_ff68b8ca5e0f498f81709fddf9f76930_oswg239168oswg1000oswg1000_img_jpg" data-classify-list="大厂出品,AI助理" data-refer-type="20">MiniMax</ai-product-link>等国产模型，是国内首个成功运行超2万亿参数模型的超节点算力。</p>
-  <p><strong>腾讯云Agentic SOC开放体验</strong></p>
-  <p>36氪获悉，据腾讯安全消息，腾讯云安全推出AI工作台-Agentic SOC（AI原生安全运营中心），由AI Agent接手看告警、查事件，7×24运行并给出失陷、可疑、正常三级结论和可复核报告。</p>
-  <p><strong>阿里巴巴向全球科学家开放科研大模型服务</strong></p>
-  <p>36氪获悉，阿里巴巴12月4日宣布，开放其研发的“百慕大”科研大模型系统，为全球科学家提供服务，推动跨学科知识融合，加速科学发现与创新进程。</p>
-  <p><strong><ai-product-link data-id="14626" data-name="MiniMax" data-logo="https://img.36dianping.com/20260427/v2_ff68b8ca5e0f498f81709fddf9f76930_oswg239168oswg1000oswg1000_img_jpg" data-classify-list="大厂出品,AI助理" data-refer-type="20">MiniMax</ai-product-link>发布原生多模态模型M4</strong></p>
-  <p>36氪获悉，<ai-product-link data-id="14626" data-name="MiniMax" data-logo="https://img.36dianping.com/20260427/v2_ff68b8ca5e0f498f81709fddf9f76930_oswg239168oswg1000oswg1000_img_jpg" data-classify-list="大厂出品,AI助理" data-refer-type="20">MiniMax</ai-product-link>宣布正式发布<ai-product-link data-id="14626" data-name="MiniMax" data-logo="https://img.36dianping.com/20260427/v2_ff68b8ca5e0f498f81709fddf9f76930_oswg239168oswg1000oswg1000_img_jpg" data-classify-list="大厂出品,AI助理" data-refer-type="20">MiniMax</ai-product-link> M4。据介绍，这是一个拥有2.74万亿参数、单Token激活660亿参数、支持百万Token上下文的原生多模态模型。国内API定价为每百万Token输入5元、输出20元、缓存读取0.3元；海外API定价为每百万Token输入0.8美元、输出3.1美元、缓存读取0.05美元。</p>
-  <h2><strong>大公司/大事件</strong></h2>
-  <p><strong>证监会：规范“利用未公开信息交易”的处罚，划分从轻、一般、从重三个裁量阶次</strong></p>
-  <p>36氪获悉，证监会就《利用未公开信息交易案件行政处罚实施规则（征求意见稿）》公开征求意见。其中提出，规范“利用未公开信息交易”的处罚。按照《中国证监会行政处罚裁量基本规则》的规定，在法定罚款幅度内按照“最低罚款金额——最高罚款金额的20%——最高罚款金额的50%——最高罚款金额”划分从轻、一般、从重三个裁量阶次，根据趋同交易的成交金额、持续时间和证券数量等情节确定案件属于哪个裁量阶次，再根据《中国证监会行政处罚裁量基本规则》规定的其他情节调节罚款金额，确定最终量罚。同时，《规则》还对并罚、调整适用和市场禁入等作提示性规定。</p>
-  <p><strong>中国稀土：子公司收到《不起诉决定书》</strong></p>
-  <p>36氪获悉，中国稀土公告，公司控股子公司湖南稀土收到湖南省江华瑶族自治县人民检察院《不起诉决定书》，决定对湖南稀土不起诉。此前，湖南稀土因非法采矿案被移送审查起诉。</p>
-  <p><strong>国内金饰克价涨至1123元</strong></p>
-  <p>国内多家品牌金饰克价大幅上涨，冲破1100元关口。其中，老凤祥足金饰品克价报1122元，单日大涨29元；周生生足金饰品克价报1123元，单日大涨30元；周大福足金饰品克价报1123元，单日涨28元；老庙黄金足金饰品克价报1121元，单日涨28元。（财联社）</p>
-  <p><strong>央行12月4日开展2230亿元隔夜逆回购操作</strong></p>
-  <p>36氪获悉，2026年12月4日中国人民银行以固定利率、数量招标方式开展了2230亿元隔夜逆回购操作，全额满足了一级交易商需求。操作利率为1.25%。</p>
-  <p><strong>九阳股份：不存在所述的相关收购事项</strong></p>
-  <p>36氪获悉，有投资者问，近期公司股价持续上涨，市场传言公司计划发起并购，收购腾讯控股、阿里巴巴集团，开展互联网产业布局整合。请问本次股价上涨是否和该传闻有关？公司及控股股东是否已经对上述标的开展尽调、收购磋商？该传闻是否属于市场不实炒作？九阳股份在互动平台表示，公司不存在所述的相关收购事项。公司将继续聚焦小家电主营业务，敬请广大投资者理性辨别市场传闻，注意投资风险。</p>
-  <p><strong>微信读书回应大量账号被封</strong></p>
-  <p>12月4日，微信读书发布《关于第三方阅读插件及账号封禁的声明》，回应近期部分用户账号被封禁一事。微信读书表示，近期监测到部分账号通过私自安装第三方阅读插件、违规爬取内容并借此牟利，私自安装使用第三方插件属于违规行为。</p>
-  <p>为遏制风险蔓延、保护用户信息安全，微信读书采取紧急封号措施，并对由此给部分用户带来的不便表示歉意。微信读书表示，通过正规渠道安装的官方安卓App不受影响，Kindle用户也可继续通过浏览器访问微信读书网页版，正常登录和阅读。（界面新闻）</p>
-  <p><strong>茅台大单品上线以来首度降价，茅台：此次调价是按照“随行就市”的市场化价格机制</strong></p>
-  <p>近日，53度500ml茅台王子酒（酱香经典2026版）在i茅台的零售价降至218元/瓶，下调40元，是该产品上线i茅台以来首次下调官方零售价。目前，已有商家收到调价通知，产品销售合同价同步调整，并取消渠道补贴，执行新的正向动销激励政策。今年4月15日，茅台王子酒（酱香经典2026版）改款焕新、上架i茅台时的零售价为258元/瓶。对此，茅台表示：“茅台王子酒（酱香经典）此次调价，应是按照“随行就市”的市场化价格机制，促进“供需适配、量价平衡”的良性格局。”（新浪财经）</p>
-  <p><strong>个人在二手交易平台折价转让闲置物品无需缴纳个税</strong></p>
-  <p>税务部门发布12366热点问答，对通过二手物品销售平台折价出售个人闲置物品是否需要缴纳个税的问题进行解答。虽然按照个人所得税法规定，纳税人通过二手交易平台转让自己使用过的闲置物品，应当按照“财产转让所得”缴纳个人所得税，以转让财产的收入额减除财产原值和相关合理费用后的余额为应纳税所得额，适用相应的税率，但是由于绝大部分二手物品的转让收入低于原始购买价，因此个人折价出售闲置物品无需缴纳个税。少数情况下，转让收入高于原始购买价的，则需要依法按照“财产转让所得”自行申报纳税。（21财经）</p>
-  <p><strong>Anthropic将于12月21日纳入纳斯达克100指数</strong></p>
-  <p>当地时间12月3日，纳斯达克宣布，人工智能公司Anthropic将成为纳斯达克100指数成分股，纳入安排将与指数年度12月调整同步进行，并于12月21日开盘前生效。此次纳入依据纳斯达克100指数编制规则中的快速纳入机制，适用于符合相关资格要求的新上市公司。年度调整的完整结果，包括其他成分股的新增与剔除名单，将于12月11日收盘后公布。（界面新闻）</p>
-  <p><strong>消息称台积电将首次公开其1.4nm工艺的核心技术</strong></p>
-  <p>业内人士透露，台积电将在本月于旧金山举行的IEEE国际电子器件会议(IEDM) 2026上首次亮相其A14 CMOS NanoFlex Pro平台。1.4nm工艺的量产计划于2028年进行，台积电此次公布详细技术规格的时间比预期要早。据悉，此次发布的核心内容是面积缩小和效率提升。台积电称，其A14工艺将SRAM位单元面积缩小至0.017平方微米(μm²)以下，实现了全球最小的SRAM尺寸。与N2相比，A14工艺的速度提升了10%至15%，功耗降低了25%至30%，芯片密度提升了约20%。（新浪财经）</p>
-  <p><strong>特斯拉FSD或将落地中国市场，定位L2级辅助驾驶</strong></p>
-  <p>12月4日，记者了解到，特斯拉中国官网已无法购买EAP辅助驾驶功能，仅保留6.4万元“特斯拉辅助驾驶套件”。这意味着特斯拉FSD辅助驾驶有望尽快落地中国市场。</p>
-  <p>特斯拉中国官网宣布，版本号为2026.26.300.12及2026.14.300.5的更新已开始分批次推送，核心升级为“特斯拉辅助驾驶”。特斯拉特别提醒：由于FSD为L2级组合驾驶辅助，使用过程中可能出现包括但不限于如碰撞风险、不能准确识别交通信号灯或道路标识等情况，需要用户时刻保持警惕，随时准备干预。（红星新闻）</p>
-  <p><strong>马斯克为比特币站台，其旗下公司持有约3万枚比特币</strong></p>
-  <p>美东时间周四，比特币遭遇大幅抛售，单日暴跌14%，市场担忧量子计算未来可能攻破比特币底层加密机制，引发资金出逃。在市场恐慌情绪蔓延之际，特斯拉、SpaceX首席执行官埃隆·马斯克先后在社交平台X和特斯拉股东大会发声，为比特币站台。在德克萨斯州奥斯汀举办的特斯拉2026年度股东大会上，当现场提问问及是否会在比特币下跌时买入，马斯克回应称，他不便轻率给出投资建议，但他看好比特币长期前景。“我想我应该谨慎提供投资建议。但我认为比特币的长期前景良好。”马斯克表示，“这是一个绝妙的设计，人为制造稀缺，比特币就是人为稀缺非常好的例子。”</p>
-  <p>当天稍早些时候，马斯克还在X平台上转发旗下xAI聊天机器人Grok的结论，并发文称“你的比特币（目前）是安全的”，并配上笑脸表情。他转发的Grok表示，如今的计算机（甚至先进的人工智能）都无法破解比特币。唯一能破解它的，是尚未存在的未来超级量子计算机。这条帖子浏览量已超过1300万次。不过，值得玩味的是，马斯克的“目前”一词，可能也暗含其对未来量子计算风险的保留态度。</p>
-  <p>与此同时，行业其他关键人物也出面缓解恐慌。Coinbase(COIN.US) 首席执行官布莱恩·阿姆斯特朗公开声明，目前并无即时威胁，Coinbase及整个加密货币行业均处于安全状态，但他同时宣布进入'红色警戒状态'，以加速推出后量子加密保护措施。(财联社、智通财经)</p>
-  <p><strong>马斯克：人形机器人预计2027年Q4实现规模化生产</strong></p>
-  <p>在特斯拉股东大会上，马斯克预计，人形机器人将于2027年四季度前后实现规模化生产，并表示目前几乎所有制造设备均由特斯拉自主生产。特斯拉人形机器人已在弗里蒙特工厂的大规模生产线上投产，目标年产能达到100万台。AI 5芯片预计将于明年第二季度实现量产，为人形机器人的智能化水平进一步提升提供支持。此外，特斯拉正在大力拓展太阳能领域的业务，目标是在美国每年建设100吉瓦的太阳能产能。最新发布的Powercore产品计划于2027年投入运行。特斯拉得州储能超级工厂已正式投产，并启动Megapack 3生产。（财联社）</p>
-  <p><strong>Meta称与苹果关系逐渐缓和，认为苹果AI布局落后为双方合作创造机会</strong></p>
-  <p>当地时间12月3日，Meta首席技术官安德鲁·博斯沃思（Andrew Bosworth）表示，Meta与苹果之间长期紧张的关系正“逐日缓和”。他认为，苹果在人工智能领域面临的挑战，使其对外部合作更加开放，也让部分苹果员工开始考虑新的职业机会。博斯沃思称，苹果此前处于行业领先地位，缺乏与其他公司合作的动力，但其当前AI战略已使其在数据、算力、人才和模型等方面落后于行业同行。他表示，Meta希望与苹果在多个领域开展合作，同时也会继续竞争。（界面新闻）</p>
-  <p><strong>OpenAI第四季度营收增长不及内部目标，GPT-6.2发布表现平淡拖累销售</strong></p>
-  <p>据报道，OpenAI第四季度营收增长未达内部设定目标，公司在潜在上市前面临改善财务表现的压力。自第三季度末以来，ChatGPT开发商OpenAI的销售增长乏力，主要原因之一是最新模型GPT-6.2发布后的市场表现不及预期。截至11月底，OpenAI的营收年化运行率约为500亿美元，与两个月前基本持平。（界面新闻）</p>
-  <p><strong>美股三大指数集体收跌，英伟达大跌近8%</strong></p>
-  <p>36氪获悉，美股12月4日收盘，美股三大指数集体下跌，纳指跌2.37%，标普500指数跌1.47%，道指跌0.77%。大型科技股普跌，英伟达大跌近8%，创11月20日以来最大跌幅；SpaceX跌超4%，特斯拉、微软跌超3%，谷歌跌超2%，亚马逊跌超1%，Anthropic涨超4%。热门中概股集体走弱，爱奇艺跌超6%，百度跌超4%，蔚来跌4%，阿里巴巴、哔哩哔哩、理想汽车、小鹏集团跌超2%，拼多多跌超1%。</p>
-  <p><strong>崔东树：世界新能源车渗透率总体呈现快速提升趋势</strong></p>
-  <p>36氪获悉，乘联分会崔东树称，2026年1-10月世界新能源乘用车达到2134万台，同比增17%，其中10月新能源车销量270.3万台，同比增20%，环比9月下降1%，增速回到历史正常水平。2026年1-10月的新能源车份额达到26.3%，其中纯电动车的占比达到18.6%，插电混动达到7.7%的汽车比例，混合动力达到8%的表现优秀。世界新能源车渗透率总体呈现快速提升趋势，2022年已经达到13.1%水平，2023年达到15.9%，2024年达到19.5%，2025年渗透率达到23.6%，2026年世界新能源车渗透率26.2%。</p>
-  <p><strong>天顺风能：实控人兼董事长严俊旭被实施留置</strong></p>
-  <p>36氪获悉，天顺风能公告，公司收到实控人、董事长兼总经理严俊旭家属通知，严俊旭被相关监察委员会实施留置措施。公司已妥善安排相关工作，其他董事及高管正常履职，控制权未发生变化，该事项不会对日常生产经营产生重大影响。</p>
-  <p><strong>特斯拉与英特尔据报洽谈AI芯片制造合作，Terafab还曾接触台积电和ASML</strong></p>
-  <p>据报道，特斯拉近期与英特尔就利用其晶圆代工业务生产特斯拉AI芯片进行接洽。特斯拉Terafab团队已开始获取英特尔最新一代14A制程技术资料，英特尔员工还协助评估Terafab的设备选型，并共同探索重新设计芯片制造流程的方案。不过，由于Terafab厂房尚未准备就绪，一项关键制造设备的交付已被推迟。此外，Terafab团队曾与台积电讨论授权其制造工艺的合作，但达成协议的可能性较低。今年夏季，团队还与ASML会面，提出2027年至2030年可能需要采购约100台芯片制造设备的设想，单台设备价格最高可达4亿美元。据悉，ASML尚未将Terafab的潜在需求纳入未来设备产量预测，部分内部人士认为马斯克的相关计划过于激进。（界面新闻）</p>
-  <p><strong>韩国交易所启动Sidecar机制，暂停KOSDAQ程序化卖盘</strong></p>
-  <p>36氪获悉，韩国交易所启动Sidecar机制，暂停KOSDAQ程序化卖盘。</p>
-  <h2><strong>上市进行时</strong></h2>
-  <p><strong>AlphaSense筹备2027年IPO，敲定7亿美元信贷额度</strong></p>
-  <p>AI初创公司AlphaSense宣布，已获得由摩根大通、高盛、摩根士丹利牵头安排的7亿美元信贷额度，为明年上市做准备。AlphaSense披露，截至12月3日，其年度经常性收入超7亿美元，同比增长40%；净收入留存率达到125%，意味着存量客户群体贡献的收入较去年提升25%。（新浪财经）</p>
-  <p><strong>上交所终止上海超硅科创板发行上市审核</strong></p>
-  <p>36氪获悉，据上交所消息，因上海超硅半导体股份有限公司及其保荐人长江证券承销保荐有限公司撤回发行上市申请，根据《上海证券交易所股票发行上市审核规则》第六十三条有关规定，上交所终止其科创板发行上市审核。</p>
-  <p><strong>四方精创：终止发行H股股票并在香港联交所上市</strong></p>
-  <p>36氪获悉，四方精创公告，公司董事会审议通过议案，基于市场环境与公司自身发展情况及战略规划的综合考量，决定终止发行H股股票并于香港联交所主板上市的相关事项。</p>
-  <h2><strong>大公司财报</strong></h2>
-  <p><strong>鹏鼎控股：11月合并营收45.36亿元，同比增长18.75%</strong></p>
-  <p>36氪获悉，鹏鼎控股公告，公司2026年11月合并营业收入为人民币45.36亿元，较去年同期的合并营业收入增加18.75%。本简报为初步核算数据，未经会计师事务所审计或审阅，最终数据以公司定期报告为准。</p>
-  <h2><strong>投融资</strong></h2>
-  <p><strong>“丛容地”完成数千万元种子轮融资</strong></p>
-  <p>36氪获悉，“丛容地”完成数千万元人民币种子轮融资，投资方为钟鼎资本和金沙江创投。本轮融资将主要用于首款AI饮食项链及配套App的研发，以及推进产品商业化。</p>
-  <p><strong>“维泛智能”完成数亿元天使轮融资</strong></p>
-  <p>36氪获悉，“维泛智能”近日完成数亿元天使轮融资。本轮融资主要投资方包括老股东燕创集团（连续三轮投资）、乐聚系投资人，以及新股东同新汇金、中关村科学城、海棠基金、正轩资本、清流资本等。</p>
-  <p><strong>“格式塔科技”完成超3亿元Pre-A轮融资</strong></p>
-  <p>36氪获悉，“格式塔科技”宣布完成超3亿元人民币Pre-A轮融资。本轮由鸿瑞达投资领投，京东关联基金、顺禧基金、松青资本等机构参与，老股东典实资本持续加码。华兴资本担任独家财务顾问。</p>
-  <p><strong>整理丨宋清瑜</strong></p>
- 
-]]></description>
-            <pubDate>Sat, 05 Dec 2026 01:09:51 GMT</pubDate>
-            <guid isPermaLink="false">https://www.36kr.com/p/4098629352489990</guid>
-            <link>https://www.36kr.com/p/4098629352489990</link>
-            
-            
-            
-            
-            
-                
-            
-            
-        </item>
-        
-        <item>
-            <title><![CDATA[端侧多模态，让智能离人更近的学科]]></title>
-            <description><![CDATA[<p><strong>大模型的下一场竞争，会发生在手机里。</strong></p>
-  <p>过去两年，人们对人工智能的所有体验几乎都由云端供给：你在屏幕上敲下一句话，指令穿过网络抵达千里之外的数据中心，图形处理器算完后再把结果传回。每一次对话都在实时消耗算力，用户越多，云端账单拉得越长，这也是为什么绝大多数AI助手至今难以真正无限制地开放。</p>
-  <p><strong>如果 AI 要从一种“按次计费”的云端服务，变成像水电一样随时可得的基础能力，它就必须被装进离人最近的设备里。</strong></p>
-  <p>2026年10月，面壁智能发布的开源多模态模型MiniCPM-V 4.7，为这个趋势提供了一个有力支撑：</p>
-  <p>它的35B-A3B版本只需约3GB内存就能在手机上流畅运行，实测在iPhone 18 Pro Max上每秒输出20+ token，在16GB内存的iPad Pro M4上超过17个token。</p>
-  <p>参数量大致等同于模型的“脑容量”，此前端侧模型被默认只能停留在几B的区间，而35B档位的模型真正进入本地，也就代表着复杂推理、写代码和轻量级Agent任务第一次可以在手机上离线完成，数据无需离开设备。</p>
-  <p>推动这件事成为现实的，是面壁智能联席首席科学家、清华大学人工智能学院助理教授姚远；这也是他带领下的面壁智能多模态实验室，第一次公开亮相。</p>
-  <p class="image-wrapper"><img data-img-size-val="1478,984" src="https://img.36krcdn.com/hsossms/20261204/v2_04e20627daf84098bb63d801c2fda240@6385117_oswg1807065oswg1478oswg984_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
-  <p>外界习惯把端侧模型简单理解为“小一号的模型”，但面壁过去几年的实践交出了另一种定义：<strong>端侧模型从来不等于小模型，它是一门在物理极限里做学问的独立学科。</strong></p>
-  <h2><strong>想明白的人先出发</strong></h2>
-  <p>GPT-4V问世后，多模态迅速成为大模型的主赛道，但几乎所有头部公司都把重兵压在云端，端侧多模态在很长一段时间里是一条少有人走的路。</p>
-  <p>姚远在2023年前后做出了相反的判断。</p>
-  <p>他首先看到的是多模态的能力边界正在剧烈扩张——从最早只能看懂一张图，到多图联合理解、原生视频理解，再到实时互动，这是一条确定性极高的曲线；而端侧作为离用户最近的计算终端，则是一个长期成立的命题。</p>
-  <p>姚远把这两条线的交点，称之为“两个想象力的叠加”，但他又在“想象力”的前面加了一个限定词：“可靠的”。</p>
-  <p>在他看来，<strong>可靠的想象力忌讳脱离实际的天马行空，它必须长在对用户需求和技术演化规律的底层理解之上。</strong></p>
-  <p>判断落地，需要坚决的转向能力。姚远早年的NLP研究给了他很多思想来源与判断直觉，他相信人类语言经过了高度抽象，是智能最好的出发点；而今天沿着这个判断，他深耕的方向是覆盖了看、听、说更多通道的多模态。</p>
-  <p>2022年前后，他所在的实验室还在沿用BERT范式做多模态预训练。ChatGPT出现后，当时还在读博的姚远把组里几位核心博士生叫到一起讨论：传统分任务、为任务特定设计复杂结构的范式已经走到头了，未来必然属于通用大模型。</p>
-  <p>对博士生而言，论文关乎毕业，更讲究学术故事的连续性。但达成共识后，大家直接砍掉了手头几个已经做到七八成、只差写完收尾的课题，全员转向了大模型。</p>
-  <p>姚远后来复盘说，<strong>第一批敢于转向的人，往往会养成快速转向的习惯；而不愿转向的人，在最初就不会迈出那一步，“这也是自己在选择时代”。</strong></p>
-  <p>很多人都在选择时代，而时代最终选择了谁？</p>
-  <p class="image-wrapper"><img data-img-size-val="1280,853" src="https://img.36krcdn.com/hsossms/20261204/v2_30f6567b44aa40f489c7bec93b03a87f@6385117_oswg97284oswg1280oswg853_img_jpeg?x-oss-process=image/quality,q_100/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
-  <p class="img-desc">面壁智能办公区的标语墙：「走先人一步的路，打以少胜多的仗」</p>
-  <p>这几年，姚远对“资源相对于目标来说总是有限”有了更深的体会，这也使他更加确信：任何一家创业公司，当下的资源相对于想要达成的目标，永远都是没有那么充裕的，不可能在每个岔路口都靠试错来寻找答案。姚远反复向团队强调一条方法论：<strong>“机器的实验，不能代替思想的实验。”</strong></p>
-  <p>在算力几乎等于话语权的行业里，这句话显得有些反直觉。</p>
-  <p>但姚远算过一笔账：在真实研发中，哪怕只是为了否定一个最简单的不成熟的想法，从立项、跑训练到调参复盘，往往也要耗掉一个月的时间，创业公司只要在两三个方向上盲目乱试，基本就出局了。而思想实验可以在大脑里高频迭代，两三天推演几十个版本，提前毙掉绝大多数死路，最后只把算力砸在最确定的那条路径上。</p>
-  <p>2026年初，面壁智能发布了MiniCPM-o 4.5，这是业内首个全双工全模态大模型，参数量仅9B，支持实时看、听、说交互。团队早在2025年初就启动了这项研发，当时全双工全模态在业内完全不是共识，甚至连参考论文都找不到几篇。</p>
-  <p>但在整个研发过程中，团队几乎没有经历大规模的试错，就是得益于思想实验的“轻便”。先在头脑中把架构和交互机制反复推演清楚，再动手把它变成现实。</p>
-  <p>想明白方向、立刻就出发了的人也有很多，为什么端侧大模型这条线，偏偏是面壁先跑了出来？</p>
-  <p>把时间再拉回到2023年，当时行业普遍信奉的还是模型的参数越大越好，动辄增加十几B参数，几乎没人把推理开销当回事。就是在这种环境下，面壁“逆行”般地，放出了第一代MiniCPM小模型，开源社区的反响却出乎意料地热烈。</p>
-  <p>第一次，来自真实用户的反馈，让姚远彻底看清了端侧模型的底层逻辑：一个模型在榜单上涨了几个点，普通人根本感受不出来，但这个模型在自己设备上能不能跑起来，有本质区别。</p>
-  <p>此后几年，面壁沿着这条路持续开源迭代。</p>
-  <p>MiniCPM系列累计在GitHub斩获超过4万星标，全平台开源下载量超7200万次，多次登顶GitHub Trending与Hugging Face趋势榜。2024年6月，斯坦福相关团队被曝出套壳MiniCPM-V 2.5并公开致歉，这场风波在某种程度上构成了一次强外部校准。</p>
-  <p>它说明了一件事：中国端侧多模态团队的技术路线，已经开始进入全球开源生态的源头供给侧。开源让这套底座成为全球生态的公共供给，端侧多模态往哪里走，中国团队开始拥有了定义权。</p>
-  <p>时间本身也在帮端侧的爆发打开窗口。2025年11月，清华大学刘知远团队提出的“密度定律”论文《Densing Law of LLMs》以封面文章形式登上《自然·机器智能》。这篇论文揭示了一个指数级规律，大语言模型的能力密度约每3.5个月翻一番。这意味着，在能力不变的前提下，模型所需的参数量会持续缩小，模型高效有了确定的时间表，<strong>今天只能在云端运行的智能，正沿着这条曲线下沉到手机里。</strong></p>
-  <p class="image-wrapper"><img data-img-size-val="1280,794" src="https://img.36krcdn.com/hsossms/20261204/v2_3f1ad202924747c8bbcb53b08256f0b4@6385117_oswg316714oswg1280oswg794_img_png?x-oss-process=image/quality,q_100/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
-  <p class="img-desc">端侧智能的多次降临，横轴是时间，纵轴是参数量。颜色代表模型表现，红色表示性能较强，蓝色表示较弱。</p>
-  <p>先出发的人，先顺着风向立下了一面旗帜。</p>
-  <p>与端侧模型更深层的契合，还流淌在面壁的科研血液之中。云端模型可以通过不断堆叠集群来拉高智能上限，而端侧的计算则被牢牢地锁在手机的内存、功耗和散热边界之内。</p>
-  <p>这恰好与姚远所熟悉的、传统的学术研究同构。在数据量与算力严格受限的前提下，只能靠方法创新把技术逼近极限。<strong>从实验室生长出来的面壁，天然就适应这门挑战物理极限的学科。</strong></p>
-  <p>到了今天发布的MiniCPM-V 4.7，路线的坚定、生态的积累最终收拢为更加清晰而明确的产品力：35B-A3B版本实现了3G内存跑35B多模态模型，将端侧多模态的能力上限大幅推高，模型的高效与能力上限兼得，在 MMBench拿到91.72分、OCRBench拿到91.2分，在 34 项基准测试中领先同级模型；同步开源的1B版本则在极小体积下做到同尺寸第一梯队（MMBench 83.17分、OCRBench 86.10分），瞄准入门级硬件与端侧长驻应用，把可用的多模态智能铺向了更广泛的设备。</p>
-  <p>谈及技术的普惠与效率，端侧多模态落到更广泛的设备上。</p>
-  <p><strong>云端算力拉高智能上限，端侧工程则负责把能力曲线向大众铺平。</strong>在AI的世界里，技术普惠的检验标准其实很朴素，就是<strong>前沿、高阶的多模态智能不应该只属于顶配的硬件和数据中心，也应该属于普通人的衣食住行。</strong></p>
-  <p class="image-wrapper"><img data-img-size-val="1280,883" src="https://img.36krcdn.com/hsossms/20261204/v2_aa0654f2be6944e3ae98a72f9268c01a@6385117_oswg294929oswg1280oswg883_img_png?x-oss-process=image/quality,q_100/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
-  <p class="img-desc">端侧最强模型与需求水位的匹配（示意）：MiniCPM-V 4.7 35B-A3B 已抵达当前端侧能力前沿，覆盖重写、摘要、多模态理解与文档等任务层级</p>
-  <h2><strong>端侧是一门极限学科</strong></h2>
-  <p>端侧的理想水到渠成，然而，把多模态大模型装进手机不会那么简单，因为它不是把云端模型等比例缩小。<strong>过去三年，面壁在端侧智能上所翻越的每一座山，都是在挑战物理极限。</strong></p>
-  <p><strong>第一道坎，是如何“看得清”。</strong></p>
-  <p>2024年多模态领域最关键的一次认知突破，是高清图像感知。早期的多模态模型无论原图拍得多清晰，输入时都会被强行缩成小图，画面里的文字细节全部糊掉，OCR能力无从谈起。</p>
-  <p>而在面壁做出了LLaVA-UHD高清切片技术之后，训练数据一条没加，OCR表现就大幅跃升了上去。但高清也立刻带来了剧烈的副作用：一张几K分辨率的文档图，会吐出近万个视觉token，远超当时模型的上下文承载极限。</p>
-  <p>放到真机上，问题变得更加残酷。MiniCPM-V 2.5第一次部署到旗舰手机实测时，光是编码一张几百乘几百像素的图片，就要耗时整整30秒，没有任何一个普通用户能等得起。</p>
-  <p>团队选择从模型架构与底层系统两头动刀。</p>
-  <p>在模型侧，他们把传统视觉编码器呈平方级暴涨的计算开销改造成了线性增长，并在后续的LLaVA-UHD v4中把视觉token压缩前移到编码器浅层，配合4倍与16倍混合压缩策略；系统侧，面壁在业内率先把多模态视觉编码搬上了手机NPU，并针对手机端完成了编译优化。</p>
-  <p>一番软硬协同改造后，单图编码时间从30秒被硬生生压到了3秒，这也是手机上的端侧多模态第一次跨过“可用”的门槛。</p>
-  <p><strong>第二道坎，是如何“装得下”。</strong></p>
-  <p>最近几年，存储芯片的价格一路走高。集邦咨询数据显示，存储芯片在手机物料成本中的占比，已经从过去的10%-15%攀升至30%-40%。内存越来越贵，“用更少的内存跑更大的模型”不再只是工程审美，它变成了一道关乎普通用户体验、手机厂商利润的经济命题。</p>
-  <p>面对35B参数的 MoE（混合专家）模型，传统认知是觉得手机内存根本装不下。但姚远团队在拆解了手机的硬件结构之后发现：手机的运行内存（RAM）确实很小，但是闪存（SSD）空间足够大，装下35B完整参数绰绰有余；而MoE模型本身也并不是铁板一块，它由多个独立的专家模块组成，每次推理只需激活其中一小部分。</p>
-  <p>“模型可以拆小，手机的可用空间就变大了。”姚远说，理论上，把权重放在闪存里、按需读进内存就能跑，而现实瓶颈在于闪存读盘太慢，串行等待会把推理速度拖垮。</p>
-  <p>行业此前的解法其实很直白，比如本该调用8个专家，为了提速硬生生砍掉一半只调4个，结果虽然快了，模型精度却会明显掉点，用户体验又变差了。</p>
-  <p>面壁选择从底层调度破局，开源了前瞻专家调度（LES）技术，利用MoE路由在相邻网络层间高度相关的特性，在本层专家进行GPU计算的同时，直接预测下一层将要激活的专家，由后台线程并行从闪存预读进内存缓冲区。</p>
-  <p>按照面壁公开的实测数据，LES对真实激活专家的预测覆盖率超过80%，在iPad Pro M4上使读盘相关的生成速度平均提升约5倍。由于预测只负责提前搬运权重，最终执行依然完全由下一层路由器决定，该方案实现了“无损”加速，跑起来就像所有参数都常驻在内存里一样。</p>
-  <p class="image-wrapper"><img data-img-size-val="1280,883" src="https://img.36krcdn.com/hsossms/20261204/v2_44d6ed2861ba4411b4da282271090b17@6385117_oswg150459oswg1280oswg883_img_png?x-oss-process=image/quality,q_100/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
-  <p class="img-desc">MiniCPM-V 4.7 35B-A3B端侧解码速度演进：18个工作日内从3.30 token/s 提升至30 token/s 以上，约9倍</p>
-  <p>而3GB的内存占用，同样是一个“可靠的想象力”，一笔被刻意设计出来的工程账。</p>
-  <p>姚远解释，以当下主流AI手机12GB内存为例，系统本身要占去约4GB，其他后台应用需要留出5GB，留给端侧大模型的安全预算只有3GB。<strong>只有死守住这条3GB的红线，模型才不会把系统挤崩，才能保证随时被稳定调起。</strong></p>
-  <p>35B-A3B在3GB内存里真正跑顺，端侧体验的边界也被肉眼可见地推开了。</p>
-  <p>过去手机上的多模态模型顶多用来做个简单的识字、翻译；现在，基于MiniCPM-V 4.7，用户随手拍下家里的几台电器和一张电费账单截图，模型可以直接在本地识别电器功耗、对照账单数据，现场算出一套对比详尽的省电方案。</p>
-  <p><strong>第三道坎，是如何“跑得起”。</strong></p>
-  <p>经过几代模型的打磨，面壁对端侧的认知也变得越来越立体：最终的优化目标，是在一块物理设备上榨出最高的智能水平，这要求模型设计、芯片硬件与底层推理基础设施，三者缺一不可。</p>
-  <p class="image-wrapper"><img data-img-size-val="1280,803" src="https://img.36krcdn.com/hsossms/20261204/v2_54ea2511064f421fb535507006b622ec@6385117_oswg108348oswg1280oswg803_img_png?x-oss-process=image/quality,q_100/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
-  <p class="img-desc">端侧智能供给的驱动核心：模型、硬件与 Infra 三个维度缺一不可</p>
-  <p>芯片生态的建立，同样遵循着这个逻辑。</p>
-  <p>在生态合作这件事上，面壁并不是靠商务团队一家家地去谈点对点合作。更通用的手段是，先由模型团队在真机上跑通概念验证，产业链看到端侧多模态和35B MoE真的能在手机上跑出效果，芯片厂商和手机厂商就会出于技术共识主动靠拢，甚至在模型发布前就“催着”团队交付权重，以便提前适配。</p>
-  <p>在MiniCPM-V 4.7发布首日，面壁已经完成了与瑞芯微、后摩、Intel、AMD、ARM等芯片平台的Day 0级适配，并通过众智FlagOS开源软件栈覆盖了更多异构芯片。</p>
-  <p>在多模态实验室与具身智能实验室之外，面壁还布局了并列的“加速进化实验室”，试图用AI自动为特定模型和特定手机做“一事一议”的底层定制适配。这或许正是端侧infra的下一站。</p>
-  <h2><strong>往墙后推，往深处去</strong></h2>
-  <p>端侧智能是一场长跑，门和跑道都还藏在一望无际的白墙后面，单点的技术领先很难构筑永久的护城河。</p>
-  <p>这是姚远在被问到“先出发会形成壁垒吗”时的回答。在面壁内部，比“做什么”更频繁被讨论的，往往是“不做什么”。</p>
-  <p>几乎在每一个关键岔路口，姚远和团队都做过坚决的减法。</p>
-  <p>2024年，在切入MiniCPM-V主线之前，团队曾同期研发多模态理解与图像生成，当时生成线的表现其实已经颇具竞争力，社区反响也同样不错。但团队研判后发现，视觉理解与扩散模型生成的底层技术栈完全割裂，人力与算力会被劈成两半，且彼此之间毫无协同。</p>
-  <p>权衡过长期的技术路线价值以后，面壁直接砍掉了图像生成线。</p>
-  <p>2024年，多模态领域也曾爆发过一场激烈的架构之争。不少人认为“视觉编码器拼接语言模型”不够优雅，业内涌现出Chameleon式全自回归统一编码，以及Fuyu式取消视觉编码器直接映射两条激进路线，且均有知名机构背书。</p>
-  <p>经过密集的理论推演，面壁判断这两条路线存在难以克服的固有缺陷，最终没有分出一兵一卒去跟风。</p>
-  <p>“哪怕明天面壁有了OpenAI的算力，我们想做的事也会马上随之变化，算力还是会不够。”姚远看得很清楚，任何阶段的组织都处于资源紧张的约束状态，只要你的目的仍然是带领行业向前走。</p>
-  <p>创业公司绝不能在阶段性做得好的所有单点上遍地开花，必须把有限的火力，收缩到兼具稀缺性与长期价值的深水区。</p>
-  <p class="image-wrapper"><img data-img-size-val="1280,803" src="https://img.36krcdn.com/hsossms/20261204/v2_8178b4b7cbd74ca9b7b1a54501c6ae0c@6385117_oswg136624oswg1280oswg803_img_png?x-oss-process=image/quality,q_100/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
-  <p class="img-desc">端侧智能的「飞轮式」前景：模型、硬件与 Infra 三个飞轮相互驱动，智能在端侧持续积累</p>
-  <p>这种克制，也决定了面壁模型家族的扩张逻辑：各条产品线之间必须存在明确的“孕育关系”。</p>
-  <p>2026年10月底推出的MiniCPM-OCR系列，看似从通用走向了专用，其实技术逻辑上继承自通用视觉基座，既切中了文档解析这一高频刚需，又能把海量高密度PDF数据反哺给基座模型。</p>
-  <p>MiniCPM-o 4.5则是顺着多模态视觉理解继续往前推演的结果。既然端侧设备面对的是连续流动的真实世界，模型就不能停留在“一问一答”的静态看图。因此，面壁在非共识的时期从零自研整套架构与交互infra，把能力推进到“边看、边听、主动说”的实时全双工。</p>
-  <p>具身智能领域的MiniCPM-Robot系列，则顺着多模态理解与交互的主线自然承接、望向未来，面壁试图补齐机器人从“特定场景演示”迈向“开放世界泛化”的大脑短板。</p>
-  <p>凡是与主干道缺乏孕育关系的分支，即便形成了局部优势，也会被这家公司选择舍弃。而辛苦聚焦、砍枝、从零趟出来的成果，面壁几乎全部选择了彻底开源，把模型权重、推理代码、微调方案乃至LES调度算法，全部交给了社区。</p>
-  <p>全开源意味着后来者的跟进门槛大幅降低，MiniCPM-o 4.5发布后，业内很快冒出不少基于它后训练的模型。但姚远并不担心壁垒被稀释，正如他所言，这不是永久的护城河。</p>
-  <p><strong>“瞬间的领先，其实没有办法成为永久的壁垒。”</strong></p>
-  <p>在面壁的视野里，开源不仅能吸引开发者共创应用、帮行业一起教育用户，更是一种施加给自己的严苛约束。</p>
-  <p>当你没有“藏着掖着慢一点跑”的退路，团队就只能放弃拼凑式的捷径，逼着自己持续向技术深处迭代。至于越来越多竞争者涌入端侧与全双工赛道，在姚远看来反而是件好事：这恰恰印证了，这个方向本身具备真实的长期价值。</p>
-  <p>支撑一支团队不断自我迭代、不断忘记企业瞬间的领先，做好创造这件事本身的，终究是人。</p>
-  <p>姚远用“想象力驱动”来形容他所带领的面壁多模态、面壁具身智能这两支实验室里的年轻人。在团队里，很多人的岗位头衔是工程师，但姚远反复提醒大家，不要把自己当成只负责把确定需求落地的工程师，要把自己当成研究员。</p>
-  <p>面壁正在把这套研究员文化变成一种制度。清华MAI实验室与面壁的多模态、具身两支实验室共同推行了“实验室创新共研计划”，由全职员工和有带学生经验的实验室学生担任Mentor，课题公开招募、双向选择，实习生“一人一题”，配套阶梯式激励。</p>
-  <p class="image-wrapper"><img data-img-size-val="1280,853" src="https://img.36krcdn.com/hsossms/20261204/v2_5ed931efe9394f12831f2eb7e519e411@6385117_oswg83680oswg1280oswg853_img_jpeg?x-oss-process=image/quality,q_100/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
-  <p class="img-desc">面壁智能办公区实景：在「实验室创新共研计划」下，研发人员以一人一题的方式，在自己的工位上推进研究</p>
-  <p>在面壁所划定的创新标准里，每个项目在既定资源和人力下，行业里都有一条公认的“水位线”。照着市面上通行的做法按部就班完成任务，在实验室里是远远不够的；团队鼓励的，是每个人通过建构性的思考，拿出超出资源水位线的惊喜。</p>
-  <p><strong>而这种超出预期的创造力，源头依然要回到那句贯穿面壁成长史的信条：机器的实验不能代替思想的实验。</strong></p>
-  <p>从早期舍弃旧范式论文、顶着孤独的压力自研全双工全模态，到如今在3GB的手机内存里为35B模型凿出通路，每一次站在看不清地图的白色墙壁前，判断哪一堵墙背后藏着一扇能推开的门，最深的壁垒都是人的大脑。</p>
-  <p>姚远很喜欢拿个人电脑的早期历史来类比端侧正在发生的事。</p>
-  <p>第一代个人电脑内存只有256KB，开个稍微大点的数组就会崩溃，当时很多人认为它干不了什么正事。这种判断听起来就像今天有人觉得，云端的几个超级大模型就足够全人类使用一样。</p>
-  <p>今天的端侧智能同样处于早期形态，它还在替代手机上的局部功能，尚未迎来真正颠覆人机交互方式的“iPhone时刻”。</p>
-  <p><strong>但算力与智能向个人终端下沉的趋势不可逆转。而真正做出一代又一代颠覆性产品的，终将是一代又一代扎根底层物理规律、拥有可靠想象力的人。</strong></p>
- 
-]]></description>
-            <pubDate>Fri, 04 Dec 2026 13:40:00 GMT</pubDate>
-            <guid isPermaLink="false">https://www.36kr.com/p/4097643354080263</guid>
-            <link>https://www.36kr.com/p/4097643354080263</link>
-            
-            
-            
-            
-            
-                
-            
-            
-        </item>
-        
-        <item>
-            <title><![CDATA[具身智能的下半场拼的是通用性]]></title>
-            <description><![CDATA[<p>具身智能产业的下一轮竞争，有相当一部分会发生在工业和物流自动化市场。面对同一道生产任务，客户的选择可能是现有的专用设备，也可能是装上学习模型的工业机械臂，或者一种新形态的机器人。客户除了看机器现在能按要求完成多少工作，也得考虑换了工件、工位乃至工作内容后，原来的能力还能用上多少、要再投入多少钱。如果一套设备能在不增加太多投入的情况下接下原来需要几套设备才能完成的工作，或者让原本不合算的自动化项目也值得做，具身智能厂商就有了争取更多订单的机会。</p>
-  <p class="image-wrapper"><img data-img-size-val="800,660" src="https://img.36krcdn.com/hsossms/20261204/v2_a16a104f42b94a2b9a4b2ca56c1f82de@5719387_oswg105046oswg800oswg660_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
-  <p>工业机器人市场还在扩张。国际机器人联合会（IFR）今年发布的数据显示，2025年全球新安装工业机器人60.3万台，同比增长11%，在役工业机器人超过507万台。按IDC的统计，今年上半年全球人形机器人的出货量接近2.5万台，同比增长432.1%。科研教育、表演展示和政府数据采集中心等场景合计占出货量的比例，从2025年全年的83.8%降到了今年上半年的69%。等到更多人形机器人的订单来自制造业和物流业，这些设备就得跟客户已经在用的各种自动化设备竞争。</p>
-  <p>今年初，凯捷研究院对16个国家、15个行业的1678名高管做了调查，受访者主要来自年收入10亿美元以上的大型组织。在人形机器人优势的多选题中，75%的受访者把无需改造为人设计的现有设施就能工作列为优势，72%选择了能够完成多种物理任务，却只有21%选择更低的总拥有成本。在另一个选择前五大应用障碍的问题中，62%选择了投资回报和商业价值的依据不明确，58%选择了训练、定制及相关数据和专业人员方面的困难。受访者对人形机器人适应已有环境和承担多种工作的期待，比对其经济性的信心要大得多。</p>
-  <p class="image-wrapper"><img data-img-size-val="800,760" src="https://img.36krcdn.com/hsossms/20261204/v2_d8d1472844ec49c09eb89c9a0345ba20@5719387_oswg120955oswg800oswg760_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
-  <h2>机器人厂商得把做过的工程用到更多项目</h2>
-  <p>客户希望买回去的一台设备能干更多活儿，提高设备的利用率；机器人公司则希望一套研发和工程成果能在更多现场继续使用，不必每接一单都从头做。即便只是把已有的自动化方案复制到其他地点，也有重复工程的问题。DHL在3月披露，以往每引入一种新的自动化技术，都要单独为它编写对接软件，启动一套新方案最长要六到八周。如今DHL引入了SVT Robotics的集成平台，用预制连接器把不同设备接到仓库管理系统上。DHL称，把已有的货到人方案复制到欧洲其他地点时，系统集成工作只用了三个小时。</p>
-  <p>如果还没到复制现成方案的阶段，机器人公司面对新客户、新用途，得先做技术验证和现场试验。人形机器人厂商Agility Robotics在11月提交给美国证监会的文件里，披露了10月与两家客户新签的测试项目协议。每份协议约定的项目费最高为50万美元，客户按约定条件分阶段付费，可以获得未来订单的抵扣额度，也不必承诺之后一定正式部署。Agility称，为参加这一计划的每位潜在客户，公司需要持续数月投入大量工程、部署和硬件资源，很多时候还没得到客户正式部署的承诺。Agility的服务成本还包括维修、维护和支持服务的直接开支。今年前三季度，Agility的产品和服务销售成本同比增长47%，公司将这项增长主要归因于此前扩大机器人部署带来的成本增加。这些为客户做过的工作，有多少还能留给后面的项目？</p>
-  <p class="image-wrapper"><img data-img-size-val="800,780" src="https://img.36krcdn.com/hsossms/20261204/v2_1dc0ffc9a1044a4c97c884c5dc7188a7@5719387_oswg168560oswg800oswg780_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
-  <h2>换了任务，预训练的模型还得用得上</h2>
-  <p>把不同机器人的工作经验学进同一个基础模型，原本就是为了让更多新任务不需要从头训练。早在2024年，开源机器人策略Octo就利用约80万条机器人轨迹做了预训练。在适配新的观测、动作形式等实验中，研究团队在每个微调设置中使用约100条目标领域的示教轨迹，在一张24GB的英伟达A5000显卡上不到5小时就能完成微调。能否复用预训练的模型，要看新任务还需要多少示教数据、多少额外的训练。进了客户的工厂，还得算上工艺参数设置和安全防护等现场投入。</p>
-  <p>模型学到的动作和机器人的身体也有关系。11月更新的一篇DexFormer 2.0研究预印本中，研究人员用4种手臂和6种灵巧手组成24种搭配，拿其中18组做训练，其余搭配留到测试。在仿真中抓取模型训练时见过的物体，采用训练中见过的臂手搭配，稳定抓取成功率约89%。把模型训练时分别见过的手臂和灵巧手重新配成它没见过的组合，成功率只有51%左右。如果新工作需要更换这样的核心部件，厂商还得想办法保留机器已经学到的动作能力。</p>
-  <p class="image-wrapper"><img data-img-size-val="800,860" src="https://img.36krcdn.com/hsossms/20261204/v2_453c0c6f14344741b2435a82f4980a36@5719387_oswg157225oswg800oswg860_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
-  <h2>工业机械臂也在拓展柔性生产与拣选市场</h2>
-  <p>机器也可以自己挑选合适的工具，不必让同一只手抓住所有物体。11月17日，荷兰物流企业Bleckmann公布了一个拣货试点的进展。一台6月中旬装进仓库的机械臂，能利用视觉和传感器数据适应库存变化，针对不同的商品自己选用、替换不同尺寸的吸盘。这仍是同一种拣货工作，切换系统已支持的专用吸具是日常作业；如果每接下一种新的工作都还要为新工具另做硬件适配、动作训练和验证，企业就得再增加一笔开发投入。</p>
-  <p>通快与Intrinsic开发的SortMaster Vision钣金分拣系统，用的就是发那科的工业机械臂。系统借助已经训练好的视觉模型和切割程序提供的CAD零件数据识别板件，再由软件规划怎么抓取，免去了为新来的板件手工编程的工作。国际机器人联合会10月披露的一份案例显示，这套系统已在德国一些钣金加工企业部署。这套系统针对的是同一道分拣工序中工件频繁变化的问题。在多品种、小批量生产中，过去很多分拣工作需要人来完成，通快想打开的就是这部分自动化设备市场。</p>
-  <p>原有自动化供应链也在削减重复工程：DHL把已有方案复制到其他仓库时可以复用连接器；通快的设备换板件时可以沿用训练好的模型，仍按原有方式从切割程序获取相应的CAD数据。具身智能厂商想把过去自动化不合算的那些活儿变成订单，但客户的备选方案已不只是反复执行固定程序的工业设备了。</p>
-  <p class="image-wrapper"><img data-img-size-val="800,780" src="https://img.36krcdn.com/hsossms/20261204/v2_9981e3bb23b640ed938d667ad6037bd3@5719387_oswg140735oswg800oswg780_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
-  <h2>买机器人要算每件合格产品的成本</h2>
-  <p>宝马今年9月披露了Figure 02人形机器人上一年的工厂试点情况。在美国斯帕坦堡工厂约10个月的试验中，这台机器在车身生产环节搬运、定位了9万多个待焊接的金属零件。它通过标准接口接入宝马现有的机器人系统，工厂还调整了安全方案，增加了防护设施，改善了5G覆盖。宝马在那次披露中提出的下一步计划，是用后继型号Figure 03承担物流环节的分拣工作，把零件按装配顺序分到推车上。</p>
-  <p>如果每换一道工序都需要工程师重新采集大量数据、调整甚至更换核心硬件，还需要专门的人长期在现场维护，那么同一款机器人即便具备完成上百种工序的潜力，厂家做出来的生意也更像一笔笔定制设备项目。这时候即便本体已经可以量产，部署和服务队伍能同时顾得上的现场数量仍可能限制厂家的交付能力。客户则要算设备整个使用周期的成本，在满足同样的安全、质量和生产节拍要求的前提下，把购机或租赁费、安装调试费、运行维护费、必要的人力支出和停机损失都算进去，再看不同方案每生产一个合格产品要花多少钱。</p>
-  <p>估算具身智能能开拓多大的市场，不能简单地把现有工人的数量换算成机器人台数。如果同一种规格的零部件要连续生产几年，有成熟的专用机器人可以以相当低的成本完成这道工序，客户不会仅仅为了多一些用不上的功能更换设备。如果几道工序在同一时间都需要设备满负荷运转，一台机器人会做多道工序，也不等于它能顶替几台同时工作的设备。而在订单批量小、工件经常变、不同工作又可以错开安排的地方，一套设备如果能够在这些工作之间灵活切换，原来自动化不合算的活儿就有可能变成机器人公司的订单。哪怕这种机器人的单价更高，只要少买其他设备省下的投入和增加合格产出带来的收益足以抵消购机价差、切换工作时额外的调试和验证费用以及停机损失，客户也有可能得到更高的回报。</p>
-  <p class="image-wrapper"><img data-img-size-val="800,700" src="https://img.36krcdn.com/hsossms/20261204/v2_49839a2fb6e84d18968d4600193d2202@5719387_oswg120568oswg800oswg700_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
-  <p>凯捷研究院在这项调查中还问到，随着物理AI技术的成熟，未来三到五年企业内部哪几种形态的机器人会增长得最快？在这道多选题中，自主移动机器人、AI增强的工业机械臂、移动操作机器人分别有60%、56%和43%的受访者选择，人形机器人是23%。对这些高管来说，多种形态的机器人有望一起增长。</p>
-  <p>专用机器人做成标准产品之后，同样可以有很大的销量。判断具身智能的通用性有没有带来额外价值，除了看又多卖了多少设备，更值得看的是买过设备的客户又把什么工作交给了机器。换了工件、现场甚至工序以后，新增的工程和维护投入有多少，设备还能不能维持合格产量？如果一款产品只需要追加少量投入，就能稳定完成原来需要单独做项目的工作、增加合格产出，客户也愿意为这些新用途多买设备，厂家就有机会靠同一款产品接下更多种类的订单。</p>
-  <p class="editor-note">本文来自微信公众号<a target="_blank" rel="noopener noreferrer nofollow" href="https://mp.weixin.qq.com/s/-ku5IeTNYvd3ap-uBhcwxw">“冯伟冯大白”</a>，作者：冯大白，36氪经授权发布。</p>
- 
-]]></description>
-            <pubDate>Fri, 04 Dec 2026 13:22:02 GMT</pubDate>
-            <guid isPermaLink="false">https://www.36kr.com/p/4097633843107461</guid>
-            <link>https://www.36kr.com/p/4097633843107461</link>
-            
-            
-            
-            
-            
-                
-            
-            
-        </item>
-        
-        <item>
-            <title><![CDATA[2026年AI短剧：狂欢、清场与还债]]></title>
-            <description><![CDATA[<p>2026年的AI短剧，在一个近乎荒诞的悖论里走完一年。</p>
-  <p>在C端，短剧成为一个绕不开的话题，“见面必聊短剧”几乎成了全民共识。整个行业在这一年风生水起。</p>
-  <p>数据佐证这一现象。据DataEye测算，2025年国内AI漫剧市场规模为168亿元，预计2026年AI剧漫剧（含漫剧与仿真人短剧）规模将达400亿元，同比增长138%。</p>
-  <p>广电总局数据显示，今年前10个月，全国上线微短剧近55万部，为2025年全年近17倍，其中超94%为AI生成。</p>
-  <p>但繁华的背后，是市场乱象。</p>
-  <p>无数人为短剧折戟。数据显示，98.7%的新剧半年内回不了本，全行业约95%制作方仍在亏损。如果以5000万播放为盈亏线，过线率仅有1.3%。</p>
-  <p>尤其是，观众对短剧的口碑也明显两极分化。这一年，在社交平台，关于“AI脸生理性厌恶”等的话题不断冲上热搜，消耗观众的耐心，观众对内容品质的需求，提到了全新的高度。</p>
-  <p>值得注意的是，在规范发展这一层，平台和监管都有所行动。</p>
-  <p>平台端在清场。10月27日红果公告，截至该日，累计处置20426部低质同质化短剧，一季度累计下架违规漫剧1718部，其中因AI素材违规专项处置670部。放眼全行业，今年全网累计下线有害低俗短剧19.5万部次、清理同质化作品28万部次。</p>
-  <p>监管也越来越明确和细化。12月1日，广电总局的专项治理推进会更是给出了定性，拒绝流量至上、过度娱乐化，以及低俗化和同质化。</p>
-  <p>八项举措里，包含“凡播必审”“全量人审”，以及大幅降低“霸总”“重生”“逆袭”等内容占比，推荐算法不得对同质化题材优先推送、加权加热。</p>
-  <p>这也意味着，靠铺量换流量的路，被从分发端堵死。</p>
-  <p>毋庸置疑的是，AI漫剧的发展趋势是必然的，但爆火不能依赖算法对低级趣味的投喂，行业的动作不是限制品类，而是为了让精品从幸存者中抽离，变成可预期的常态。</p>
-  <h2><strong>观众需要什么样的短剧？</strong></h2>
-  <p>在《听筒Tech》的诸多咨询中，这一年，越来越多的观众对AI漫剧从抗拒转向接纳，甚至沉迷。</p>
-  <p>这其中，年龄跨度几乎全覆盖。上至老人，下至城市白领，刷短剧，尤其是AI漫剧，逐渐成为他们的日常。</p>
-  <p>不少网友对《听筒Tech》坦言，最初，他们对AI漫剧抱抗拒心理，认为质量不够。但如今，AI漫剧的制作效果刷新了他们的认知，且刷剧，已经成了他们的日常。</p>
-  <p>十几年网文的书虫小野便是其中之一。过去很长一段时间，他对短剧，尤其是AI漫剧“并不感冒”。但最近，他发现，“AI漫剧开始有点东西。”</p>
-  <p>近日，小野在朋友圈晒了几张图，并配文，“这个狐狸的脸，别有新意。”</p>
-  <p>小野说的是《丑狐》。丑狐的脸一出来小野就觉得吸引眼球，长脸、吊梢眉、倒三角眼，下巴上一颗大黑痣，放在任何一部标准AI短剧里都算“不合格”。</p>
-  <p>但恰恰是这张“不合格”的脸，让《丑狐》首集上线三天全网播放量破亿，红果热度突破5000万。创作者“夜梦人”一个人做完八集全部流程，近一个月涨粉超34万，粉丝总数超75万。</p>
-  <p>夜梦人在采访时说，最初生成的几版连他自己看了都不适，主动做了删减。为了这张脸他调了六七十版，将五官特征数据一<ai-product-link data-id="14953" data-name="点点" data-logo="https://img.36dianping.com/20260731/v2_7f20642df457498595ae7c552043d930_oswg142435oswg1000oswg1000_img_jpg" data-classify-list="智能搜索,AI助理,办公辅助" data-refer-type="20">点点</ai-product-link>拉到极值。</p>
-  <p>用小野的话说，“精致脸看腻了。这张脸一出来，就很抓人。”他说的“抓人”，是中式志怪里那种似人非人、似鬼非鬼的疏离感。</p>
-  <p>AI生成画面天然带着轻微失真和光影游移，放在真人剧里是瑕疵，但放进聊斋故事里，反而成了最贴合的氛围本身。</p>
-  <p>“大多数AI短剧在拼命追逐更真，《丑狐》选了一个AI比真人更有优势的方向。志怪的假，本来就是叙事的一部分。”小野坦言。</p>
-  <p class="image-wrapper"><img data-img-size-val="1080,602" src="https://img.36krcdn.com/hsossms/20261204/v2_606f1d032708463cab0960f2fa386959@46958_oswg50742oswg1080oswg602_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
-  <p class="img-desc">图：《丑狐》剧照 &nbsp;来源 ：红果APP &nbsp;《听筒Tech》截图</p>
-  <p>如果说减掉对精致脸的执念，让《丑狐》赢得了观众的“第一眼缘”，《持械入宋》走的是另一条路。</p>
-  <p>小野也追了爆剧《持械入宋》。这部历史穿越剧，讲述了一支现代五人特战小队意外穿越到北宋末年，依靠现代战术等，试图改变历史走向的故事，连更十一季，1100多集。</p>
-  <p>这部网络爆火AI漫剧，发布后制作方披露，截至11月7日，该剧全网播放量突破120亿，其在红果短剧站内累计收藏量超1100万。</p>
-  <p>更反常的是弹幕的走向。别的穿越剧弹幕刷“好爽”，这部剧的观众在争论宋代的官制对不对、路引制度合不合理。</p>
-  <p>团队总编李朝华在采访里这样说，“之前有点低估观众，观众其实喜欢有逻辑、复杂的内容，不是只想要简单的刺激。”</p>
-  <p>小野认为这两部剧爆火都有它的道理，“一个让我觉得‘这东西AI才能做’，一个让我觉得‘做这东西的人用了心’。”</p>
-  <p>但在过去，小野一度也被逼到差点彻底放弃这个品类。</p>
-  <p>小野坦言，他难以接受大眼睛、高鼻梁、尖下巴的建模脸，“光影完美得像从同一个模子里倒出来的，刷好几部剧，都分不清谁是谁。”</p>
-  <p>更让小野反感的是“偷脸”。小野表示，“自己连一张脸都懒得做，还做什么剧。”</p>
-  <p>其实，小野对AI漫剧的看法并不复杂，会看，但更多期待的是好的作品。诸如，《丑狐》调了六七十版脸，调出来的是一张丑得让他记住的脸。《持械入宋》吸引力在于，人对内容的理解，而不是一套模板反复套用。</p>
-  <p>事实上，<strong>小野并不关心“技术平权”这样的大词，他只关心一件事，做东西的人，有没有将一些值得被看见的东西放进去。</strong></p>
-  <p>当然，不仅仅是小野一个人是这样的感受，他代表的，正是诸多观众的心路历程。</p>
-  <p>在社交平台，不少网友亦坦言，AI漫剧开始“有点东西”，且期待更多好的作品。</p>
-  <h2><strong>平台清场，监管收紧</strong></h2>
-  <p>毋庸置疑的是，经过一年的洗礼，越来越多的好剧浮出水面。</p>
-  <p>但市场看不到的是，观众想看的剧跑出来的背后，是平台和制作公司经历的撕裂。</p>
-  <p>从平台的角度，过去一年最直接的感受是，不管不行了。&nbsp;</p>
-  <p>2025年6月，微信、快手先后发布违规微短剧治理公告。快手一次即前置拦截、整改、下架违规微短剧百余部，处置违规账号90余个，并将违规情节严重的剧目上报网络微短剧 “黑名单”；微信同期下架近百部违规微短剧并处置相关小程序。</p>
-  <p>2026年4月，红果短剧在一周内拦截、处罚下架违规低质漫剧3522部，并对多次违规的出品方限制上传权限；到了10月，红果累计处置低质、同质化微短剧超过2万部。</p>
-  <p>监管的逻辑也在升级。</p>
-  <p>2026年12月1日，国家广播电视总局召开微短剧专项治理推进会，明确部署八个方面重点治理举措，核心目标被概括为纠治“流量至上、过度娱乐化、内容低俗化同质化、格调不高”。</p>
-  <p>八项举措中，在措辞和手段上都突破了以往的治理惯性。诸如，大幅降低“霸总”“重生”“逆袭”“甜宠”“穿越”等内容占比，不得扎堆推荐套路雷同作品，严控同质化题材在榜数量。</p>
-  <p>监管还规定，推荐算法不得优先推送、加权加热，搜索算法不得刻意优先展示，不得在导航页和分类中设置同质化关键词。</p>
-  <p>其余链条也在收紧。审核从抽查式转向全覆盖；个人上传微短剧必须通过专门入口，堵住绕过机构审核、直接上传通道；核查播出资质，治理无资质播出和超范围经营。</p>
-  <p class="image-wrapper"><img data-img-size-val="1080,664" src="https://img.36krcdn.com/hsossms/20261204/v2_233c17f7bb4c498dbe31c32304ea0232@46958_oswg725692oswg1080oswg664_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
-  <p class="img-desc">来源：国家广电总局 &nbsp;听筒《Tech》截图</p>
-  <p>以往的治理逻辑是，发现内容违规，然后下架、处罚。但“霸总”“重生”类内容未必每一部都踩到违规红线，它们的问题是系统性过剩。</p>
-  <p>AI漫剧制作人豆子就告诉《听筒Tech》，“这种过剩，是生态的共同产物，问题远比内容‘没人看’更具体。”</p>
-  <p>豆子解释，比如，一部漫剧从制作方到发行方再到平台，制作方拿到的回报大约只有最终收益的10%到15%，大部分制作方没有保底，只能根据平台最终收益分账。</p>
-  <p>而门槛被AI拉平，每分钟制作成本可低到500元，十来人团队20天能做出50集。于是涌入的人越来越多，供给越来越过剩，单部作品的收益越摊越薄。</p>
-  <p>“一个认真打磨剧本和美术的团队，和一百个用同一套模板批量生成的工作室，在同一个管道里争夺同一份流量。劣币不一定驱逐良币，但劣币的数量足以让良币窒息。”豆子表示。</p>
-  <p>另外，平台端也不是不想让好内容跑出来。问题在于，当每周有数万部漫剧涌进内容管道的时候，“好”这个字根本来不及被看见就被淹没了。</p>
-  <p>DataEye数据显示，截至2026年2月，在播漫剧增至12万部，破亿作品不足150部。这也意味着绝大多数制作公司做出来的东西，从上传的那一刻成为爆款的概率就不会高。</p>
-  <p>诸多分析指出，<strong>这是平台和制作公司共同的死结。平台需要好内容来维持生态的健康，但好内容却很难保证被识别出来。</strong></p>
-  <h2><strong>把“门槛”还给创作</strong></h2>
-  <p>在豆子看来，“现在的行业，正在做的事，就是将被人人皆可AI的幻觉冲垮的门槛，重新立起来。”</p>
-  <p>过去，很多人误以为门槛是画面、是渲染速度、是一键生成的工具。</p>
-  <p>但事实恰恰相反，<strong>AI抹平的，只是生产门槛。因为它并没有降低精品的生产能力，反而抬高了叙事、审美、版权、合规、长期运营的综合门槛。</strong></p>
-  <p>于豆子而言，流水线团队只学会调用提示词、套用角色模板，却把剧本逻辑、人物辨识度、题材原创性全部外包给算法，这是不可能持续跑出精品的。</p>
-  <p>事实上，当平台不再给同质化题材加权，监管要求全量人审、观众对AI脸产生审美疲劳时，这套低成本跑量的套利链条，就失去了最核心的流量土壤。</p>
-  <p>市场重建的第一层，就是合规门槛。</p>
-  <p>另一位AI漫剧创作者大坤告诉《听筒Tech》，“过去，靠侥幸蒙混上线、靠数量赌概率的工作室，最先被清出市场。这也是行业前期粗放扩张导致的问题，被逐一结清。”</p>
-  <p>“凡播必审”、备案前置、肖像与版权核验等这些机制，也变成了入场的资格和前提。</p>
-  <p>这也意味着，此前市场流行的盗脸、无授权训练、批量换皮的灰色玩法，已经从隐性风险，直接变成了出局红线。</p>
-  <p>于小野这样的普通观众而言，他们需要的是更多的精品短剧。这显然对行业提出了更高的要求。</p>
-  <p>行业的发展，最终要落在创作力的判断上。</p>
-  <p>事实上，AI可以快速生成几百张人设、几十版分镜，但它无法自主生出让人耳目一新的志怪气质，也无法写出经得起观众推敲的历史细节。</p>
-  <p>“也即是说，未来的竞争，不是比拼谁生成画面更快，而是比拼谁懂得拒绝平庸模板、懂得为故事选择适配的视觉语言、懂得接住观众越来越细腻的情绪需求。”大坤坦言。</p>
-  <p>当然，平台也要优化分配机制。诸如，平台也在同步调整逻辑，不再以供给数量作为推荐依据，转而建立面向精品的识别、扶持、分账体系。</p>
-  <p>也有不少平台推出创新题材专项激励、优质IP改编补贴，把流量预算从海量尾部跑量作品，转移到有辨识度、长线可运营的IP上。</p>
-  <p>诸多分析指出，这也意味着，未来的爆款，不再是算法随机抽出来的幸运儿，而是一套可以被复盘、被持续开发的创作机制。</p>
-  <p>当然，<strong>AI带来的平权价值依然成立，门槛回归，也不等于要回到过去少数机构垄断内容生产的旧时代。</strong></p>
-  <p>大坤表示，“一个全职妈妈依然可以用很低的画面成本启动一部作品。只是区别在于，低成本只是起点，不是盈利的保障。”</p>
-  <p>大坤解释，一人团队、小团队依然有机会跑出百万粉丝、百亿播放的IP，但前提是放弃用数量换运气的赌徒思维，把资源集中在人设、故事、独特风格上。</p>
-  <p>可以说，行业正在完成一次代价不菲的校正。在此前的狂欢里，所有人都享受了供给爆发带来的市场规模增速，却透支了观众信任、平台流量池和内容版权秩序。</p>
-  <p>2026年，从狂飙到收紧，整顿的本质是一种肃清，终点不是让AI短剧降温，而是泡沫褪去之后，形成稳定的分层生态。</p>
-  <p>事实上，当铺量的路被堵死，精品才不再是一句口号。</p>
-  <p>于这个意义上说，<strong>AI批量生成的野蛮时代必然会过去，真正会讲故事、会塑造人物，懂得用好AI工具的人，才能重新拿到属于自己的红利。</strong></p>
-  <p>显然，这也不仅仅是豆子和大坤的期待。</p>
-  <p>（豆子和大坤为化名。）</p>
-  <p>（头图由AI生成。）</p>
-  <p>（声明：本文仅作为信息交流，不构成任何投资参考建议。）</p>
-  <p class="editor-note">本文来自微信公众号<a target="_blank" rel="noopener noreferrer nofollow" href="https://mp.weixin.qq.com/s/G8ohY6hNTs-QfGpTkgGSWA">“听筒Tech”</a>，作者：陈柯&nbsp;，36氪经授权发布。</p>
- 
-]]></description>
-            <pubDate>Fri, 04 Dec 2026 13:19:05 GMT</pubDate>
-            <guid isPermaLink="false">https://www.36kr.com/p/4097860222895113</guid>
-            <link>https://www.36kr.com/p/4097860222895113</link>
-            
-            
-            
-            
-            
-                
-            
-            
-        </item>
-        
-        <item>
-            <title><![CDATA[AI吓跌了比特币，却让量子概念股先涨了一轮]]></title>
-            <description><![CDATA[<p>本周，美国国家安全局（NSA）等机构援引前沿AI实验室的新发现，呼吁敏感网络和企业加快升级加密系统。消息发布后，加密货币市场遭遇抛售，美股及中国A股的量子科技与网络安全板块则连续大幅上涨。</p>
-  <p>尽管触发本轮警报的是AI在数学与密码学上的突破，但全球监管机构和科技巨头开出的升级方案指向“后量子密码（PQC）”标准。这使得原本被视为长期议题的抗量子迁移迅速成为市场焦点。</p>
-  <p>一名量子计算研究员对界面新闻梳理了这轮担忧背后的逻辑：外界最初以为AI攻破了目前广泛使用的传统加密算法RSA-2048，但实际指向的其实是“后量子密码”——即原本为了防范未来量子计算机破解而开发的新一代密码体系。</p>
-  <p>具体而言，Anthropic公开的研究针对的是部分后量子密码所依赖的数学问题。在现行标准参数下，这一理论算法所需的计算量仍远高于已知方法，距离实际攻破尚远；但该进展仍促使各方重新评估升级节奏，业内应对也随之分化。Cloudflare已将全面完成后量子迁移的目标从2029年提前至2027年，英国国家网络安全中心（NCSC）则维持原有建议。</p>
-  <p>“量子计算机本身的研发也会被AI加速，”上述研究员对界面新闻补充称，密码安全评估中一直存在“先存储、后破解”的策略，“对于保密期长达20年的敏感文件，即便量子计算机10年后才具备破解能力，现在就已经面临潜在威胁。”</p>
-  <p>这一预期迅速反映在二级市场上。当地时间12月3日，美股量子安全与量子计算概念股全线走高，Arqit Quantum上涨39.12%，Quantinuum上涨27.64%，IonQ上涨20.32%；网络安全股Palo Alto Networks上涨14.17%，CrowdStrike上涨13.53%，Okta上涨10.38%。</p>
-  <p>同一天，比特币遭遇抛售。CoinMarketCap数据显示，比特币12月3日收于52760.89美元，较前一日下跌约10.4%，盘中一度下探50785.41美元；当日成交额从前一日的239亿美元放大至1379亿美元，总市值单日缩水约1204亿美元。</p>
-  <p class="image-wrapper"><img data-img-size-val="1200,1530" src="https://img.36krcdn.com/hsossms/20261204/v2_ddd1dd4fd65247399c8252e6cb4049b0@46958_oswg159906oswg1200oswg1530_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
-  <p class="img-desc">比特币价格趋势变化。制图：界面新闻记者 周末</p>
-  <p>这股行情同样传导至中国A股。根据准上市历史行情、中财网及老财富数据统计，12家A股量子科技及密码安全相关公司自11月27日起全线上涨，11月6日至12月3日累计涨跌幅中位数达21.9%；据证券时报数据，A股量子技术指数12月3日单日上涨4.43%。</p>
-  <p>以11月26日收盘价为基准，截至12月3日收盘，抗量子密码标的领涨，三未信安一周累计上涨108.26%，山石网科上涨81.82%，国芯科技上涨63.04%；量子计算硬件及产业链标的国仪公司、国盾量子、频准激光同期涨幅均在53%至61%之间。</p>
-  <p>截至12月4日午盘，A股板块出现分化。三未信安盘中再涨17.05%，较11月26日累计涨幅扩大至143.78%；国芯科技、格尔软件、电科网安和神州信息涨幅均在10%左右，国盾量子上涨5.12%。山石网科、国仪公司和*ST禾信则分别回调5.29%、4.59%和0.85%。</p>
-  <p class="image-wrapper"><img data-img-size-val="1200,2630" src="https://img.36krcdn.com/hsossms/20261204/v2_6e7a785fa3d240e39c24bee6c51727d0@46958_oswg401519oswg1200oswg2630_img_000?x-oss-process=image/format,jpg/interlace,1" referrerpolicy="no-referrer"></p>
-  <p class="img-desc">A股相关企业股价趋势变化。制图：界面新闻记者 周末</p>
-  <p>本轮美方警报源于AI实验室近期在密码学上的连续披露。</p>
-  <p>11月30日至12月1日，Anthropic公开了一项格密码学研究，称其未发布的Claude模型协助找到了一种针对结构化格的理论量子攻击算法，涉及美国国家标准与技术研究院（NIST）两项后量子标准的数学基础。不过，由21名密码学家组成的审查小组评估称，在现行标准参数下，该算法所需计算资源远超实际可行范围，距离攻破现行标准仍很远。</p>
-  <p>据《华尔街日报》报道，一名美国官员表示，美国国家安全局本周的警告涉及另一项密码学发现。12月2日，美国国家网络总监办公室、国家安全局与网络安全和基础设施安全局（CISA）发表联合声明称，新一代前沿AI模型的数学解题能力已对部分现行密码系统产生实际影响。</p>
-  <p>“这一威胁，加上目前对量子计算的担忧，对保护敏感信息的加密系统构成重大威胁，”美国国家安全局表示，呼吁敏感军事和情报网络运营方立即加快向推荐标准过渡。</p>
-  <p>随后，亚马逊、Anthropic、苹果、Cloudflare、谷歌、Meta、微软、OpenAI和甲骨文等公司发表联合声明，敦促各机构尽快转向NIST发布的后量子密码标准。</p>
-  <p>“不要忽视这件事，也不要低估它。”Cloudflare首席执行官Matthew Prince12月3日在社交平台转发该声明时写道，公司听取了相关简报，目前还不能透露全部细节，“但将加密系统迁移到后量子标准——或许更准确地说是后AI标准——已迫在眉睫。”</p>
-  <p>不过，面对二级市场的短期热潮，多家A股上市公司已密集提示业绩兑现尚需时日。</p>
-  <p>三未信安在12月3日盘后公告称，公司抗量子密码产品尚未形成规模化收入，短期内对营收和利润贡献有限。山石网科同日表示，国内抗量子算法标准尚未正式发布，客户尚未出现规模化改造需求。公司的抗量子密码能力未作为单独产品销售，也未形成直接收入。</p>
-  <p>格尔软件在12月3日盘后披露的风险提示公告中称，抗量子密码业务正处于市场推广初期，收入占比极小。国盾量子同日盘后提示，量子信息领域的产业化模式尚未成熟。公司现有业务中，量子密钥分发的进一步应用有赖于更大范围的量子保密通信网络建设，量子计算走向广泛商业化也仍面临技术挑战。</p>
-  <p>监管层对风险紧迫性的表态同样留有余地。美国三部门在联合声明中明确指出，经与科技企业磋商，目前评估认为AI的最新进展尚未对现行密码系统构成迫在眉睫的广泛威胁。</p>
-  <p>从全球合规节奏看，抗量子迁移仍是一项跨度多年的工程。NIST于2024年8月发布首批三项后量子密码标准；根据美国国家安全局路线图，国家安全系统新采购设备自2027年1月1日起需支持相关算法，并在2035年前完成全面迁移。欧盟规划在2030年底前完成高风险应用迁移。</p>
-  <p>中国方面，国家密码管理局下属商用密码标准研究院已于2025年2月启动“新一代商用密码算法”全球征集。据财联社报道，截至2026年9月已有119个算法方案进入公开评议，业内普遍预期国内相关标准有望在2027年前后逐步落地。</p>
-  <p>本文来自<a target="_blank" rel="noopener noreferrer nofollow" href="https://www.jiemian.com/article/15409798.html">“界面新闻”</a>，作者：周末，36氪经授权发布。</p>
- 
-]]></description>
-            <pubDate>Fri, 04 Dec 2026 13:16:36 GMT</pubDate>
-            <guid isPermaLink="false">https://www.36kr.com/p/4097821880370185</guid>
-            <link>https://www.36kr.com/p/4097821880370185</link>
             
             
             
