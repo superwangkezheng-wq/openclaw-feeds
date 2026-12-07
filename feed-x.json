@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-07T04:20:37.000Z",
+  "generatedAt": "2026-12-07T20:52:28.000Z",
   "lookbackHours": 96,
   "upstream": {
     "url": "https://raw.githubusercontent.com/zarazhangrui/follow-builders/main/feed-x.json",
-    "generatedAt": "2026-12-06T06:28:02.738Z",
-    "ageHours": 21.88
+    "generatedAt": "2026-12-07T06:39:35.422Z",
+    "ageHours": 14.21
   },
   "x": [
     {
@@ -12,15 +12,15 @@
       "name": "Aditya Agarwal",
       "tweets": [
         {
-          "id": "2129159307354931521",
-          "text": "Ok so why is it that food on Indian airlines (Indigo) is so much better than US airlines? \n\nIt is fresher, more flavorful and feels like a better fit for in-the-air food.\n\nThe quality difference is huge!",
           "createdAt": "2026-12-05T10:21:51.000Z",
-          "url": "https://x.com/adityaag/status/2129159307354931521",
-          "likes": 347,
-          "retweets": 40,
-          "replies": 42,
+          "id": "2129159307354931521",
           "isQuote": false,
-          "quotedTweetId": null
+          "likes": 347,
+          "quotedTweetId": null,
+          "replies": 42,
+          "retweets": 40,
+          "text": "Ok so why is it that food on Indian airlines (Indigo) is so much better than US airlines? \n\nIt is fresher, more flavorful and feels like a better fit for in-the-air food.\n\nThe quality difference is huge!",
+          "url": "https://x.com/adityaag/status/2129159307354931521"
         },
         {
           "createdAt": "2026-12-04T17:12:14.000Z",
@@ -32,17 +32,6 @@
           "retweets": 0,
           "text": "Proud!!!! https://t.co/JxIwGwUrt5",
           "url": "https://x.com/adityaag/status/2128900194662277348"
-        },
-        {
-          "createdAt": "2026-12-03T17:26:10.000Z",
-          "id": "2128541316476772715",
-          "isQuote": true,
-          "likes": 63,
-          "quotedTweetId": "2128521859859935365",
-          "replies": 5,
-          "retweets": 5,
-          "text": "Inference is going to be the biggest market ever created.\n\n@baseten started at @spc back in 2019, back when BERT &amp; GPT-2 still felt like toy demos. \n\nHuge congratulations to the team. https://t.co/Tb0pYK0mPC",
-          "url": "https://x.com/adityaag/status/2128541316476772715"
         }
       ],
       "source": "x",
@@ -53,15 +42,15 @@
       "name": "Amanda Askell",
       "tweets": [
         {
-          "id": "2129255966562722047",
-          "text": "I've been heads down for a bit, what did I miss?",
           "createdAt": "2026-12-05T16:45:56.000Z",
-          "url": "https://x.com/AmandaAskell/status/2129255966562722047",
-          "likes": 526,
-          "retweets": 9,
-          "replies": 143,
+          "id": "2129255966562722047",
           "isQuote": false,
-          "quotedTweetId": null
+          "likes": 526,
+          "quotedTweetId": null,
+          "replies": 143,
+          "retweets": 9,
+          "text": "I've been heads down for a bit, what did I miss?",
+          "url": "https://x.com/AmandaAskell/status/2129255966562722047"
         }
       ],
       "source": "x",
@@ -72,15 +61,48 @@
       "name": "Amjad Masad",
       "tweets": [
         {
-          "id": "2129380162903130561",
-          "text": "These new avatars from Nuance Labs seems to have barely crossed the uncanny valley and it’s unlocking a new level of AI psychosis https://t.co/acGfVLlEoa",
-          "createdAt": "2026-12-06T00:59:27.000Z",
-          "url": "https://x.com/amasad/status/2129380162903130561",
-          "likes": 189,
-          "retweets": 8,
-          "replies": 37,
+          "id": "2129777539749122390",
+          "text": "Self-Improving Software https://t.co/7Q0BA4RjOU",
+          "createdAt": "2026-12-07T03:18:29.000Z",
+          "url": "https://x.com/amasad/status/2129777539749122390",
+          "likes": 42,
+          "retweets": 1,
+          "replies": 19,
           "isQuote": true,
-          "quotedTweetId": "2128704040280219845"
+          "quotedTweetId": "2129521041680839067"
+        },
+        {
+          "id": "2129772254515143085",
+          "text": "Respect to the Anything team for what they built and thank you for entrusting us with your users.\n\nTo the Anything community: welcome to Replit! We’re excited to have you and look forward to helping you continue building 🚀 https://t.co/QjYE2tYSUa",
+          "createdAt": "2026-12-07T02:57:29.000Z",
+          "url": "https://x.com/amasad/status/2129772254515143085",
+          "likes": 228,
+          "retweets": 14,
+          "replies": 19,
+          "isQuote": true,
+          "quotedTweetId": "2129693141112377670"
+        },
+        {
+          "id": "2129682794674827401",
+          "text": "It’s been really cool to randomly see people in NYC on @infinitemachine bikes! https://t.co/OqI3ZWlV6s",
+          "createdAt": "2026-12-06T21:02:00.000Z",
+          "url": "https://x.com/amasad/status/2129682794674827401",
+          "likes": 79,
+          "retweets": 1,
+          "replies": 20,
+          "isQuote": true,
+          "quotedTweetId": "2129678073255911799"
+        },
+        {
+          "createdAt": "2026-12-06T00:59:27.000Z",
+          "id": "2129380162903130561",
+          "isQuote": true,
+          "likes": 189,
+          "quotedTweetId": "2128704040280219845",
+          "replies": 37,
+          "retweets": 8,
+          "text": "These new avatars from Nuance Labs seems to have barely crossed the uncanny valley and it’s unlocking a new level of AI psychosis https://t.co/acGfVLlEoa",
+          "url": "https://x.com/amasad/status/2129380162903130561"
         },
         {
           "createdAt": "2026-12-04T04:37:57.000Z",
@@ -109,36 +131,6 @@
       "bio": "ceo @replit. civilizationist"
     },
     {
-      "handle": "claudeai",
-      "name": "Claude",
-      "tweets": [
-        {
-          "createdAt": "2026-12-03T18:17:51.000Z",
-          "id": "2128554320027066723",
-          "isQuote": true,
-          "likes": 8174,
-          "quotedTweetId": "2118403114890137895",
-          "replies": 383,
-          "retweets": 370,
-          "text": "Personal Finance in Claude has now rolled out in beta to 100% of Pro, Max, and Ultra users in the US. https://t.co/pZQp9JcFo3",
-          "url": "https://x.com/claudeai/status/2128554320027066723"
-        },
-        {
-          "createdAt": "2026-12-03T15:11:51.000Z",
-          "id": "2128507514912407674",
-          "isQuote": false,
-          "likes": 18740,
-          "quotedTweetId": null,
-          "replies": 705,
-          "retweets": 1025,
-          "text": "Claude is now on Apple Watch. Start a voice conversation from your wrist, or continue a recent one.\n\nAvailable on all plans. Update the Claude app on your iPhone to get started. https://t.co/Uvxg5eFn0J",
-          "url": "https://x.com/claudeai/status/2128507514912407674"
-        }
-      ],
-      "source": "x",
-      "bio": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to Claude on https://t.co/ZhTwG8d1e5 or download the app."
-    },
-    {
       "handle": "danshipper",
       "name": "Dan Shipper",
       "tweets": [
@@ -163,17 +155,6 @@
           "retweets": 10,
           "text": "What is the future of Basecamp in a world where anyone can vibe code a rough version over a weekend?\n\nI put that question to Jason Fried (@jasonfried), cofounder and CEO of Basecamp. For 20+ years, Basecamp and his product methodology, Shape Up, have defined how great software gets built. Now agents are making code cheap, and projects that used to take his team six weeks can take six days. In the process, it’s upending both how his team builds products and the traditional SaaS playbook itself.\n\nIn this episode of the @Every Podcast we discuss:\n\n• How one of the OG SaaS companies went all in on AI. A year ago, his team wasn’t using AI to write code. Now they’re rebuilding HEY from scratch as six native apps at the same time in about 10 weeks, which would have taken a year plus before. People on the support team are submitting PRs for the first time ever.\n\n• Why the SaaSpocalypse is “too broad a term.” Price point matters: if you’re paying $79 a month for Basecamp, there’s a lot less incentive to build your own. And group software is a very different challenge, because making something for yourself is “a thousand times easier” than making something that 60 people rely on to run their business.\n\n• Why it’s harder than ever to start a software company. Jason thinks his career couldn’t happen today. If you already have momentum, customers and a reputation, you’re in good shape, but “it’s a lot harder to merge onto the highway these days.”\n\n• What Shape Up looks like with agents. Appetites are a lot smaller, but the discipline needs to stay. Otherwise you end up with “suburban sprawl” in your product, when Jason wants products that feel like “tight city packages.”\n\n• Moving from “what if” to “let’s find out.” Exploring is so cheap now that if someone at 37signals has an idea, they don’t write a pitch. Jason tells them to “just go make it. And then we can look at it together.”\n\n• Designing for two species. Agents in Basecamp are so fast and prolific that they drown out the humans in the activity view. In Jason’s words: “It’s almost like we’re just two species working together now in the same space, and one just runs faster than the other.”\n\nThis is a must-watch for anyone building software right now, and for anyone wondering whether SaaS is really over. Watch below!\n\n00:00 Why Jason Fried changed his mind about AI\n05:41 How AI changed the way 37signals builds\n13:54 Designing products for humans and agents\n25:45 Building with AI—and knowing what to change\n37:30 Is the SaaSpocalypse real?\n45:42 Why group software is harder to replace\n52:04 What comes next for AI and work",
           "url": "https://x.com/danshipper/status/2128905274945872095"
-        },
-        {
-          "createdAt": "2026-12-03T13:26:02.000Z",
-          "id": "2128480882994360627",
-          "isQuote": true,
-          "likes": 33,
-          "quotedTweetId": "2128475308848304271",
-          "replies": 4,
-          "retweets": 3,
-          "text": "Come hang!!! It’s gonna be awesome https://t.co/D02f9hR6Sl",
-          "url": "https://x.com/danshipper/status/2128480882994360627"
         }
       ],
       "source": "x",
@@ -184,26 +165,48 @@
       "name": "Garry Tan",
       "tweets": [
         {
-          "id": "2129401771231785389",
-          "text": "I would consider this a real canary for true ASI https://t.co/cvveAdMSwf",
-          "createdAt": "2026-12-06T02:25:19.000Z",
-          "url": "https://x.com/garrytan/status/2129401771231785389",
-          "likes": 597,
-          "retweets": 21,
-          "replies": 42,
+          "id": "2129650315402289607",
+          "text": "Virtue signal and bad outcomes in college admissions looks like this\n\nReform the University of California system https://t.co/lxGY5tQG9Y",
+          "createdAt": "2026-12-06T18:52:56.000Z",
+          "url": "https://x.com/garrytan/status/2129650315402289607",
+          "likes": 373,
+          "retweets": 39,
+          "replies": 29,
           "isQuote": true,
-          "quotedTweetId": "2129017340528660765"
+          "quotedTweetId": "2129636488891761023"
         },
         {
-          "id": "2129401196611793354",
-          "text": "Bring back the SAT. The University of California system must re-dedicate itself to academic excellence and merit instead of convenient virtue signaling https://t.co/wqjZ2cH9ZD",
-          "createdAt": "2026-12-06T02:23:02.000Z",
-          "url": "https://x.com/garrytan/status/2129401196611793354",
-          "likes": 486,
-          "retweets": 33,
-          "replies": 26,
+          "id": "2129646148705276412",
+          "text": "Take the red pill https://t.co/I7PnIBqmaj",
+          "createdAt": "2026-12-06T18:36:23.000Z",
+          "url": "https://x.com/garrytan/status/2129646148705276412",
+          "likes": 158,
+          "retweets": 12,
+          "replies": 13,
           "isQuote": true,
-          "quotedTweetId": "2129220754923278436"
+          "quotedTweetId": "2129606874815418547"
+        },
+        {
+          "createdAt": "2026-12-06T02:25:19.000Z",
+          "id": "2129401771231785389",
+          "isQuote": true,
+          "likes": 597,
+          "quotedTweetId": "2129017340528660765",
+          "replies": 42,
+          "retweets": 21,
+          "text": "I would consider this a real canary for true ASI https://t.co/cvveAdMSwf",
+          "url": "https://x.com/garrytan/status/2129401771231785389"
+        },
+        {
+          "createdAt": "2026-12-06T02:23:02.000Z",
+          "id": "2129401196611793354",
+          "isQuote": true,
+          "likes": 486,
+          "quotedTweetId": "2129220754923278436",
+          "replies": 26,
+          "retweets": 33,
+          "text": "Bring back the SAT. The University of California system must re-dedicate itself to academic excellence and merit instead of convenient virtue signaling https://t.co/wqjZ2cH9ZD",
+          "url": "https://x.com/garrytan/status/2129401196611793354"
         },
         {
           "createdAt": "2026-12-04T23:33:20.000Z",
@@ -215,28 +218,6 @@
           "retweets": 61,
           "text": "Zero to $80M annualized run rate in 7 months, 3 cofounders, fleet of agents\n\nA new era of scale through agentmaxxing is now here https://t.co/r7JuPbuihd",
           "url": "https://x.com/garrytan/status/2128996104624832709"
-        },
-        {
-          "createdAt": "2026-12-03T19:25:07.000Z",
-          "id": "2128571248452260234",
-          "isQuote": true,
-          "likes": 212,
-          "quotedTweetId": "2128296979591794904",
-          "replies": 24,
-          "retweets": 20,
-          "text": "This is Jackie Fielder’s fault https://t.co/kvty3h6GJ0",
-          "url": "https://x.com/garrytan/status/2128571248452260234"
-        },
-        {
-          "createdAt": "2026-12-03T18:35:17.000Z",
-          "id": "2128558708741525776",
-          "isQuote": true,
-          "likes": 134,
-          "quotedTweetId": "2128359913013514707",
-          "replies": 18,
-          "retweets": 5,
-          "text": "Many such stories at YC Demo Day\n\nThere is no more powerful way to raise your seed round than this https://t.co/2UsqUkwAqw",
-          "url": "https://x.com/garrytan/status/2128558708741525776"
         }
       ],
       "source": "x",
@@ -289,17 +270,6 @@
           "retweets": 32,
           "text": "We want to play your games! \n\nHere's your challenge: build a game around navigating the holiday chaos and drop your Pillowfort link in the replies. We'll playtest as many as we can, and shoutout some of our favorites (that may even get added to our showcase 😊)\n\nhttps://t.co/Xqf9q3DZxM",
           "url": "https://x.com/GoogleLabs/status/2128600927053758801"
-        },
-        {
-          "createdAt": "2026-12-03T18:17:46.000Z",
-          "id": "2128554301614420249",
-          "isQuote": false,
-          "likes": 6321,
-          "quotedTweetId": null,
-          "replies": 255,
-          "retweets": 660,
-          "text": "🚨NEW EXPERIMENT 🚨\n\nMeet Pillowfort: a new experimental game creation canvas built with and for game makers. Turn an idea or your own sketches into playable, remixable 2D & 3D games with hands-on control at every step.\n\nTry it today at https://t.co/Xqf9q3DZxM! Available for 18+ in supported countries.",
-          "url": "https://x.com/GoogleLabs/status/2128554301614420249"
         }
       ],
       "source": "x",
@@ -310,15 +280,15 @@
       "name": "Josh Woodward",
       "tweets": [
         {
-          "id": "2129386299610267982",
-          "text": "✅ Papercut fixed: Gemini iOS app has faster message loading, smoother animations, and better layout precision.\n\nOver time, our Gemini iOS chat view controller had ballooned to 64k lines of architectural debt and paper cuts. One of our engineers rewrote it to 6k lines. 90% less code. Metrics are up across the board. Arm your engineers with the incredible Gemini 4 models!\n\nWe have multiple rewrites like this happening across the app right now. More soon!",
           "createdAt": "2026-12-06T01:23:50.000Z",
-          "url": "https://x.com/joshwoodward/status/2129386299610267982",
-          "likes": 788,
-          "retweets": 31,
-          "replies": 140,
+          "id": "2129386299610267982",
           "isQuote": false,
-          "quotedTweetId": null
+          "likes": 788,
+          "quotedTweetId": null,
+          "replies": 140,
+          "retweets": 31,
+          "text": "✅ Papercut fixed: Gemini iOS app has faster message loading, smoother animations, and better layout precision.\n\nOver time, our Gemini iOS chat view controller had ballooned to 64k lines of architectural debt and paper cuts. One of our engineers rewrote it to 6k lines. 90% less code. Metrics are up across the board. Arm your engineers with the incredible Gemini 4 models!\n\nWe have multiple rewrites like this happening across the app right now. More soon!",
+          "url": "https://x.com/joshwoodward/status/2129386299610267982"
         }
       ],
       "source": "x",
@@ -328,6 +298,17 @@
       "handle": "levie",
       "name": "Aaron Levie",
       "tweets": [
+        {
+          "id": "2129770794431746428",
+          "text": "Such a huge opportunity in the implementation layer of AI right now. \n\nAlmost every single enterprise out there will need support in implementing AI agents, rearchitecting their workflows to get the full value from them, and inevitably keeping up with the constantly progressing updates that keep coming. \n\nMost organizations are still stuck in thinking about AI as a tool you chat with, instead of a system that helps automate work for you. The difference in how you implement these two approaches is massive. One is about end users self adopting the tech to improve their personal productivity, the other is about reimagining the underlying business outcome.\n\nFew companies are filled with talent that can drive the fusion of technology and process. It’s a rare skill, and even if you have it, often your view of the tech is what’s out of date and falls behind. Tons of opportunity for the FDEs and firms that can actually help enterprises rewire their organizations to the full benefit of AI. And it’s not a one time thing. \n\nOne of the challenges with the rate of AI progress is that you have to regularly go back and try the thing that didn’t work before to see if it now works, and you have to constantly re-implement the thing that was working to get far more output from it. \n\nIn every other form of technology the updates are relatively slow and far more linear in most cases making it much easier to keep track of. This is hard enough for individuals to keep up, and often even harder for large enterprises. This is why there’s so much opportunity.",
+          "createdAt": "2026-12-07T02:51:41.000Z",
+          "url": "https://x.com/levie/status/2129770794431746428",
+          "likes": 723,
+          "retweets": 54,
+          "replies": 116,
+          "isQuote": true,
+          "quotedTweetId": "2129196433735884996"
+        },
         {
           "createdAt": "2026-12-05T05:57:10.000Z",
           "id": "2129092696388354389",
@@ -349,17 +330,6 @@
           "retweets": 5,
           "text": "Lots of work still left to do, but we’re accelerating our move to post-quantum security at Box. https://t.co/xniZZIDBw2",
           "url": "https://x.com/levie/status/2128654817367363949"
-        },
-        {
-          "createdAt": "2026-12-03T07:37:00.000Z",
-          "id": "2128393047834816869",
-          "isQuote": true,
-          "likes": 208,
-          "quotedTweetId": "2128329678633287903",
-          "replies": 48,
-          "retweets": 22,
-          "text": "Every enterprise should assume this is about to be a very big deal. Time to move to post-quantum. https://t.co/ZL37o1MY9G",
-          "url": "https://x.com/levie/status/2128393047834816869"
         }
       ],
       "source": "x",
@@ -370,26 +340,37 @@
       "name": "Matt Turck",
       "tweets": [
         {
-          "id": "2129334177736904812",
-          "text": "American AI, Chinese Roots? Who is distilling whom - @natolambert https://t.co/pZwAbPhosc https://t.co/ToeZuYPRcB",
-          "createdAt": "2026-12-05T21:56:43.000Z",
-          "url": "https://x.com/mattturck/status/2129334177736904812",
-          "likes": 4,
-          "retweets": 0,
-          "replies": 3,
-          "isQuote": true,
-          "quotedTweetId": "2128599927366300118"
-        },
-        {
-          "id": "2129257899452948713",
-          "text": "Turns out “irrelevant” France actually produces incredible missiles https://t.co/QthzHzxr8o",
-          "createdAt": "2026-12-05T16:53:37.000Z",
-          "url": "https://x.com/mattturck/status/2129257899452948713",
-          "likes": 76,
-          "retweets": 4,
-          "replies": 3,
+          "id": "2129641116244775281",
+          "text": "Non-AI founder at a VC event  https://t.co/5F7mAhWfOf",
+          "createdAt": "2026-12-06T18:16:23.000Z",
+          "url": "https://x.com/mattturck/status/2129641116244775281",
+          "likes": 755,
+          "retweets": 29,
+          "replies": 48,
           "isQuote": false,
           "quotedTweetId": null
+        },
+        {
+          "createdAt": "2026-12-05T21:56:43.000Z",
+          "id": "2129334177736904812",
+          "isQuote": true,
+          "likes": 4,
+          "quotedTweetId": "2128599927366300118",
+          "replies": 3,
+          "retweets": 0,
+          "text": "American AI, Chinese Roots? Who is distilling whom - @natolambert https://t.co/pZwAbPhosc https://t.co/ToeZuYPRcB",
+          "url": "https://x.com/mattturck/status/2129334177736904812"
+        },
+        {
+          "createdAt": "2026-12-05T16:53:37.000Z",
+          "id": "2129257899452948713",
+          "isQuote": false,
+          "likes": 76,
+          "quotedTweetId": null,
+          "replies": 3,
+          "retweets": 4,
+          "text": "Turns out “irrelevant” France actually produces incredible missiles https://t.co/QthzHzxr8o",
+          "url": "https://x.com/mattturck/status/2129257899452948713"
         },
         {
           "createdAt": "2026-12-04T21:53:13.000Z",
@@ -423,17 +404,6 @@
           "retweets": 2,
           "text": "Google's Comeback, US vs. China & What Happens Next in AI: My conversation with @natolambert \n\n0:00 Cold open & Intro\n0:53 Neon and Google's comeback\n4:36 What makes an AI research lab culture win\n7:28 Anthropic's culture and its safety blind spots\n9:47 Dario's new essay on pacing the frontier\n11:47 Should labs keep their best models internal?\n13:22 Why readable chain of thought is going away\n16:28 After coding: what AI automates next, and when\n20:45 Why he doubts a software-only singularity\n25:44 Leaving the Allen Institute to start Trillium\n28:57 Why Trillium is a nonprofit, not a startup\n31:25 What open post-training research really costs\n34:07 Post-post-training: customizing open models\n36:26 Can a custom open model keep up with the frontier?\n40:19 If open models aren't cheaper, why use them\n43:26 How open model labs can actually make money\n45:25 What Jensen Huang's return means for open AI\n46:49 Thinking Machines and the state of US open models\n47:42 New US compute rules and China's open labs\n51:00 American AI, Chinese Roots? Who is distilling whom\n55:49 Washington's push to label Chinese AI models\n58:25 Privacy and ownership: the case for open models\n59:46 Open models and cyberattacks: how big is the risk?\n1:03:19 The most exciting open problems in post-training\n1:07:38 Prediction: a biology breakthrough in 2027",
           "url": "https://x.com/mattturck/status/2128599927366300118"
-        },
-        {
-          "createdAt": "2026-12-03T18:31:06.000Z",
-          "id": "2128557656373895236",
-          "isQuote": false,
-          "likes": 4,
-          "quotedTweetId": null,
-          "replies": 0,
-          "retweets": 0,
-          "text": "Some quick toughts on Pangram &amp; the investment:\n\nhttps://t.co/1XpYupDCzl",
-          "url": "https://x.com/mattturck/status/2128557656373895236"
         }
       ],
       "source": "x",
@@ -444,26 +414,48 @@
       "name": "Nikunj Kothari",
       "tweets": [
         {
-          "id": "2129344905403412983",
-          "text": "Exhibit 34\n\nhttps://t.co/OKNDj2lrak https://t.co/2EmMthJQuO",
-          "createdAt": "2026-12-05T22:39:21.000Z",
-          "url": "https://x.com/nikunj/status/2129344905403412983",
-          "likes": 7,
-          "retweets": 0,
-          "replies": 0,
-          "isQuote": true,
-          "quotedTweetId": "2127908909394616538"
-        },
-        {
-          "id": "2129290781945213287",
-          "text": "If you like basketball, slides, swings and airplanes (wait till the end), no better park than Cuernavaca Park in Burlingame https://t.co/gQF9e5vAwq",
-          "createdAt": "2026-12-05T19:04:17.000Z",
-          "url": "https://x.com/nikunj/status/2129290781945213287",
-          "likes": 63,
-          "retweets": 0,
-          "replies": 9,
+          "id": "2129725398141542786",
+          "text": "I unfortunately don’t have time to help everyone with their pitches, and heard the fundraising experts charge an arm and leg, so decided to put Neon, Astra and Fable to work..\n\n(Re) introducing Nock. Drop your deck or memo, get human-like feedback, fully local to your setup.\n\nHad so much fun grading a LOT of outputs over the last two weeks and having each model continuously neg each other. \n\nIt’s not perfect by any means but early feedback is positive from the six founders that I sent this to. \n\nTry it and roast / give feedback! \n\nhttps://t.co/MKLOY13b5Q",
+          "createdAt": "2026-12-06T23:51:17.000Z",
+          "url": "https://x.com/nikunj/status/2129725398141542786",
+          "likes": 123,
+          "retweets": 5,
+          "replies": 10,
           "isQuote": false,
           "quotedTweetId": null
+        },
+        {
+          "id": "2129637345133732263",
+          "text": "The greatest antidote to ANY psychosis is to build.. every day, consistently. \n\nTalking to builders, they feel a lot of anxiety and uncertainty, but then the best ones have gotten used to the following cycle:\n\n> new model comes out with insane benchmarks\n\n> you think it’s so over\n\n> you build using the model and realize “well there are so many shapes it can’t do yet”*\n\n> you carry on and keep selling to your audience (developers, company etc)\n\n> they continue to need more help and you continue to print. \n\n> rinse and repeat\n\n* the only caveat here is your ambition needs to continue to be high and you’re constantly staying ahead of the models. this is what’s different about this era that every 3-6 months you’re reassessing your ambition and roadmap. it’s uncomfortable for a LOT of people.",
+          "createdAt": "2026-12-06T18:01:24.000Z",
+          "url": "https://x.com/nikunj/status/2129637345133732263",
+          "likes": 71,
+          "retweets": 2,
+          "replies": 5,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "createdAt": "2026-12-05T22:39:21.000Z",
+          "id": "2129344905403412983",
+          "isQuote": true,
+          "likes": 7,
+          "quotedTweetId": "2127908909394616538",
+          "replies": 0,
+          "retweets": 0,
+          "text": "Exhibit 34\n\nhttps://t.co/OKNDj2lrak https://t.co/2EmMthJQuO",
+          "url": "https://x.com/nikunj/status/2129344905403412983"
+        },
+        {
+          "createdAt": "2026-12-05T19:04:17.000Z",
+          "id": "2129290781945213287",
+          "isQuote": false,
+          "likes": 63,
+          "quotedTweetId": null,
+          "replies": 9,
+          "retweets": 0,
+          "text": "If you like basketball, slides, swings and airplanes (wait till the end), no better park than Cuernavaca Park in Burlingame https://t.co/gQF9e5vAwq",
+          "url": "https://x.com/nikunj/status/2129290781945213287"
         },
         {
           "createdAt": "2026-12-05T00:37:27.000Z",
@@ -497,39 +489,6 @@
           "retweets": 0,
           "text": "It IS wild to me that 4% of all businesses using @tryramp (?) use Railway.. \n\nNext year, we get these numbers way way up. \n\nKudos to the incredible team 👏 https://t.co/lbuE7OxzEV https://t.co/drQp4VVZM8",
           "url": "https://x.com/nikunj/status/2128648091540865518"
-        },
-        {
-          "createdAt": "2026-12-03T20:40:07.000Z",
-          "id": "2128590123285827765",
-          "isQuote": false,
-          "likes": 5,
-          "quotedTweetId": null,
-          "replies": 0,
-          "retweets": 0,
-          "text": "My DMs are completely on fire with people sharing their own account. This is more widespread than I expected :(\n\nFounders if you are reading this please please watch this by the indomitable @davidweiden: https://t.co/ZRenMIhlgS\n\nI have this rent free in my head every time as I look at any numbers.",
-          "url": "https://x.com/nikunj/status/2128590123285827765"
-        },
-        {
-          "createdAt": "2026-12-03T16:58:26.000Z",
-          "id": "2128534336895111609",
-          "isQuote": false,
-          "likes": 351,
-          "quotedTweetId": null,
-          "replies": 41,
-          "retweets": 8,
-          "text": "This happens so often that I’m compelled to share it here..\n\nFounder: our ARR is xM (or xxM)\n\nMe: Incredible progress. How much revenue hit the bank last month? Mostly trying to understand contracted vs live. \n\nFounder: I’ll have to check but on the top of my head.. says 1/50th of the ARR number quoted. \n\nMe: Ok, can you walk me through the bridge then on how you’re calculating revenue? \n\nFounder: mumbles\n\n— \n\nOn separate occasions..\n\nMe: How much runway do you have?\n\nFounder: 18 months\n\nMe: Hmm, but your burn was x amount last month, I don’t see how you can say 18 months. \n\nFounder: Oh but our contracted revenue is x and so if that hits its 18 months. Otherwise its like 4. \n\nMe: Does the contract guarantee the full amount or are there hurdles?\n\nFounder: mumbles\n\n—\n\nFounder: we’re profitable\n\nMe: oh wow, how much profit did you make\n\nFounder: oh, we burned like few hundred K last month\n\nMe: so how are you profitable \n\nFounder: if you remove this, this and this, then on a net basis we are profitable every month.\n\nMe: 😅\n\n—\n\nI get in this era of everybody annualizing everything, you are trying to generate sound bites or show a position of strength and everybody's trying to be creative just so that it gets them the next round or that next news article or helps them hire that talented employee or achieve that unicorn status. \n\nBut at the end of the day, you have to realize you're still running a business and a business has several cold hard truths that may not come before you get the term sheet, but at the closing stage can be considered material enough that the deal may not go through. \n\nSo, at the very least, when an investor is trying to ask questions on the basic health of a business, don't make up new definitions that will hurt you in the long run.\n\nCapital may be abundant, but your time and your reputation are not. Given an option, I would always take the high road.",
-          "url": "https://x.com/nikunj/status/2128534336895111609"
-        },
-        {
-          "createdAt": "2026-12-03T05:57:14.000Z",
-          "id": "2128367939468587512",
-          "isQuote": true,
-          "likes": 34,
-          "quotedTweetId": "2128333858798186982",
-          "replies": 1,
-          "retweets": 2,
-          "text": "e/acc has cooked ecc 🙈 https://t.co/5k6ZkVkLlD",
-          "url": "https://x.com/nikunj/status/2128367939468587512"
         }
       ],
       "source": "x",
@@ -540,37 +499,70 @@
       "name": "Peter Yang",
       "tweets": [
         {
-          "id": "2129282978430001171",
-          "text": "Common sense steps that the US should take in the short term:\n\n1. Introduce more severe consequences for repeat offenders. Criminals (including minors) who have committed violent crime should NOT be released after a short period of time and should be closely monitored even after they're released. \n\n2. Install cameras in high crime areas. Say what you want about China but they have cameras everywhere and as a result violent crime is very low. I feel safer walking in cities there at night with my family than in any major city in the US.\n\nThere are probably longer-term solutions to improve the family environment that these criminals are growing up in. Someone more informed than me can talk about that.\n\nDonate to Jacky's family here: https://t.co/D3soPXGqzR",
-          "createdAt": "2026-12-05T18:33:16.000Z",
-          "url": "https://x.com/petergyang/status/2129282978430001171",
-          "likes": 61,
-          "retweets": 2,
-          "replies": 10,
-          "isQuote": true,
-          "quotedTweetId": "2129102952338260449"
-        },
-        {
-          "id": "2129229507030831527",
-          "text": "Please donate to Jacky's family here. \n\nThe man was working 11 hour shifts trying to make some money for his 11-year old son and 75-year old mother before being murdered: https://t.co/XLg2PADiYQ",
-          "createdAt": "2026-12-05T15:00:48.000Z",
-          "url": "https://x.com/petergyang/status/2129229507030831527",
-          "likes": 8,
-          "retweets": 1,
-          "replies": 1,
+          "id": "2129785122526519305",
+          "text": "I have seen alot of politicians post about Jacky along the lines of \"my heart goes out to...\" and \"my thoughts and prayers are with...\" \n\nI have not seen a single one list what specific policies they're actually going to fight for to make sure this doesn't happen again and to make NYC's subways safe.\n\nIt's hard not to be disillusioned by all this.",
+          "createdAt": "2026-12-07T03:48:37.000Z",
+          "url": "https://x.com/petergyang/status/2129785122526519305",
+          "likes": 199,
+          "retweets": 4,
+          "replies": 34,
           "isQuote": false,
           "quotedTweetId": null
         },
         {
-          "id": "2129102952338260449",
-          "text": "Hope his attackers rot in jail https://t.co/1anBTHMX4y",
-          "createdAt": "2026-12-05T06:37:55.000Z",
-          "url": "https://x.com/petergyang/status/2129102952338260449",
-          "likes": 549,
-          "retweets": 7,
-          "replies": 24,
+          "id": "2129742732054921540",
+          "text": "I asked @jsnnsa at @spawn: \"Are you worried about the ROI of spending $3M / month on tokens?\"\n\nHis answer:\n\nWe track the ROI of every token very carefully, in a way you couldn't do with human labor. We know where every token was spent and whether it was regrettable or worth it.\n\nBut we're actually more worried about the opportunity cost of not spending enough [on tokens].\n\nIf we got conservative and spent only a little on tokens, maybe we aren't able to do iOS as fast. Or maybe the first big superhuman AI game isn't built on Spawn.\n\nSo our main goal is to figure out how many dollars of tokens we can deploy productively.\"\n\n📌 Watch our full episode here: https://t.co/DQer8P4J21",
+          "createdAt": "2026-12-07T01:00:10.000Z",
+          "url": "https://x.com/petergyang/status/2129742732054921540",
+          "likes": 20,
+          "retweets": 1,
+          "replies": 20,
           "isQuote": true,
-          "quotedTweetId": "2129076819479437681"
+          "quotedTweetId": "2129595521308459268"
+        },
+        {
+          "id": "2129739138832408954",
+          "text": "This level and the bank level in GTA 6 are some of the best I ever played in all my years of gaming. Just insane.\n\nAlso getting Michael Jai White to voice the character is genius. https://t.co/LiGzzMkSKO",
+          "createdAt": "2026-12-07T00:45:53.000Z",
+          "url": "https://x.com/petergyang/status/2129739138832408954",
+          "likes": 17,
+          "retweets": 0,
+          "replies": 6,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "createdAt": "2026-12-05T18:33:16.000Z",
+          "id": "2129282978430001171",
+          "isQuote": true,
+          "likes": 61,
+          "quotedTweetId": "2129102952338260449",
+          "replies": 10,
+          "retweets": 2,
+          "text": "Common sense steps that the US should take in the short term:\n\n1. Introduce more severe consequences for repeat offenders. Criminals (including minors) who have committed violent crime should NOT be released after a short period of time and should be closely monitored even after they're released. \n\n2. Install cameras in high crime areas. Say what you want about China but they have cameras everywhere and as a result violent crime is very low. I feel safer walking in cities there at night with my family than in any major city in the US.\n\nThere are probably longer-term solutions to improve the family environment that these criminals are growing up in. Someone more informed than me can talk about that.\n\nDonate to Jacky's family here: https://t.co/D3soPXGqzR",
+          "url": "https://x.com/petergyang/status/2129282978430001171"
+        },
+        {
+          "createdAt": "2026-12-05T15:00:48.000Z",
+          "id": "2129229507030831527",
+          "isQuote": false,
+          "likes": 8,
+          "quotedTweetId": null,
+          "replies": 1,
+          "retweets": 1,
+          "text": "Please donate to Jacky's family here. \n\nThe man was working 11 hour shifts trying to make some money for his 11-year old son and 75-year old mother before being murdered: https://t.co/XLg2PADiYQ",
+          "url": "https://x.com/petergyang/status/2129229507030831527"
+        },
+        {
+          "createdAt": "2026-12-05T06:37:55.000Z",
+          "id": "2129102952338260449",
+          "isQuote": true,
+          "likes": 549,
+          "quotedTweetId": "2129076819479437681",
+          "replies": 24,
+          "retweets": 7,
+          "text": "Hope his attackers rot in jail https://t.co/1anBTHMX4y",
+          "url": "https://x.com/petergyang/status/2129102952338260449"
         },
         {
           "createdAt": "2026-12-05T06:23:35.000Z",
@@ -626,17 +618,6 @@
           "retweets": 2,
           "text": "The most surprising thing about @tryramp's list to me is that OpenAI is 12 spaces behind Anthropic on growth https://t.co/DFNZg2H8O2 https://t.co/k0Yq7C0jpy",
           "url": "https://x.com/petergyang/status/2128634684859097546"
-        },
-        {
-          "createdAt": "2026-12-03T17:52:16.000Z",
-          "id": "2128547882261532843",
-          "isQuote": false,
-          "likes": 17,
-          "quotedTweetId": null,
-          "replies": 15,
-          "retweets": 1,
-          "text": "I don’t think it’s an exaggeration to say that I now consume most content online through an AI chat thread.\n\nI wrote an essay on how AI is disrupting media (just like how it's disrupting software) and what creators can do about it. Some takeaways:\n\n1. Creators now need to make content for two users: The person and the AI agent. These users have fundamentally different needs. People want the TL;DR, while agents will happily read 100+ pages.\n\n2. Paywalling content has a ceiling. From my own experience and conversations with top newsletter writers, paid subscriptions have a churn problem. Subscribers are more likely to pay for perks & community than to read the rest of a post.\n\n3. Agents are coming for ads and sponsorships too. The entire digital media industry depends on people seeing the ads themselves, but people will rely more and more on agents to summarize newsletters, podcasts, and more. I don’t think anyone has figured out how to monetize this agent traffic well.\n\n4. So what can creators do about all this? My friend @ElenaVerna made a great point: Content should move up Maslow’s hierarchy of needs from basic utility to emotions and belonging. People will still want to read personal essays or opinion pieces that resonate with them or hit an emotional nerve.\n\nReal human connection will only become more valuable in a world where you’re not even sure if you’re talking to a human or an agent online.\n\n📌 Read the full essay here: https://t.co/AF0EirL1nm",
-          "url": "https://x.com/petergyang/status/2128547882261532843"
         }
       ],
       "source": "x",
@@ -647,37 +628,59 @@
       "name": "Guillermo Rauch",
       "tweets": [
         {
-          "id": "2129406860239520128",
-          "text": "https://t.co/3Z4NESzNKd has passed 20,000 core tests, out of ~30,000 total verifications for each release. It's a compounding investment… the stronger the verification loop, the faster agents can land PRs, the higher the quality of the product… https://t.co/M2WSZxMaoK",
+          "id": "2129681590657888542",
+          "text": "Local vs remote agents is a false dichotomy. Everywhere agents. 𝚟𝚎𝚛𝚌𝚎𝚕 𝚋𝚘𝚊𝚛𝚍 helps agents coordinate work across local, cloud and hybrid. Harness &amp; model agnostic, BYO subscriptions, what-have-you. There will never be *one* agent, model, or factory. Ride the wave.",
+          "createdAt": "2026-12-06T20:57:13.000Z",
+          "url": "https://x.com/rauchg/status/2129681590657888542",
+          "likes": 439,
+          "retweets": 17,
+          "replies": 120,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2129643931940147708",
+          "text": "Contrary to what you'd think, the proliferation of superintelligent agents will create overwhelming abundance and free up our time. As work becomes more async, we can go back to having large families, being pro-life, and spending time with loved ones, as God willed.",
+          "createdAt": "2026-12-06T18:27:34.000Z",
+          "url": "https://x.com/rauchg/status/2129643931940147708",
+          "likes": 4001,
+          "retweets": 282,
+          "replies": 395,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
           "createdAt": "2026-12-06T02:45:32.000Z",
-          "url": "https://x.com/rauchg/status/2129406860239520128",
+          "id": "2129406860239520128",
+          "isQuote": false,
           "likes": 167,
-          "retweets": 5,
+          "quotedTweetId": null,
           "replies": 54,
-          "isQuote": false,
-          "quotedTweetId": null
+          "retweets": 5,
+          "text": "https://t.co/3Z4NESzNKd has passed 20,000 core tests, out of ~30,000 total verifications for each release. It's a compounding investment… the stronger the verification loop, the faster agents can land PRs, the higher the quality of the product… https://t.co/M2WSZxMaoK",
+          "url": "https://x.com/rauchg/status/2129406860239520128"
         },
         {
-          "id": "2129391942257746216",
-          "text": "Cool! Will keep getting faster :) https://t.co/dsayFoW73d",
           "createdAt": "2026-12-06T01:46:15.000Z",
-          "url": "https://x.com/rauchg/status/2129391942257746216",
-          "likes": 85,
-          "retweets": 1,
-          "replies": 12,
+          "id": "2129391942257746216",
           "isQuote": true,
-          "quotedTweetId": "2129385294978011247"
+          "likes": 85,
+          "quotedTweetId": "2129385294978011247",
+          "replies": 12,
+          "retweets": 1,
+          "text": "Cool! Will keep getting faster :) https://t.co/dsayFoW73d",
+          "url": "https://x.com/rauchg/status/2129391942257746216"
         },
         {
-          "id": "2129347953827668189",
-          "text": "The 𝕏 MCP has been so useful. Gives any agent the ability to ground on what’s happening!",
           "createdAt": "2026-12-05T22:51:28.000Z",
-          "url": "https://x.com/rauchg/status/2129347953827668189",
-          "likes": 830,
-          "retweets": 15,
-          "replies": 86,
+          "id": "2129347953827668189",
           "isQuote": false,
-          "quotedTweetId": null
+          "likes": 830,
+          "quotedTweetId": null,
+          "replies": 86,
+          "retweets": 15,
+          "text": "The 𝕏 MCP has been so useful. Gives any agent the ability to ground on what’s happening!",
+          "url": "https://x.com/rauchg/status/2129347953827668189"
         },
         {
           "createdAt": "2026-12-05T04:57:04.000Z",
@@ -722,17 +725,6 @@
           "retweets": 34,
           "text": "We're testing the rollout of P-384 certificates on Vercel CDN.\n\nhttps://t.co/wUkPIaYw5v now scores 96/100 on https://t.co/n9stFPWFpq, the most post-quantum-ready you can be today 😉\n\nWhat is P-384? A stronger 384-bit elliptic curve (up from P-256 and RSA-2048) that aligns with @NSACyber's interim guidance. Paired with our post-quantum traffic encryption (𝚇𝟸𝟻𝟻𝟷𝟿𝙼𝙻𝙺𝙴𝙼𝟽𝟼𝟾), it's the strongest TLS setup you can ship on the open web today.\n\nThe last 4 points are reserved for native post-quantum certificates (like Merkle Tree Certificates), which browsers and CAs are targeting for 2027.\n\nPS: if you want to enroll in this experiment and help us with feedback, reply on this post and I'll reach out on X dms.",
           "url": "https://x.com/rauchg/status/2128619417483592118"
-        },
-        {
-          "createdAt": "2026-12-03T20:35:27.000Z",
-          "id": "2128588951602811012",
-          "isQuote": false,
-          "likes": 1602,
-          "quotedTweetId": null,
-          "replies": 104,
-          "retweets": 245,
-          "text": "I wrote up a field guide on surviving this cryptographic \"apocalypse\", and the real impact on ① the web, ② data, ③ auth, and ④ cryptocurrencies.\n\nAlso built and open sourced https://t.co/HGcPB1iDyM to check your post-quantum web readiness. https://t.co/Iwj3TsQusf",
-          "url": "https://x.com/rauchg/status/2128588951602811012"
         }
       ],
       "source": "x",
@@ -743,37 +735,48 @@
       "name": "Sam Altman",
       "tweets": [
         {
-          "id": "2129317661616337322",
-          "text": "The little dot that could: https://t.co/7HH3cayq3f",
+          "id": "2129644484980085159",
+          "text": "If you get a plus subscription, and ask your dot to find ways to save you money (cancel unused subscriptions, find eligible refunds, negotiate lower rates, etc) I think you will have a good chance of saving more money than the cost of ChatGPT!",
+          "createdAt": "2026-12-06T18:29:46.000Z",
+          "url": "https://x.com/sama/status/2129644484980085159",
+          "likes": 20429,
+          "retweets": 620,
+          "replies": 1907,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
           "createdAt": "2026-12-05T20:51:05.000Z",
-          "url": "https://x.com/sama/status/2129317661616337322",
+          "id": "2129317661616337322",
+          "isQuote": false,
           "likes": 359,
-          "retweets": 6,
+          "quotedTweetId": null,
           "replies": 59,
-          "isQuote": false,
-          "quotedTweetId": null
+          "retweets": 6,
+          "text": "The little dot that could: https://t.co/7HH3cayq3f",
+          "url": "https://x.com/sama/status/2129317661616337322"
         },
         {
-          "id": "2129287327281508447",
-          "text": "This is an interesting phenomenon: https://t.co/yKbrVCZbX3",
           "createdAt": "2026-12-05T18:50:33.000Z",
-          "url": "https://x.com/sama/status/2129287327281508447",
-          "likes": 4609,
-          "retweets": 159,
-          "replies": 569,
+          "id": "2129287327281508447",
           "isQuote": false,
-          "quotedTweetId": null
+          "likes": 4609,
+          "quotedTweetId": null,
+          "replies": 569,
+          "retweets": 159,
+          "text": "This is an interesting phenomenon: https://t.co/yKbrVCZbX3",
+          "url": "https://x.com/sama/status/2129287327281508447"
         },
         {
-          "id": "2129286759980941733",
-          "text": "Very much appreciate this from Anthropic! https://t.co/qN8lEzNz2E",
           "createdAt": "2026-12-05T18:48:18.000Z",
-          "url": "https://x.com/sama/status/2129286759980941733",
-          "likes": 11306,
-          "retweets": 384,
-          "replies": 493,
+          "id": "2129286759980941733",
           "isQuote": true,
-          "quotedTweetId": "2128932614069444731"
+          "likes": 11306,
+          "quotedTweetId": "2128932614069444731",
+          "replies": 493,
+          "retweets": 384,
+          "text": "Very much appreciate this from Anthropic! https://t.co/qN8lEzNz2E",
+          "url": "https://x.com/sama/status/2129286759980941733"
         }
       ],
       "source": "x",
@@ -784,37 +787,37 @@
       "name": "Peter Steinberger",
       "tweets": [
         {
-          "id": "2129344796506657146",
-          "text": "bitter lesson strikes again. Latest gen models don’t need my clis anymore, they just crack open sqlite without issues. https://t.co/loPxgArtJ6",
           "createdAt": "2026-12-05T22:38:55.000Z",
-          "url": "https://x.com/steipete/status/2129344796506657146",
-          "likes": 1593,
-          "retweets": 31,
-          "replies": 82,
+          "id": "2129344796506657146",
           "isQuote": true,
-          "quotedTweetId": "2129337079465406498"
+          "likes": 1593,
+          "quotedTweetId": "2129337079465406498",
+          "replies": 82,
+          "retweets": 31,
+          "text": "bitter lesson strikes again. Latest gen models don’t need my clis anymore, they just crack open sqlite without issues. https://t.co/loPxgArtJ6",
+          "url": "https://x.com/steipete/status/2129344796506657146"
         },
         {
-          "id": "2129332031926800569",
-          "text": "/r/dot/claw,grokbot or whatever you use these days.",
           "createdAt": "2026-12-05T21:48:12.000Z",
-          "url": "https://x.com/steipete/status/2129332031926800569",
-          "likes": 8,
-          "retweets": 1,
-          "replies": 1,
+          "id": "2129332031926800569",
           "isQuote": false,
-          "quotedTweetId": null
+          "likes": 8,
+          "quotedTweetId": null,
+          "replies": 1,
+          "retweets": 1,
+          "text": "/r/dot/claw,grokbot or whatever you use these days.",
+          "url": "https://x.com/steipete/status/2129332031926800569"
         },
         {
-          "id": "2129331569391550546",
-          "text": "You can share your location to your dot via iMessage. \n\nCombine this with https://t.co/fz4chu9IHW and my dot now plays dj anytime I go to the gym.",
           "createdAt": "2026-12-05T21:46:21.000Z",
-          "url": "https://x.com/steipete/status/2129331569391550546",
-          "likes": 263,
-          "retweets": 20,
-          "replies": 26,
+          "id": "2129331569391550546",
           "isQuote": false,
-          "quotedTweetId": null
+          "likes": 263,
+          "quotedTweetId": null,
+          "replies": 26,
+          "retweets": 20,
+          "text": "You can share your location to your dot via iMessage. \n\nCombine this with https://t.co/fz4chu9IHW and my dot now plays dj anytime I go to the gym.",
+          "url": "https://x.com/steipete/status/2129331569391550546"
         }
       ],
       "source": "x",
@@ -824,6 +827,39 @@
       "handle": "swyx",
       "name": "Swyx",
       "tweets": [
+        {
+          "id": "2129799456371687777",
+          "text": "chinese\n\nhttps://t.co/r2jZUyKf6X",
+          "createdAt": "2026-12-07T04:45:34.000Z",
+          "url": "https://x.com/swyx/status/2129799456371687777",
+          "likes": 1,
+          "retweets": 1,
+          "replies": 0,
+          "isQuote": true,
+          "quotedTweetId": "2129787055840665693"
+        },
+        {
+          "id": "2129719320594812968",
+          "text": "🆕 The Case for AI Systems Engineering\n\nhttps://t.co/aNzQH4acgK\n\n\"Software is solved\"\n\"Taste is the bottleneck\"\n\"Ambition is the bottleneck\"\n\"Try my skill, it changes everything\"\n\"Introducing NewModel, our most powerful model yet\"\n\nCool... but fundamentally unserious!\n\nAI Engineering needs a systems approach, the way ML Engineering has built up a lot of real credibility over time. \n\nnew talk livestreaming now at @aiDotEngineer Sydney! https://t.co/TrYdeQnB96\n\nthanks for having me!",
+          "createdAt": "2026-12-06T23:27:08.000Z",
+          "url": "https://x.com/swyx/status/2129719320594812968",
+          "likes": 170,
+          "retweets": 8,
+          "replies": 125,
+          "isQuote": true,
+          "quotedTweetId": "2129713323054886960"
+        },
+        {
+          "id": "2129546502762860847",
+          "text": "￼\naussie mcdonalds wifi does not disappoint https://t.co/nxqmnsyTVp",
+          "createdAt": "2026-12-06T12:00:25.000Z",
+          "url": "https://x.com/swyx/status/2129546502762860847",
+          "likes": 94,
+          "retweets": 0,
+          "replies": 40,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
         {
           "createdAt": "2026-12-04T21:29:44.000Z",
           "id": "2128964998018019495",
@@ -889,17 +925,6 @@
           "retweets": 2,
           "text": "not true! we (mainly @ricmac at @latentspacepod) are hiring fulltime reporters, producers and researchers for covering 1) startups, 2) enterprise, and 3) model/product reviews\n\nhttps://t.co/PmtIXEaQU2\n\nfull plan coming but we need talented writers! SF preferred, US remote ok https://t.co/VSVyZLCNeb https://t.co/YsRZpOIfaQ",
           "url": "https://x.com/swyx/status/2128659841426325550"
-        },
-        {
-          "createdAt": "2026-12-03T06:35:33.000Z",
-          "id": "2128377580181233756",
-          "isQuote": true,
-          "likes": 12,
-          "quotedTweetId": "2128202307942908195",
-          "replies": 2,
-          "retweets": 0,
-          "text": "presenting: the future CEO of Microsoft https://t.co/sjH3tDyR5d",
-          "url": "https://x.com/swyx/status/2128377580181233756"
         }
       ],
       "source": "x",
@@ -971,17 +996,6 @@
           "retweets": 34,
           "text": "Actually, make it $1M. See you there. https://t.co/wl6cKHPpD4",
           "url": "https://x.com/thsottiaux/status/2128718792188703039"
-        },
-        {
-          "createdAt": "2026-12-03T07:47:17.000Z",
-          "id": "2128395632465576043",
-          "isQuote": false,
-          "likes": 10642,
-          "quotedTweetId": null,
-          "replies": 1933,
-          "retweets": 241,
-          "text": "My dot just confirmed that the reset is done",
-          "url": "https://x.com/thsottiaux/status/2128395632465576043"
         }
       ],
       "source": "x",
@@ -1022,6 +1036,17 @@
       "name": "Zara Zhang",
       "tweets": [
         {
+          "id": "2129636669037199598",
+          "text": "When it comes to video, personally I don't need AI to do the \"generation\"; it looks fake. I just need it to do \"enhancement\": just make my hair look good on bad hair days; make my lighting & background look good even when I don't have a professional environment\n\nAnd no I don't want an avatar, I still want to be me",
+          "createdAt": "2026-12-06T17:58:43.000Z",
+          "url": "https://x.com/zarazhangrui/status/2129636669037199598",
+          "likes": 76,
+          "retweets": 2,
+          "replies": 14,
+          "isQuote": true,
+          "quotedTweetId": "2127090614806393265"
+        },
+        {
           "createdAt": "2026-12-04T20:25:40.000Z",
           "id": "2128948875327349053",
           "isQuote": true,
@@ -1053,17 +1078,6 @@
           "retweets": 6,
           "text": "I'm hosting a pop-up cafe in SF next sat! This is for people who want their digital stuff to look good but aren't pro designers. Come give a makeover using a product I've been working on.\n\nNo design skills required! We will provide the pastries, the coffee, and the vibes 🥐 Drop in any time from 10am to 1:30pm\n\nRSVP: https://t.co/Hmlf9yMDEI",
           "url": "https://x.com/zarazhangrui/status/2128939130004570338"
-        },
-        {
-          "createdAt": "2026-12-03T05:43:01.000Z",
-          "id": "2128364360297005093",
-          "isQuote": false,
-          "likes": 10,
-          "quotedTweetId": null,
-          "replies": 5,
-          "retweets": 0,
-          "text": "A quiz to find out your taste: which design era should you live in? https://t.co/AwpXamPwvj",
-          "url": "https://x.com/zarazhangrui/status/2128364360297005093"
         }
       ],
       "source": "x",
@@ -1071,8 +1085,8 @@
     }
   ],
   "stats": {
-    "xBuilders": 20,
-    "xTweets": 82,
-    "windowSpanHours": 69.04
+    "xBuilders": 19,
+    "xTweets": 84,
+    "windowSpanHours": 79.44
   }
 }
