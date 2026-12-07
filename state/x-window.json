@@ -66,17 +66,6 @@
       "name": "Amjad Masad",
       "source": "x",
       "tweets": {
-        "id:2128279527873028432": {
-          "createdAt": "2026-12-03T00:05:55.000Z",
-          "id": "2128279527873028432",
-          "isQuote": true,
-          "likes": 209,
-          "quotedTweetId": "2128219050711134683",
-          "replies": 29,
-          "retweets": 16,
-          "text": "The best AI safety proposals are ones that harness the competitive dynamics of the industry rather than fight them. Tying RSI to public deployment is an elegant example of this. https://t.co/eN3gk6Ie5o",
-          "url": "https://x.com/amasad/status/2128279527873028432"
-        },
         "id:2128602747851116555": {
           "createdAt": "2026-12-03T21:30:17.000Z",
           "id": "2128602747851116555",
@@ -118,28 +107,6 @@
       "name": "Claude",
       "source": "x",
       "tweets": {
-        "id:2128280613883162826": {
-          "createdAt": "2026-12-03T00:10:14.000Z",
-          "id": "2128280613883162826",
-          "isQuote": false,
-          "likes": 5000,
-          "quotedTweetId": null,
-          "replies": 233,
-          "retweets": 458,
-          "text": "Claude is now available on premises through AWS AI Factories in approved geographies.\n\nOrganizations can run Claude in their own data centers, so prompts and outputs stay in their data centers. AWS builds and runs the infrastructure. https://t.co/kIU2FmeAFt",
-          "url": "https://x.com/claudeai/status/2128280613883162826"
-        },
-        "id:2128280617129275698": {
-          "createdAt": "2026-12-03T00:10:15.000Z",
-          "id": "2128280617129275698",
-          "isQuote": false,
-          "likes": 217,
-          "quotedTweetId": null,
-          "replies": 11,
-          "retweets": 10,
-          "text": "New Claude models will be available as they launch in AWS Regions, with availability varying by geography.\n\nRead more: https://t.co/HA1UdeTXOa",
-          "url": "https://x.com/claudeai/status/2128280617129275698"
-        },
         "id:2128507514912407674": {
           "createdAt": "2026-12-03T15:11:51.000Z",
           "id": "2128507514912407674",
@@ -170,17 +137,6 @@
       "name": "Dan Shipper",
       "source": "x",
       "tweets": {
-        "id:2128176755274113260": {
-          "createdAt": "2026-12-02T17:17:32.000Z",
-          "id": "2128176755274113260",
-          "isQuote": false,
-          "likes": 169,
-          "quotedTweetId": null,
-          "replies": 38,
-          "retweets": 10,
-          "text": "Andrew Ambrosino (@ajambrosino) helped build the Codex app, and he’s the first to admit it has too much stuff in it.\n\nThat’s partly the cost of how @OpenAI builds: it ships the minute clicks internally, and because the next model can make a polished feature obsolete, Andrew says you have to hold everything loosely. Now, he says, they’re “teetering on the edge of needing to delete some stuff.”\nAndrew and I talked at Thesis: 2027, @every's conference on what great human work looks like after automation. Here’s what we covered:\n\n• Why certain features are a crutch. Features like plan mode and goal mode exist  to address a gap that a model struggles to cover on its own. But newer models don't need the help. Andrew says one of the hardest parts of the job is building for the  40 million people use Codex and ChatGPT Work, knowing the next model might make the  form factor outdated.\n\n• Why Dot is skeuomorphic on purpose. Like the leather-and-paper Notes app on the 2007 iPhone, an agent that acts like a coworker makes something new feel familiar. Instead of an empty box that waits for you to know what to ask, it comes to you with suggestions. (Mine reads meeting transcripts and flags the 50/50 decisions I should weigh in on.)\n\n• Getting back to fast. Because of OpenAI’s bottom-up culture, no single person approves every feature, so Andrew sometimes opens the app in production and finds a tab he's never seen. Now he wants to get the app back to being simple and fast, with  every click under 100 milliseconds and the toggles out of the way.\n\nThis is a must-listen for anyone building products on models that change every three months.\n\nListen to the full conversation on The Every Podcast!\n\n00:00 Introduction\n02:00 Why the next model can make today's product decisions obsolete\n04:06 Why OpenAI shipped Dot inside ChatGPT instead of as a standalone app\n08:05 Why agents that act like coworkers are easier to use \n10:30 How the Codex team uses a Dot to run desktop app releases\n13:47 What happens to third-party agents if everyone uses Dot\n15:29 Reducing app clutter and getting back to a fast, simple product \n17:34 The trade-offs of OpenAI's bottoms-up culture\n21:39 Why Andrew still spends time listening to users on X\n24:16 How to keep your workflows from breaking every time a new model drops https://t.co/0hbUeVNwl6",
-          "url": "https://x.com/danshipper/status/2128176755274113260"
-        },
         "id:2128480882994360627": {
           "createdAt": "2026-12-03T13:26:02.000Z",
           "id": "2128480882994360627",
@@ -222,39 +178,6 @@
       "name": "Garry Tan",
       "source": "x",
       "tweets": {
-        "id:2128295066825625763": {
-          "createdAt": "2026-12-03T01:07:40.000Z",
-          "id": "2128295066825625763",
-          "isQuote": true,
-          "likes": 1505,
-          "quotedTweetId": "2127469593400918321",
-          "replies": 75,
-          "retweets": 114,
-          "text": "Asian Americans of NYC need to organize because the same thing that happened to Asian Americans in San Francisco under Chesa Boudin is coming for NYC.\n\nWe organized, and you need to also. https://t.co/FDGgBnPhnk",
-          "url": "https://x.com/garrytan/status/2128295066825625763"
-        },
-        "id:2128295393352200618": {
-          "createdAt": "2026-12-03T01:08:58.000Z",
-          "id": "2128295393352200618",
-          "isQuote": true,
-          "likes": 50,
-          "quotedTweetId": "2128288263458922663",
-          "replies": 17,
-          "retweets": 0,
-          "text": "Yes, Codex or whatever code harness... but with frontier models unavailable to the public that are several generations farther along https://t.co/CX1jXim4jE",
-          "url": "https://x.com/garrytan/status/2128295393352200618"
-        },
-        "id:2128313838764544295": {
-          "createdAt": "2026-12-03T02:22:15.000Z",
-          "id": "2128313838764544295",
-          "isQuote": false,
-          "likes": 142,
-          "quotedTweetId": null,
-          "replies": 15,
-          "retweets": 2,
-          "text": "How many people who were on the Forbes Midas List top 10 could also be on the GitHub top 10 open source contributors of the month?\n\nThanks for using gstack :-) https://t.co/KF6qm1CjXd",
-          "url": "https://x.com/garrytan/status/2128313838764544295"
-        },
         "id:2128558708741525776": {
           "createdAt": "2026-12-03T18:35:17.000Z",
           "id": "2128558708741525776",
@@ -381,28 +304,6 @@
       "name": "Josh Woodward",
       "source": "x",
       "tweets": {
-        "id:2128229982975689048": {
-          "createdAt": "2026-12-02T20:49:03.000Z",
-          "id": "2128229982975689048",
-          "isQuote": false,
-          "likes": 482,
-          "quotedTweetId": null,
-          "replies": 64,
-          "retweets": 31,
-          "text": "New in Gemini: You can now give tasks to Gemini in 184 more countries for free! \n\nWith the new Gemini models, we've been able to go from 6 to 184 countries/territories in the last 15 days.\n\nMost people still treat AI like a Q&A machine. Over the last couple of weeks, lots of people on @geminiapp have started learning a new habit. You can hand off tasks to Gemini, and it works as your personal assistant to save you time and money in the background.",
-          "url": "https://x.com/joshwoodward/status/2128229982975689048"
-        },
-        "id:2128229984515006638": {
-          "createdAt": "2026-12-02T20:49:03.000Z",
-          "id": "2128229984515006638",
-          "isQuote": false,
-          "likes": 84,
-          "quotedTweetId": null,
-          "replies": 15,
-          "retweets": 1,
-          "text": "We’re hoping to enable it for Europe next… stay tuned! Let us know how you’re liking it or how we can make it better!",
-          "url": "https://x.com/joshwoodward/status/2128229984515006638"
-        },
         "id:2129386299610267982": {
           "createdAt": "2026-12-06T01:23:50.000Z",
           "id": "2129386299610267982",
@@ -537,28 +438,6 @@
       "name": "Nikunj Kothari",
       "source": "x",
       "tweets": {
-        "id:2128287792371503303": {
-          "createdAt": "2026-12-03T00:38:46.000Z",
-          "id": "2128287792371503303",
-          "isQuote": true,
-          "likes": 62,
-          "quotedTweetId": "2127051541094002935",
-          "replies": 5,
-          "retweets": 1,
-          "text": "After years of following the 🐐, it was so fun to have @jeff_weinstein sharing his candid thoughts on all things infra. Thank you for coming! \n\nPS: he’s even funnier IRL 😅 https://t.co/GjU2h9xW7x https://t.co/IxVJ8d8ELK",
-          "url": "https://x.com/nikunj/status/2128287792371503303"
-        },
-        "id:2128331561821184437": {
-          "createdAt": "2026-12-03T03:32:41.000Z",
-          "id": "2128331561821184437",
-          "isQuote": true,
-          "likes": 21,
-          "quotedTweetId": "2127925592947568937",
-          "replies": 2,
-          "retweets": 1,
-          "text": "Tip for founders: you should ask your VC this before they invest. \n\nAlso, I really still can’t believe people don’t read their traces. \n\nThere’s so much alpha still in reading traces and the raw reasoning especially of open source models 😅 https://t.co/SN8HfjCv4i",
-          "url": "https://x.com/nikunj/status/2128331561821184437"
-        },
         "id:2128367939468587512": {
           "createdAt": "2026-12-03T05:57:14.000Z",
           "id": "2128367939468587512",
@@ -655,39 +534,6 @@
       "name": "Peter Yang",
       "source": "x",
       "tweets": {
-        "id:2128277775169814739": {
-          "createdAt": "2026-12-02T23:58:57.000Z",
-          "id": "2128277775169814739",
-          "isQuote": true,
-          "likes": 747,
-          "quotedTweetId": "2128202307942908195",
-          "replies": 9,
-          "retweets": 15,
-          "text": "This woman is a visionary https://t.co/ppSy0GB1ST",
-          "url": "https://x.com/petergyang/status/2128277775169814739"
-        },
-        "id:2128332484366750082": {
-          "createdAt": "2026-12-03T03:36:21.000Z",
-          "id": "2128332484366750082",
-          "isQuote": false,
-          "likes": 5,
-          "quotedTweetId": null,
-          "replies": 0,
-          "retweets": 0,
-          "text": "@asha_shar let me interview you :)",
-          "url": "https://x.com/petergyang/status/2128332484366750082"
-        },
-        "id:2128338342727360672": {
-          "createdAt": "2026-12-03T03:59:38.000Z",
-          "id": "2128338342727360672",
-          "isQuote": false,
-          "likes": 18,
-          "quotedTweetId": null,
-          "replies": 5,
-          "retweets": 0,
-          "text": "Grade 3 US public school math:\n\n281 + 115 = ?\n\nGrade 3 Russian math:\n\nWhat the sum of all the two-digit odd numbers?\n\nRussians don’t mess around.",
-          "url": "https://x.com/petergyang/status/2128338342727360672"
-        },
         "id:2128547882261532843": {
           "createdAt": "2026-12-03T17:52:16.000Z",
           "id": "2128547882261532843",
@@ -795,28 +641,6 @@
       "name": "Guillermo Rauch",
       "source": "x",
       "tweets": {
-        "id:2128184275874746566": {
-          "createdAt": "2026-12-02T17:47:25.000Z",
-          "id": "2128184275874746566",
-          "isQuote": true,
-          "likes": 575,
-          "quotedTweetId": "2128180315495751734",
-          "replies": 63,
-          "retweets": 16,
-          "text": "We’re shipping experimental native (Go) routes support in @nextjs to ease the transition into a more performant and predictable world. And the compiler is now much faster! https://t.co/03pDGFRIuQ",
-          "url": "https://x.com/rauchg/status/2128184275874746566"
-        },
-        "id:2128193805446746423": {
-          "createdAt": "2026-12-02T18:25:17.000Z",
-          "id": "2128193805446746423",
-          "isQuote": true,
-          "likes": 166,
-          "quotedTweetId": "2128191856177459309",
-          "replies": 44,
-          "retweets": 6,
-          "text": "🆒 We shipped AI Gateway MCP tools in Vercel MCP (e.g.: 𝚐𝚎𝚗𝚎𝚛𝚊𝚝𝚎_𝚊𝚒_𝚐𝚊𝚝𝚎𝚠𝚊𝚢_𝚝𝚎𝚡𝚝 and 𝚐𝚎𝚗𝚎𝚛𝚊𝚝𝚎_𝚊𝚒_𝚐𝚊𝚝𝚎𝚠𝚊𝚢_𝚍𝚎𝚌𝚒𝚜𝚒𝚘𝚗).\n\nFor example, if your coding agent is connected to our MCP to read traces and logs, it can now also generate images.\n\nImagine how powerful this gets once MCP Events are widely deployed, getting callbacks on image/video generation, scheduling batch AI inference… 🤩",
-          "url": "https://x.com/rauchg/status/2128193805446746423"
-        },
         "id:2128588951602811012": {
           "createdAt": "2026-12-03T20:35:27.000Z",
           "id": "2128588951602811012",
@@ -913,17 +737,6 @@
       "name": "Sam Altman",
       "source": "x",
       "tweets": {
-        "id:2128248766792618217": {
-          "createdAt": "2026-12-02T22:03:41.000Z",
-          "id": "2128248766792618217",
-          "isQuote": true,
-          "likes": 3869,
-          "quotedTweetId": "2128136924430991456",
-          "replies": 579,
-          "retweets": 192,
-          "text": "Dots come to Plus today! And the EU.\n\nAlso a redesign of the ChatGPT app I like much better. https://t.co/OvL062Dp7C",
-          "url": "https://x.com/sama/status/2128248766792618217"
-        },
         "id:2129286759980941733": {
           "createdAt": "2026-12-05T18:48:18.000Z",
           "id": "2129286759980941733",
@@ -965,17 +778,6 @@
       "name": "Peter Steinberger",
       "source": "x",
       "tweets": {
-        "id:2128313928493195622": {
-          "createdAt": "2026-12-03T02:22:37.000Z",
-          "id": "2128313928493195622",
-          "isQuote": true,
-          "likes": 677,
-          "quotedTweetId": "2128274521883054094",
-          "replies": 33,
-          "retweets": 20,
-          "text": "nature is healing https://t.co/NEeBuiy5ni",
-          "url": "https://x.com/steipete/status/2128313928493195622"
-        },
         "id:2129331569391550546": {
           "createdAt": "2026-12-05T21:46:21.000Z",
           "id": "2129331569391550546",
@@ -1154,17 +956,6 @@
       "name": "Thibault Sottiaux",
       "source": "x",
       "tweets": {
-        "id:2128180097371021400": {
-          "createdAt": "2026-12-02T17:30:49.000Z",
-          "id": "2128180097371021400",
-          "isQuote": true,
-          "likes": 6852,
-          "quotedTweetId": "2128136924430991456",
-          "replies": 1098,
-          "retweets": 211,
-          "text": "Dear EU, you now have dots. Dear plus users, you now have dots too (and included in the plan!). Give it something hard to do (or not!). https://t.co/uLDeRdXTxQ",
-          "url": "https://x.com/thsottiaux/status/2128180097371021400"
-        },
         "id:2128395632465576043": {
           "createdAt": "2026-12-03T07:47:17.000Z",
           "id": "2128395632465576043",
@@ -1195,17 +986,6 @@
       "name": "Thariq",
       "source": "x",
       "tweets": {
-        "id:2128294166715380114": {
-          "createdAt": "2026-12-03T01:04:05.000Z",
-          "id": "2128294166715380114",
-          "isQuote": true,
-          "likes": 785,
-          "quotedTweetId": "2128219050711134683",
-          "replies": 45,
-          "retweets": 23,
-          "text": "this seems like a good idea. beyond the RSI pacing benefits, having internal models that are more powerful than public ones has always felt against the spirit of fairness and abundance\n\nthough there are still tricky questions to work out with pricing and classifiers https://t.co/S6vJDApjbW",
-          "url": "https://x.com/trq212/status/2128294166715380114"
-        },
         "id:2128900569637208571": {
           "createdAt": "2026-12-04T17:13:43.000Z",
           "id": "2128900569637208571",
