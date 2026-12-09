@@ -11,6 +11,137 @@
  </author>
  <published>2025-07-23T22:22:35+00:00</published>
  <entry>
+  <id>yt:video:j550N9Qug6I</id>
+  <yt:videoId>j550N9Qug6I</yt:videoId>
+  <yt:channelId>UCIDll3SRcbHwwcXbrwvBZNw</yt:channelId>
+  <title>Google 发布 Nano Banana 3：支持图层拆分与透明背景【AI 早报 2026-12-09】</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=j550N9Qug6I"/>
+  <author>
+   <name>橘鸦Juya</name>
+   <uri>https://www.youtube.com/channel/UCIDll3SRcbHwwcXbrwvBZNw</uri>
+  </author>
+  <published>2026-12-09T01:52:32+00:00</published>
+  <updated>2026-12-09T10:55:28+00:00</updated>
+  <media:group>
+   <media:title>Google 发布 Nano Banana 3：支持图层拆分与透明背景【AI 早报 2026-12-09】</media:title>
+   <media:content url="https://www.youtube.com/v/j550N9Qug6I?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/j550N9Qug6I/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Intro 00:00
+
+Google 发布 Nano Banana 3：支持图层拆分与透明背景 00:08
+https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/
+http://deepmind.google/models/nano-banana/nano-banana-3
+https://storage.googleapis.com/deepmind-media/Model-Cards/Nano-Banana-3-Model-Card.pdf
+https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/
+https://blog.google/products-and-platforms/products/search/nano-banana-3-search/
+https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/
+https://blog.google/products-and-platforms/products/workspace/nano-banana-google-pics/
+
+OpenAI 推出 dotmail，dot 可获得邮箱地址 00:30
+https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email
+https://x.com/ChatGPT/status/2130424188087533570
+https://help.openai.com/en/articles/6825453-chatgpt-release-notes
+
+MiniMax 发布 MiniMax Code 技术报告并开源核心代码 00:45
+https://mp.weixin.qq.com/s/0L9RHlKzCfA6CMpDa7LLLw
+https://github.com/MiniMax-AI/minimax-code
+
+Command Code 上线匿名模型 Crux-Alpha 00:58
+https://x.com/CommandCodeAI/status/2130329522214187352
+https://x.com/aitrackerbot/status/2130342473239031888
+
+TRAE 中国版为新用户提供 MiniMax-M4 限免 01:14
+https://mp.weixin.qq.com/s/IJYbFUa6Kei1rbB87gfUMQ
+
+OpenCode Go 和 Go Plus 推出多月订阅优惠 01:26
+https://x.com/alan__rice/status/2130157379740377522
+
+OpenAI 为 Codex 推出 Capture 插件，可录制并剪辑视频 01:38
+https://help.openai.com/en/articles/20001731-capturing-screenshots-and-videos-in-codex
+https://chatgpt.com/plugins/plugin_connector_1p_278dbe8efe8881918f033811c3d6c37f
+
+ChatGPT 学习及开发者文档新增简体中文 01:53
+https://developers.openai.com
+https://x.com/derrickcchoi/status/2130297091528548528
+
+蚂蚁百灵发布并开源 Ling-3.2-flash 02:03
+https://huggingface.co/inclusionAI/Ling-3.2-flash
+https://x.com/TheInclusionAI/status/2130223617028092401
+http://modelscope.cn/models/inclusionAI/Ling-3.2-flash
+https://docs.sglang.io/cookbook/autoregressive/InclusionAI/Ling-3.2-flash
+https://computrix.ai/sg/models/modelservice-1793847516851001818
+
+蚂蚁数科发布并开源 LingDT-Decision-Fast-1.0 02:17
+https://mp.weixin.qq.com/s/kOi9hOz-WiZU2Lm5LRhrvQ
+https://modelscope.cn/models/antdigital/LingDT-Decision-Fast-1.0
+https://huggingface.co/antdigital-ai/LingDT-Decision-Fast-1.0
+
+Meta 发布 Muse Ember 1.1，API 限时免费 02:26
+https://research.meta.ai/blog/muse-ember-1-1
+https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1
+
+上海创智学院发布并开源 Nex N3-266B-Base 02:39
+https://mp.weixin.qq.com/s/5_cYgk8mKQCDy6bC7ctFSg
+https://modelscope.cn/models/nex-agi/Nex-N3-266B-Phase3
+
+Weight Space Labs 发布并开源 Theta 02:48
+https://weightspacelabs.ai/theta/
+https://huggingface.co/collections/weightspacelabs/theta
+
+Anthropic 推出 Claude 的 QuickBooks 插件 03:03
+https://claude.com/resources/articles/intuit-quickbooks-in-claude
+
+Nous Research 发布 Hermes Agent 1.0.0 03:09
+https://x.com/NousResearch/status/2130395444509323555
+https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0/release-notes-full
+
+OpenAI 称内部模型有时会推演行动如何影响未来模型 03:21
+https://openai.com/safety-alignment/update-aware-reasoning
+https://x.com/Marcus_J_W/status/2130399992393458108
+
+World Labs 发布 Atlas 技术报告，计划 2027 年初开源权重 03:35
+https://worldlabs.ai/blog/atlas-paper
+https://x.com/theworldlabs/status/2130362464902709449
+
+Anthropic 分享 Claude agent harness 设计建议 03:48
+https://claude.dev/blog/unhobbling-agent-harnesses/
+https://x.com/ClaudeDevs/status/2130377920824877172
+
+Claude Fable 5.2 辅助发现矮行星候选体 TESS TNO-2 03:58
+https://anthropic.com/research/new-dwarf-planet-hidden-in-public-data
+https://x.com/AnthropicAI/status/2130380798281068685
+
+OpenRouter 发布《State of AI 2026》报告 04:11
+https://openrouter.ai/state-of-ai/2026
+https://x.com/OpenRouter/status/2130331829920207278
+
+Artificial Analysis 发布并开源 Office 评测数据 04:22
+https://artificialanalysis.ai/articles/ai-agents-office-work-browser
+https://huggingface.co/datasets/ArtificialAnalysis/AA-PaperPusher
+https://x.com/ArtificialAnlys/status/2130226730027954568
+
+Arena 推出 Arena 3D Leaderboard 04:36
+https://arena.ai/blog/introducing-the-arena-3d-leaderboard
+https://x.com/arena/status/2125288739886821624
+
+Microsoft AI CEO：自研模型刻意落后前沿 04:51
+https://www.businessinsider.com/microsoft-ai-ceo-says-it-lags-openai-anthropic-deliberately-2026-12
+
+Searchlight Cyber 发现 NemesIIS 漏洞 05:06
+https://openai.com/index/vulnerability-response-with-ai
+https://www.slcyber.io/research/nemesiis
+https://x.com/OpenAI/status/2130429982266843333
+
+Microsoft 发布 AI Safety Can’t Wait 白皮书 05:15
+https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/
+https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentat</media:description>
+   <media:community>
+    <media:starRating count="24" average="5.00" min="1" max="5"/>
+    <media:statistics views="1512"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
   <id>yt:video:lel5yC8ea9s</id>
   <yt:videoId>lel5yC8ea9s</yt:videoId>
   <yt:channelId>UCIDll3SRcbHwwcXbrwvBZNw</yt:channelId>
@@ -107,7 +238,7 @@ DeepMind 据称做出自我改进 AI 后叫停，称暂无必要全闭环 03:58
 https://www.youtube.com/watch?v=oXqDllZfe5g</media:description>
    <media:community>
     <media:starRating count="25" average="5.00" min="1" max="5"/>
-    <media:statistics views="1383"/>
+    <media:statistics views="1517"/>
    </media:community>
   </media:group>
  </entry>
@@ -150,7 +281,7 @@ https://anthropic.com/news/joint-statement-cryptography
 https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/</media:description>
    <media:community>
     <media:starRating count="16" average="5.00" min="1" max="5"/>
-    <media:statistics views="1038"/>
+    <media:statistics views="1058"/>
    </media:community>
   </media:group>
  </entry>
@@ -230,7 +361,7 @@ https://raw.githubusercontent.com/mnimer/spark-designer-fork/34c3beb82c4b1e60818
 https://x.com/Mr_Salio/status/2129170906366783984</media:description>
    <media:community>
     <media:starRating count="18" average="5.00" min="1" max="5"/>
-    <media:statistics views="1102"/>
+    <media:statistics views="1126"/>
    </media:community>
   </media:group>
  </entry>
@@ -245,7 +376,7 @@ https://x.com/Mr_Salio/status/2129170906366783984</media:description>
    <uri>https://www.youtube.com/channel/UCIDll3SRcbHwwcXbrwvBZNw</uri>
   </author>
   <published>2026-12-05T01:30:06+00:00</published>
-  <updated>2026-12-05T08:18:48+00:00</updated>
+  <updated>2026-12-07T22:53:41+00:00</updated>
   <media:group>
    <media:title>Anthropic 公开 pretraining loss，含两款未发布模型【AI 早报 2026-12-05】</media:title>
    <media:content url="https://www.youtube.com/v/W6N8vH14riE?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -321,8 +452,8 @@ https://mp.weixin.qq.com/s/Old1QPZrzRpDMqKMdN1uow
 扣子宣布 12 月 11 日起升级为 TRAE 轻量版 04:13
 https://docs.coze.cn/coze-brand-upgrade-for-personal</media:description>
    <media:community>
-    <media:starRating count="12" average="5.00" min="1" max="5"/>
-    <media:statistics views="630"/>
+    <media:starRating count="13" average="5.00" min="1" max="5"/>
+    <media:statistics views="635"/>
    </media:community>
   </media:group>
  </entry>
@@ -453,7 +584,7 @@ https://www.deepseek.com/transparency/
 https://fe-static.deepseek.com/chat/transparency/a683d4a380e91fbd</media:description>
    <media:community>
     <media:starRating count="20" average="5.00" min="1" max="5"/>
-    <media:statistics views="1471"/>
+    <media:statistics views="1477"/>
    </media:community>
   </media:group>
  </entry>
@@ -585,7 +716,7 @@ https://x.com/adocomplete/status/2128204195820175467
 https://www.yna.co.kr/view/AKR20261202125700060</media:description>
    <media:community>
     <media:starRating count="20" average="5.00" min="1" max="5"/>
-    <media:statistics views="2153"/>
+    <media:statistics views="2168"/>
    </media:community>
   </media:group>
  </entry>
@@ -694,7 +825,7 @@ https://x.com/kimmonismus/status/2127670344068542592
 https://theinformation.com/articles/openai-tells-researchers-steer-clear-cryptography-breaking-math</media:description>
    <media:community>
     <media:starRating count="19" average="5.00" min="1" max="5"/>
-    <media:statistics views="1129"/>
+    <media:statistics views="1137"/>
    </media:community>
   </media:group>
  </entry>
@@ -818,7 +949,7 @@ https://github.com/ROCm/aiter/pull/8940
 https://orcarouter.ai/blog/qwen4-35b-a3b-leak</media:description>
    <media:community>
     <media:starRating count="17" average="5.00" min="1" max="5"/>
-    <media:statistics views="1135"/>
+    <media:statistics views="1137"/>
    </media:community>
   </media:group>
  </entry>
@@ -876,7 +1007,7 @@ https://x.com/aitrackerbot/status/2126790982247022748
 https://x.com/_LuoFuli/status/2102766365190901957</media:description>
    <media:community>
     <media:starRating count="21" average="5.00" min="1" max="5"/>
-    <media:statistics views="1270"/>
+    <media:statistics views="1272"/>
    </media:community>
   </media:group>
  </entry>
@@ -918,7 +1049,7 @@ Anthropic 否认训练 Claude 破坏用户工作 01:22
 https://x.com/edwinarbus/status/2126507795642187855</media:description>
    <media:community>
     <media:starRating count="14" average="5.00" min="1" max="5"/>
-    <media:statistics views="1346"/>
+    <media:statistics views="1347"/>
    </media:community>
   </media:group>
  </entry>
@@ -989,7 +1120,7 @@ https://x.com/_mohansolo/status/2126103908347236760
 元宝 AI 个人助手小元开启限量招募，可问卷报名体验 02:54</media:description>
    <media:community>
     <media:starRating count="21" average="5.00" min="1" max="5"/>
-    <media:statistics views="1734"/>
+    <media:statistics views="1735"/>
    </media:community>
   </media:group>
  </entry>
@@ -1044,7 +1175,7 @@ https://www.wsj.com/tech/nvidia-tells-partners-to-pause-shipments-to-southeast-a
 https://www.ft.com/content/7838a715-07d4-4605-aa60-21f5af2b2370?accessToken=zwAAAaKuNQQ-lc82jEUmoM5JUdOoR_A5rypRr894OKcVB9RGBdOqYCH1rysjcM8_V3g53u1A9NOvn7-PtUiQ488yW5PWvC5N09OZQc9GiKyhHdO5lhOroTBLn9OMFcQdt82IlAE.MEUCIAPJOFlcs0Bojv5ln7BmjmdLTj5dPHWXAdsn-FuOch_SAiEA5Eu4HIM2_h5rJDnldWxSlTi5axDZdg9vO7b_UplS1Nk&amp;segmentId=7d4bcc2e-e664-92ba-62e3-5590579f1902&amp;syn-25a6b1a6=1</media:description>
    <media:community>
     <media:starRating count="15" average="5.00" min="1" max="5"/>
-    <media:statistics views="1146"/>
+    <media:statistics views="1147"/>
    </media:community>
   </media:group>
  </entry>
@@ -1244,109 +1375,7 @@ https://x.com/theo/status/2125332390239494211
 https://github.com/pingdotgg/t3code/pull/15028</media:description>
    <media:community>
     <media:starRating count="23" average="5.00" min="1" max="5"/>
-    <media:statistics views="1821"/>
-   </media:community>
-  </media:group>
- </entry>
- <entry>
-  <id>yt:video:3jf8OWsujPg</id>
-  <yt:videoId>3jf8OWsujPg</yt:videoId>
-  <yt:channelId>UCIDll3SRcbHwwcXbrwvBZNw</yt:channelId>
-  <title>智谱发布旗舰模型 GLM-5.4【AI 早报 2026-11-24】</title>
-  <link rel="alternate" href="https://www.youtube.com/watch?v=3jf8OWsujPg"/>
-  <author>
-   <name>橘鸦Juya</name>
-   <uri>https://www.youtube.com/channel/UCIDll3SRcbHwwcXbrwvBZNw</uri>
-  </author>
-  <published>2026-11-24T00:59:26+00:00</published>
-  <updated>2026-11-26T22:07:24+00:00</updated>
-  <media:group>
-   <media:title>智谱发布旗舰模型 GLM-5.4【AI 早报 2026-11-24】</media:title>
-   <media:content url="https://www.youtube.com/v/3jf8OWsujPg?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
-   <media:thumbnail url="https://i4.ytimg.com/vi/3jf8OWsujPg/hqdefault.jpg" width="480" height="360"/>
-   <media:description>Intro 00:00
-
-智谱发布旗舰模型 GLM-5.4 00:08
-https://mp.weixin.qq.com/s/D-IZr-QaT1or_chminK8IQ
-
-OpenAI 在 ChatGPT 上线日常对话版 GPT-6.2 Sol 00:33
-https://help.openai.com/en/articles/6825453-chatgpt-release-notes
-https://x.com/ChatGPT/status/2124942186425069836
-
-Antigravity 重置所有用户 Gemini 配额并向付费 Pro 开放 Carbon 00:44
-https://x.com/_mohansolo/status/2124971131312734707
-
-Qoder 独家上线匿名模型 HungerG，免费试用 7 天 01:01
-https://x.com/qoder_ai_ide/status/2124899980632822148
-
-ChatGPT 宣布 12 月 23 日下线 GPT-5.6 Sol 与 Terra 01:08
-https://x.com/ChatGPT/status/2124981905380569283
-
-OpenAI：ChatGPT Business 新工作空间可享双倍用量 01:19
-https://x.com/thsottiaux/status/2124922313019953319
-
-Antigravity 开放 Orchestrator 模型组合自定义 01:32
-https://antigravity.google/docs/models
-https://x.com/_mohansolo/status/2124917777630961911
-
-谷歌为 Gemini API 推出文件切片控制，仅按实际处理内容付费 01:43
-https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/
-https://ai.google.dev/gemini-api/docs/changelog?latest=20261118
-https://x.com/OfficialLoganK/status/2124938672399384681
-
-Anthropic 重新设计 Claude Code 桌面端侧边栏 01:57
-https://x.com/ClaudeDevs/status/2124978802006851961
-
-Anthropic 推出测试版 Claude Ship：审查、修复并批准 PR 02:08
-https://code.claude.com/docs/en/claude-ship
-https://claude.com/resources/articles/introducing-claude-ship
-https://x.com/ClaudeDevs/status/2124959436640858475
-
-Mistral Vibe API 被曝不再允许用于非 Mistral 产品 02:19
-https://linux.do/t/topic/3230844
-
-Claude 的 Connectors 与 Skills 整合为 plugins 02:28
-https://support.claude.com/en/articles/13837440-use-plugins-in-claude
-https://x.com/claudeai/status/2124970294523945328
-
-Anthropic 开放企业安全功能 EFS 公测，数据存企业自有云存储 02:36
-https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards
-
-Google AI Mode 可接入 Wallet、Drive、Gemini 02:47
-https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/
-https://x.com/rmstein/status/2124933562918908333
-
-蚂蚁阿福发布新版App：实时视频看健康，升级AI健康管家 02:56
-https://www.nbd.com.cn/articles/2026-11-23/4655588.html
-
-Anthropic 向美国部分付费用户发放 Claude Duet 促销积分 03:09
-https://support.claude.com/en/articles/18518702-claude-duet-promotional-credit
-
-OpenAI 与 Cisco 发布并开源 AI 安全运行时 Shirudo 03:19
-https://openai.com/index/introducing-shirudo
-https://github.com/shirudo-dev/shirudo
-https://x.com/OpenAI/status/2124980590717911527
-
-Google DeepMind 用 Gemini 4 agents 优化量子算法 03:34
-https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/
-https://x.com/GoogleDeepMind/status/2124911073266413634
-https://arxiv.org/abs/2611.09822
-https://github.com/google-deepmind/formal-quantum-computation
-
-OpenRouter：用户在 Google 模型上的支出超过 OpenAI 03:47
-https://x.com/PeterJ_Walker/status/2124924320459989032
-https://x.com/OpenRouter/status/2124925631012209137
-
-NVIDIA 董事会宣布即日起恢复黄仁勋总裁、CEO 及董事职务 03:56
-https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/
-
-OpenAI 推出 OpenWorks，资助专家免费帮美国小企业用 AI 04:12
-https://openai.com/form/openworks-partner/
-https://openai.com/openworks
-https://x.com/OpenAI/status/2124922133545714160</media:description>
-   <media:community>
-    <media:starRating count="22" average="5.00" min="1" max="5"/>
-    <media:statistics views="2035"/>
+    <media:statistics views="1824"/>
    </media:community>
   </media:group>
  </entry>
