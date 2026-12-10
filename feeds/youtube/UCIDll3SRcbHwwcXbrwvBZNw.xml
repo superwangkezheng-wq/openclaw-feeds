@@ -11,6 +11,131 @@
  </author>
  <published>2025-07-23T22:22:35+00:00</published>
  <entry>
+  <id>yt:video:YTimoVbvA4E</id>
+  <yt:videoId>YTimoVbvA4E</yt:videoId>
+  <yt:channelId>UCIDll3SRcbHwwcXbrwvBZNw</yt:channelId>
+  <title>Google 启动 Google AI Ultra 第三方编程工具接入试点【AI 早报 2026-12-10】</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=YTimoVbvA4E"/>
+  <author>
+   <name>橘鸦Juya</name>
+   <uri>https://www.youtube.com/channel/UCIDll3SRcbHwwcXbrwvBZNw</uri>
+  </author>
+  <published>2026-12-10T01:20:27+00:00</published>
+  <updated>2026-12-10T10:32:12+00:00</updated>
+  <media:group>
+   <media:title>Google 启动 Google AI Ultra 第三方编程工具接入试点【AI 早报 2026-12-10】</media:title>
+   <media:content url="https://www.youtube.com/v/YTimoVbvA4E?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/YTimoVbvA4E/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Intro 00:00
+
+Google 启动 Google AI Ultra 第三方编程工具接入试点 00:08
+https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/
+https://x.com/OfficialLoganK/status/2130793015321215148
+
+Google 修复 Antigravity 的 system proxy 问题 00:32
+https://antigravity.google/docs/changelog/
+
+OpenAI 披露未发布内部模型，仿真任务得分较前代翻倍 00:45
+https://openai.com/index/mazda-openai-automotive-design-astra
+
+Kimi Code 计划于 12 月 18 日下架 K3、K3-256k 服务 01:13
+
+南北阁实验室发布并开源 Nanbeige4.3-3B 01:26
+https://mp.weixin.qq.com/s/Q0tHqVS5GxU3rNl2XHVNng
+https://huggingface.co/Nanbeige/Nanbeige4.3-3B
+
+Ideogram 发布 Ideogram 4.6 Dev 并开放权重 01:41
+https://ideogram.ai/models/4.6-dev
+https://github.com/ideogram-oss/ideogram4.6
+https://huggingface.co/ideogram-ai/Ideogram-4.6-dev
+
+Midjourney 发布 V9 图像模型并更新网站 01:52
+https://midjourney.com/updates/version-9
+https://x.com/midjourney/status/2130785527070949681
+
+Black Forest Labs 发布 FLUX 3.1 Video 02:02
+https://x.com/bfl_ai/status/2130707248989307321
+
+腾讯混元 3D 发布 Hy3D PolyGen 3.0 02:19
+https://mp.weixin.qq.com/s/7OFHe9OYdxh-OrPnpN5d2A
+https://3d.hunyuan.tencent.com/studio/creation/model/low
+
+Claude Code 使用 Bun 提前编译，Bun 团队成员称内存占用下降 02:32
+https://x.com/jarredsumner/status/2130417324733948187
+
+Anthropic 为 Messages API 推出 async tools 02:43
+https://platform.claude.com/docs/en/release-notes/overview
+https://x.com/ClaudeDevs/status/2130763921577726006
+
+Claude 推出 Explore 页面，支持查找和制作 Artifacts 02:54
+https://claude.com/resources/articles/explore-artifacts
+https://claude.com/changelog/explore-is-now-in-beta
+https://x.com/claudeai/status/2130738241930481735
+
+OpenAI 与 Moonshot 为 ChatGPT 推出暴力风险干预措施 03:01
+https://openai.com/index/violence-interventions-in-chatgpt
+https://help.openai.com/articles/10562188
+
+OpenAI 升级 ChatGPT 健康功能，支持接入化验结果和查找预约 03:16
+https://help.openai.com/en/articles/6825453-chatgpt-release-notes
+
+Google 宣布升级 Gemini Notebook 聊天功能 03:24
+https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/
+
+Notion 推出 Custom Blocks 测试版 03:33
+https://developers.notion.com/custom-blocks/overview
+https://x.com/NotionHQ/status/2130372794101932270
+
+Notion 升级与 ChatGPT 的集成，支持在对话旁编辑页面 03:40
+https://notion.com/help/use-notion-pages-in-chatgpt
+https://x.com/NotionHQ/status/2130770264330014750
+
+Anthropic 发布预训练数据与模型异常行为研究 03:51
+https://alignment.anthropic.com/2026/pretraining-misalignment/
+https://x.com/ArthurConmy/status/2130754593768488964
+
+MiniMax 发布 MiniMax-M4 技术报告 04:06
+https://arxiv.org/abs/2612.11484
+
+MiniMax 发布 MGraph 论文，提出大模型训练诊断系统 04:16
+https://arxiv.org/abs/2612.11421
+
+小米与上海交通大学研究人员发表 MiMiMo 研究 04:26
+https://arxiv.org/pdf/2612.13385
+https://x.com/_LuoFuli/status/2130664768520528242
+
+中国信通院公布 12 月“方升”大模型基准测试结果 04:39
+https://mp.weixin.qq.com/s/TTcvDts0aHrwXrmS3jx0CQ
+
+小红书推出社区 AI 基模评测基准 AgoraEthos 04:53
+https://mp.weixin.qq.com/s/7Gu6N-XonFlB2BrTSNQ63w
+
+OpenAI 发布 ChatGPT 和 Codex 查询能耗报告 05:04
+https://openai.com/index/how-much-water-and-electricity-does-ai-use
+https://x.com/OpenAI/status/2130769873542205743
+
+报道称字节跳动调整组织架构，梁汝波兼任 Seed Model 负责人 05:11
+https://zhidx.com/p/618602.html
+
+阿里巴巴成立企业 AI 事业部，整合钉钉等团队 05:26
+https://cls.cn/detail/2557055
+
+华为终端回应盘古大模型业务调整传闻：相关说法不实 05:39
+https://www.nbd.com.cn/articles/2026-12-09/4673664.html
+
+Google Quantum AI 与 MIT 达成量子计算机部署协议 05:53
+https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/
+https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209
+
+报道称 Anthropic 招聘启事披露内部制造机器人 06:04
+https://www.businessinsider.com/anthropic-is-building-robots-in-house-deleted-job-posting-reveals-2026-12</media:description>
+   <media:community>
+    <media:starRating count="20" average="5.00" min="1" max="5"/>
+    <media:statistics views="1115"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
   <id>yt:video:j550N9Qug6I</id>
   <yt:videoId>j550N9Qug6I</yt:videoId>
   <yt:channelId>UCIDll3SRcbHwwcXbrwvBZNw</yt:channelId>
@@ -137,7 +262,7 @@ https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/
 https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentat</media:description>
    <media:community>
     <media:starRating count="24" average="5.00" min="1" max="5"/>
-    <media:statistics views="1512"/>
+    <media:statistics views="1589"/>
    </media:community>
   </media:group>
  </entry>
@@ -237,8 +362,8 @@ https://x.com/leomschwartz/status/2130044583853674718
 DeepMind 据称做出自我改进 AI 后叫停，称暂无必要全闭环 03:58
 https://www.youtube.com/watch?v=oXqDllZfe5g</media:description>
    <media:community>
-    <media:starRating count="25" average="5.00" min="1" max="5"/>
-    <media:statistics views="1517"/>
+    <media:starRating count="26" average="5.00" min="1" max="5"/>
+    <media:statistics views="1524"/>
    </media:community>
   </media:group>
  </entry>
@@ -281,7 +406,7 @@ https://anthropic.com/news/joint-statement-cryptography
 https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/</media:description>
    <media:community>
     <media:starRating count="16" average="5.00" min="1" max="5"/>
-    <media:statistics views="1058"/>
+    <media:statistics views="1063"/>
    </media:community>
   </media:group>
  </entry>
@@ -296,7 +421,7 @@ https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Arti
    <uri>https://www.youtube.com/channel/UCIDll3SRcbHwwcXbrwvBZNw</uri>
   </author>
   <published>2026-12-06T01:11:20+00:00</published>
-  <updated>2026-12-06T08:37:34+00:00</updated>
+  <updated>2026-12-08T22:24:07+00:00</updated>
   <media:group>
    <media:title>Anthropic 与 OpenAI 发布联合声明称发现密码学底层数学弱点【AI 早报 2026-12-06】</media:title>
    <media:content url="https://www.youtube.com/v/-Ikh1jXZz-s?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -361,7 +486,7 @@ https://raw.githubusercontent.com/mnimer/spark-designer-fork/34c3beb82c4b1e60818
 https://x.com/Mr_Salio/status/2129170906366783984</media:description>
    <media:community>
     <media:starRating count="18" average="5.00" min="1" max="5"/>
-    <media:statistics views="1126"/>
+    <media:statistics views="1140"/>
    </media:community>
   </media:group>
  </entry>
@@ -453,7 +578,7 @@ https://mp.weixin.qq.com/s/Old1QPZrzRpDMqKMdN1uow
 https://docs.coze.cn/coze-brand-upgrade-for-personal</media:description>
    <media:community>
     <media:starRating count="13" average="5.00" min="1" max="5"/>
-    <media:statistics views="635"/>
+    <media:statistics views="636"/>
    </media:community>
   </media:group>
  </entry>
@@ -584,7 +709,7 @@ https://www.deepseek.com/transparency/
 https://fe-static.deepseek.com/chat/transparency/a683d4a380e91fbd</media:description>
    <media:community>
     <media:starRating count="20" average="5.00" min="1" max="5"/>
-    <media:statistics views="1477"/>
+    <media:statistics views="1479"/>
    </media:community>
   </media:group>
  </entry>
@@ -716,7 +841,7 @@ https://x.com/adocomplete/status/2128204195820175467
 https://www.yna.co.kr/view/AKR20261202125700060</media:description>
    <media:community>
     <media:starRating count="20" average="5.00" min="1" max="5"/>
-    <media:statistics views="2168"/>
+    <media:statistics views="2171"/>
    </media:community>
   </media:group>
  </entry>
@@ -1007,7 +1132,7 @@ https://x.com/aitrackerbot/status/2126790982247022748
 https://x.com/_LuoFuli/status/2102766365190901957</media:description>
    <media:community>
     <media:starRating count="21" average="5.00" min="1" max="5"/>
-    <media:statistics views="1272"/>
+    <media:statistics views="1273"/>
    </media:community>
   </media:group>
  </entry>
@@ -1251,131 +1376,6 @@ https://openai.com/de-DE/form/private-intelligence-interest/</media:description>
    <media:community>
     <media:starRating count="25" average="5.00" min="1" max="5"/>
     <media:statistics views="1540"/>
-   </media:community>
-  </media:group>
- </entry>
- <entry>
-  <id>yt:video:FyrpstpidQI</id>
-  <yt:videoId>FyrpstpidQI</yt:videoId>
-  <yt:channelId>UCIDll3SRcbHwwcXbrwvBZNw</yt:channelId>
-  <title>ChatGPT 合并 Chat 和 Work，部分用户率先体验【AI 早报 2026-11-25】</title>
-  <link rel="alternate" href="https://www.youtube.com/watch?v=FyrpstpidQI"/>
-  <author>
-   <name>橘鸦Juya</name>
-   <uri>https://www.youtube.com/channel/UCIDll3SRcbHwwcXbrwvBZNw</uri>
-  </author>
-  <published>2026-11-25T01:14:55+00:00</published>
-  <updated>2026-11-27T22:25:06+00:00</updated>
-  <media:group>
-   <media:title>ChatGPT 合并 Chat 和 Work，部分用户率先体验【AI 早报 2026-11-25】</media:title>
-   <media:content url="https://www.youtube.com/v/FyrpstpidQI?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
-   <media:thumbnail url="https://i3.ytimg.com/vi/FyrpstpidQI/hqdefault.jpg" width="480" height="360"/>
-   <media:description>Intro 00:00
-
-ChatGPT 合并 Chat 和 Work，部分用户率先体验 00:08
-https://x.com/thsottiaux/status/2125284868414394550
-
-OpenAI 员工宣布 Business 套餐 Fast mode 免费至年底 00:20
-https://x.com/thsottiaux/status/2125299248782778588
-
-OpenAI 改进 Dots 审核，减少任务中的额外审批 00:28
-https://x.com/frits__vp/status/2125285321491259626
-
-Antigravity 新版非必要审批减半，Neon 任务快 17% 00:41
-https://x.com/_mohansolo/status/2125337132021780867
-https://x.com/_mohansolo/status/2125318340004720839
-
-Anthropic 推出测试功能：artifacts 可装成桌面应用 00:54
-https://claude.com/resources/articles/install-as-app
-https://x.com/ClaudeDevs/status/2125315491522650299
-
-Cognition 发布编码模型 SWE-2.1 01:07
-https://cognition.com/blog/swe-2-1
-https://x.com/cognition/status/2125305349414523061
-
-腾讯混元发布并开源第三代翻译模型 Hy MT3 01:23
-https://huggingface.co/collections/tencent/hy-mt3
-https://mp.weixin.qq.com/s/SB42Uuhq0m6JvqZdih3TqA
-
-LlamaIndex 开放文档解析模型 OCRia-1 权重 01:41
-https://ollama.com/llamaindex/ocria-1
-https://www.llamaindex.ai/blog/parse-ocria-1
-
-百灵大模型发布并开源 Ling-3.2-air 01:53
-https://huggingface.co/inclusionAI/Ling-3.2-air
-https://mp.weixin.qq.com/s/7-Dnhz1ouC6ans0znH154g
-
-蚂蚁百灵团队发布并开源生理信号基础模型 LingSante-Pulse 02:08
-https://huggingface.co/inclusionAI/LingSante-Pulse-1.0
-https://mp.weixin.qq.com/s/xidWztAK7Fob87FhoD5fzQ
-
-商汤发布并开源 SenseNova U1.6 02:19
-https://huggingface.co/sensenova/SenseNova-U1.6-8B-MoT-Native/tree/ed98cc5ca5a1891028db2041f665b43b96a43cfa
-https://github.com/OpenSenseNova/SenseNova-U1
-https://mp.weixin.qq.com/s/gX-WbxdIHQxMZJeaFXSIsQ
-
-百度开源 ERNIE 5.5 Flash Preview 权重 02:33
-https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview
-https://mp.weixin.qq.com/s/S9MyfFssIdKF88fFzC-3sg
-
-OpenCode 宣布 HungerG 模型本周向 Go 订阅用户免费开放 02:43
-https://x.com/opencode/status/2125062647846694979
-
-Anthropic 升级 MCP：Skills 公测、Tasks 正式推出 02:55
-https://claude.com/blog/skills-over-mcp-tasks-and-more
-https://code.claude.com/docs/en/mcp#use-skills-from-mcp-servers
-https://github.com/modelcontextprotocol/experimental-ext-file-uploads
-
-Google 推出 Workspace MCP 服务器和 CLI 03:09
-https://developers.google.com/workspace/guides/workspace-cli
-
-智谱 Coding Plan 限时活动：GLM-5.3-Flash 额度翻倍 03:23
-https://docs.bigmodel.cn/cn/guide/models/vlm/glm-5.3-flash
-
-豆包旗下 AI 个人助理小豆开启公测 03:35
-https://apps.apple.com/cn/app/%E5%B0%8F%E8%B1%86-%E8%B1%86%E5%8C%85%E6%97%97%E4%B8%8B-ai-%E4%B8%AA%E4%BA%BA%E5%8A%A9%E7%90%86/id6815582077
-
-Anthropic 发布神经元可解释性研究 03:51
-https://alignment.anthropic.com/2026/neuron-basis-applications
-https://alignment.anthropic.com/2026/neuron-basis-theory
-
-Anthropic发布安全评测Siren，测Claude是否越出沙箱 04:03
-https://safeguards.anthropic.com/2026/siren
-
-OpenAI 称 GPT-6 系列模型具备蛋白质设计能力 04:15
-https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities
-
-OpenAI：两名业余天文学家借助 AI 寻找系外行星 04:30
-https://openai.com/index/searching-for-distant-planets-with-astra
-
-Google 推出 Humanity's First Exam：测大模型可靠性 04:42
-https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/
-https://kaggle.com/benchmarks/deepmind/hfe/leaderboard
-https://x.com/kaggle/status/2125313430303244739
-
-Artificial Analysis 横评 harness：最优因模型而异 04:57
-https://artificialanalysis.ai/methodology/coding-agents-benchmarking
-https://x.com/ArtificialAnlys/status/2125069725977968935
-
-Arena.ai 推出 3D 排行榜，Claude Fable 5.2 居首 05:10
-https://arena.ai/blog/introducing-the-arena-3d-leaderboard
-https://x.com/arena/status/2125290119271772222
-
-报道称 OpenAI 和 Anthropic 员工忧内部模型难以安全发布 05:23
-https://www.axios.com/2026/11/24/anthropic-openai-unreleased-ai-safety-risks
-
-马斯克称 SpaceX 的 AI 开发落后对手，出租算力比自用更赚钱 05:35
-https://finance.yahoo.com/technology/ai/articles/musk-ai-push-faces-dilemma-170103778.html
-
-豆包 App 灰度测试“豆包购物”，交易复用抖音电商履约体系 05:51
-https://www.ithome.com/1/031/464.htm
-
-T3 Code 被指默认遥测并读取账号文件识别用户 06:05
-https://x.com/theo/status/2125332390239494211
-https://github.com/pingdotgg/t3code/pull/15028</media:description>
-   <media:community>
-    <media:starRating count="23" average="5.00" min="1" max="5"/>
-    <media:statistics views="1824"/>
    </media:community>
   </media:group>
  </entry>

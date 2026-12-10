@@ -29,7 +29,7 @@
    <media:description>LLMs have two phases, prefill and decode. During prefill, you deposit tokens and discard all but the last one. During decode, you only process one at a time. That creates a big gap, which in turn impacts how much bandwidth is needed inside a chip at any point in time. Sharad Chole, chief scientist and co-founder of Expedera, talks with Semiconductor Engineering about how to close that gap and maximize resources in order to get the best throughput, why it's so critical to do this with a real workload, and why most models are turning into a mixture of experts approach.</media:description>
    <media:community>
     <media:starRating count="9" average="5.00" min="1" max="5"/>
-    <media:statistics views="466"/>
+    <media:statistics views="500"/>
    </media:community>
   </media:group>
  </entry>
@@ -52,7 +52,7 @@
    <media:description>AI is driving the chip industry harder and faster than ever, requiring more decisions about everything from atomistic simulation to materials chemistry to the structural stability of a 3D architecture. The big question now is whether those decisions should be based on data or physics, or some combination of both. David Fried, chief AI officer and corporate vice president for Semiverse Solutions at Lam Research, talks with Semiconductor Engineering about different approaches to speed up simulations, how to account for process variability with angstrom-level accuracy, and how to optimize systems for different memories and packaging options.</media:description>
    <media:community>
     <media:starRating count="15" average="5.00" min="1" max="5"/>
-    <media:statistics views="1057"/>
+    <media:statistics views="1058"/>
    </media:community>
   </media:group>
  </entry>
@@ -75,7 +75,7 @@
    <media:description>Humanoid robots, autonomous vehicles, and drones all share one thing in common — they can only function as long as the battery lasts. After that, they need to return to a charger. Today, in the case of humanoid robots, usefulness may only last a few hours per charge. So how can that time be extended? There's no simple answer because no single component will solve all problems, but the underlying basics remain the same — efficient processing, denser and faster memory, and optimized data movement between processors and memories. Frank Ferro, group director for product management at Cadence, talks with Semiconductor Engineering about why data hierarchies are so critical for physical AI, what can be done on the memory side to speed up read/write times, and how to maximize performance while keeping costs down.</media:description>
    <media:community>
     <media:starRating count="43" average="5.00" min="1" max="5"/>
-    <media:statistics views="2377"/>
+    <media:statistics views="2378"/>
    </media:community>
   </media:group>
  </entry>
@@ -98,7 +98,7 @@
    <media:description>Verifying chips is becoming much more difficult in multi-die assemblies. Unlike in the past, when simulation was sufficient, designs now require a combination of simulation, emulation, and FPGA prototyping to ensure that entire systems will work as expected. Purna Mohanty, CEO of SignatureIP, talks with Semiconductor Engineering about the impact of chiplets and shared memory resources, the challenges of version control across multiple flavors of I/O, and the challenges engineering teams face when hardware-accelerated tools are running at different speeds than the actual design.</media:description>
    <media:community>
     <media:starRating count="15" average="5.00" min="1" max="5"/>
-    <media:statistics views="797"/>
+    <media:statistics views="796"/>
    </media:community>
   </media:group>
  </entry>
@@ -236,7 +236,7 @@
    <media:description>The use of AI agents in chip design has been limited to small portions of the design flow. Engineers have been proceeding cautiously to understand how agents work, how to ensure they are delivering consistent results, and how different agents work together. The next step is to extend their role beyond just gluing together coding and tooling functions. Mehir Arora, head of engineering at ChipAgents, talks with Semiconductor Engineering about what happens when the role of AI agents is expanded to include semantics and physics, what's happens when agents work in parallel on different engineering problems, and what's needed to achieve a 10X or greater improvement in productivity.</media:description>
    <media:community>
     <media:starRating count="50" average="5.00" min="1" max="5"/>
-    <media:statistics views="2581"/>
+    <media:statistics views="2584"/>
    </media:community>
   </media:group>
  </entry>
