@@ -11,6 +11,141 @@
  </author>
  <published>2025-07-23T22:22:35+00:00</published>
  <entry>
+  <id>yt:video:SDJAmOW2f_c</id>
+  <yt:videoId>SDJAmOW2f_c</yt:videoId>
+  <yt:channelId>UCIDll3SRcbHwwcXbrwvBZNw</yt:channelId>
+  <title>千问团队发布 Qwen-SVG，用纯代码统一生成音画【AI 早报 2026-12-11】</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=SDJAmOW2f_c"/>
+  <author>
+   <name>橘鸦Juya</name>
+   <uri>https://www.youtube.com/channel/UCIDll3SRcbHwwcXbrwvBZNw</uri>
+  </author>
+  <published>2026-12-11T01:55:58+00:00</published>
+  <updated>2026-12-11T08:27:49+00:00</updated>
+  <media:group>
+   <media:title>千问团队发布 Qwen-SVG，用纯代码统一生成音画【AI 早报 2026-12-11】</media:title>
+   <media:content url="https://www.youtube.com/v/SDJAmOW2f_c?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/SDJAmOW2f_c/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Intro 00:00
+
+千问团队发布 Qwen-SVG，用纯代码统一生成音画 00:08
+
+Anthropic 宣布 Claude Duet 正式向订阅用户开放 00:24
+https://claude.com/resources/articles/claude-duet-waitlist-lifted
+https://claude.com/product/claude-duet
+https://x.com/claudeai/status/2131090969177334183
+
+Muse AI 宣布在中国香港上线 00:34
+https://x.com/Muse/status/2130847074552103313
+
+硅基流动披露 siliconflow.cn 遭攻击，部分密钥有泄露风险 00:40
+https://docs.siliconflow.cn/docs/release-notes/overview
+https://mp.weixin.qq.com/s/h5ElhLsCIP4qJhQ-mCiLww
+
+Google 推出两款 Gemini 语音转写模型 00:56
+https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio
+https://aistudio.google.com/docs/changelog
+https://docs.cloud.google.com/gemini/platform/models/gemini/transcribe-1
+
+Google DeepMind 发布 AlphaFold Kinome 01:07
+https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/
+https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf
+
+Black Forest Labs 发布并开源 FLUNG 8B 01:21
+https://bfl.ai/research/flung
+https://huggingface.co/black-forest-labs/flung-8b
+https://arxiv.org/abs/2612.06003
+
+Zyphra 发布并开源 ZAYA1.5-8B-Diffusion 01:31
+https://zyphra.com/our-work/zaya1.5-8b-diffusion
+https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion
+
+微信视觉团队发布并开源 WeMM-Embedding-Omni 01:37
+https://github.com/Tencent/WeMM-Embedding
+
+Meta 发布大脑感知解码器 Brain Perception Decoder 01:45
+https://github.com/facebookresearch/brain-perception-decoder/tree/main
+
+GitHub 宣布全面开放 Issue artifacts 01:59
+https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga
+
+微信小游戏团队推出小游戏开发者助手 02:06
+https://mp.weixin.qq.com/s/2q4eTnAGBAizeR6cTXwxUw
+
+Google 更新 SynthID Detector，检查 C2PA 内容凭证 02:14
+https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/
+https://synthid.com/
+
+豆包工作推出教师专属会员，认证可免费领 6 个月 02:29
+https://www.doubao.com/education
+
+OpenAI 更新 ChatGPT 和 Codex 网页版及桌面版 02:37
+https://x.com/edbayes/status/2131080065643667891
+
+Grok Bot 团队宣布 Grok Bot 登陆 Apple Watch 02:51
+https://apps.apple.com/us/app/grok-bot/id6794501026
+https://x.com/bot/status/2131129663707898296
+
+Google 开放 Workspace 智能体，可跨应用自动执行任务 02:58
+https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent
+https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace
+
+Google 为 Chrome 中的 Gemini 推出三项 Skills 更新 03:13
+https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/
+
+Google 推出 Search Live 实时视觉回复，现已在全球上线 03:23
+https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/
+
+Gemini Notebook 的 Comics 功能向所有网页端用户开放 03:35
+https://x.com/Gemini_Notebook/status/2131132350230925330
+
+Google 扩大 Playground 覆盖范围，支持 40 多种语言 03:43
+https://blog.google/innovation-and-ai/technology/ai/playground-expansion/
+https://blog.google/innovation-and-ai/technology/ai/playground-experimental-gaming-platform/
+
+Google 宣布 Gentle Monster 智能眼镜上市 03:50
+https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/
+
+小米发布 AI 眼镜 Pro：支持 4K 录像与眼动追踪 04:00
+https://www.mi.com/prod/xiaomi-ai-glasses-pro)
+https://www.mi.com/prod/xiaomi-ai-glasses-pro/specs)
+https://www.mi.com/shop/buy?product_id=25988)
+
+Claude 更新日志新增 RSS 订阅，可按产品或发布阶段筛选 04:11
+https://claude.com/changelog
+https://x.com/claudeai/status/2131062331207569431
+
+Anthropic 发布 AI 能力进步研究，作者预测 2028 年底前景 04:19
+https://anthropic.com/research/acceleration-in-ai-capabilities
+
+Anthropic 发布 Claude 用户对 AI 看法的研究 04:34
+https://institute.anthropic.com/your-thoughts-on-ai
+https://institute.anthropic.com/your-thoughts-on-ai/download
+https://x.com/AnthropicAI/status/2131077830750732795
+
+Anthropic 更新两项 AI 灾难性风险评估 04:58
+https://www.anthropic.com/news/risk-report-updates
+
+Anthropic 发表多 agent 治理研究：明确职责有助缓解协作问题 05:07
+https://www.anthropic.com/research/multi-agent-governance
+https://www.anthropic.com/document/appendix-multi-agent-governance
+
+Anthropic 披露 Claude 代码变更审查方式 05:24
+https://claude.dev/blog/our-prs-doubled-every-45-days/
+https://claude.dev/blog/solving-code-review-at-anthropic/
+
+e chi 分析 Claude 编造的语言 Gaberil 05:34
+https://x.com/echinaceous/status/2130878499208724658
+
+OpenAI 披露 GPT-6.2 Astra 冷冻电镜分析结果 05:43
+https://openai.co</media:description>
+   <media:community>
+    <media:starRating count="20" average="5.00" min="1" max="5"/>
+    <media:statistics views="992"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
   <id>yt:video:YTimoVbvA4E</id>
   <yt:videoId>YTimoVbvA4E</yt:videoId>
   <yt:channelId>UCIDll3SRcbHwwcXbrwvBZNw</yt:channelId>
@@ -131,7 +266,7 @@ https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-l
 https://www.businessinsider.com/anthropic-is-building-robots-in-house-deleted-job-posting-reveals-2026-12</media:description>
    <media:community>
     <media:starRating count="26" average="5.00" min="1" max="5"/>
-    <media:statistics views="1693"/>
+    <media:statistics views="1775"/>
    </media:community>
   </media:group>
  </entry>
@@ -262,7 +397,7 @@ https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/
 https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentat</media:description>
    <media:community>
     <media:starRating count="25" average="5.00" min="1" max="5"/>
-    <media:statistics views="1606"/>
+    <media:statistics views="1614"/>
    </media:community>
   </media:group>
  </entry>
@@ -363,7 +498,7 @@ DeepMind 据称做出自我改进 AI 后叫停，称暂无必要全闭环 03:58
 https://www.youtube.com/watch?v=oXqDllZfe5g</media:description>
    <media:community>
     <media:starRating count="26" average="5.00" min="1" max="5"/>
-    <media:statistics views="1533"/>
+    <media:statistics views="1536"/>
    </media:community>
   </media:group>
  </entry>
@@ -406,7 +541,7 @@ https://anthropic.com/news/joint-statement-cryptography
 https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/</media:description>
    <media:community>
     <media:starRating count="16" average="5.00" min="1" max="5"/>
-    <media:statistics views="1068"/>
+    <media:statistics views="1075"/>
    </media:community>
   </media:group>
  </entry>
@@ -486,7 +621,7 @@ https://raw.githubusercontent.com/mnimer/spark-designer-fork/34c3beb82c4b1e60818
 https://x.com/Mr_Salio/status/2129170906366783984</media:description>
    <media:community>
     <media:starRating count="18" average="5.00" min="1" max="5"/>
-    <media:statistics views="1140"/>
+    <media:statistics views="1141"/>
    </media:community>
   </media:group>
  </entry>
@@ -578,7 +713,7 @@ https://mp.weixin.qq.com/s/Old1QPZrzRpDMqKMdN1uow
 https://docs.coze.cn/coze-brand-upgrade-for-personal</media:description>
    <media:community>
     <media:starRating count="13" average="5.00" min="1" max="5"/>
-    <media:statistics views="637"/>
+    <media:statistics views="638"/>
    </media:community>
   </media:group>
  </entry>
@@ -950,7 +1085,7 @@ https://x.com/kimmonismus/status/2127670344068542592
 https://theinformation.com/articles/openai-tells-researchers-steer-clear-cryptography-breaking-math</media:description>
    <media:community>
     <media:starRating count="19" average="5.00" min="1" max="5"/>
-    <media:statistics views="1138"/>
+    <media:statistics views="1136"/>
    </media:community>
   </media:group>
  </entry>
@@ -1245,7 +1380,7 @@ https://x.com/_mohansolo/status/2126103908347236760
 元宝 AI 个人助手小元开启限量招募，可问卷报名体验 02:54</media:description>
    <media:community>
     <media:starRating count="21" average="5.00" min="1" max="5"/>
-    <media:statistics views="1736"/>
+    <media:statistics views="1735"/>
    </media:community>
   </media:group>
  </entry>
@@ -1300,82 +1435,7 @@ https://www.wsj.com/tech/nvidia-tells-partners-to-pause-shipments-to-southeast-a
 https://www.ft.com/content/7838a715-07d4-4605-aa60-21f5af2b2370?accessToken=zwAAAaKuNQQ-lc82jEUmoM5JUdOoR_A5rypRr894OKcVB9RGBdOqYCH1rysjcM8_V3g53u1A9NOvn7-PtUiQ488yW5PWvC5N09OZQc9GiKyhHdO5lhOroTBLn9OMFcQdt82IlAE.MEUCIAPJOFlcs0Bojv5ln7BmjmdLTj5dPHWXAdsn-FuOch_SAiEA5Eu4HIM2_h5rJDnldWxSlTi5axDZdg9vO7b_UplS1Nk&amp;segmentId=7d4bcc2e-e664-92ba-62e3-5590579f1902&amp;syn-25a6b1a6=1</media:description>
    <media:community>
     <media:starRating count="15" average="5.00" min="1" max="5"/>
-    <media:statistics views="1147"/>
-   </media:community>
-  </media:group>
- </entry>
- <entry>
-  <id>yt:video:G_C5UVMu3JY</id>
-  <yt:videoId>G_C5UVMu3JY</yt:videoId>
-  <yt:channelId>UCIDll3SRcbHwwcXbrwvBZNw</yt:channelId>
-  <title>Antigravity 称再度提升 Neon 缓存命中率，额度内任务增 28%【AI 早报 2026-11-26】</title>
-  <link rel="alternate" href="https://www.youtube.com/watch?v=G_C5UVMu3JY"/>
-  <author>
-   <name>橘鸦Juya</name>
-   <uri>https://www.youtube.com/channel/UCIDll3SRcbHwwcXbrwvBZNw</uri>
-  </author>
-  <published>2026-11-26T00:58:07+00:00</published>
-  <updated>2026-11-28T04:47:31+00:00</updated>
-  <media:group>
-   <media:title>Antigravity 称再度提升 Neon 缓存命中率，额度内任务增 28%【AI 早报 2026-11-26】</media:title>
-   <media:content url="https://www.youtube.com/v/G_C5UVMu3JY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
-   <media:thumbnail url="https://i4.ytimg.com/vi/G_C5UVMu3JY/hqdefault.jpg" width="480" height="360"/>
-   <media:description>Intro 00:00
-
-Antigravity 称再度提升 Neon 缓存命中率，额度内任务增 28% 00:08
-https://x.com/_mohansolo/status/2125641696377712968
-
-OpenAI 邮件称部分 Codex 请求少扣额度已修正，用户或更快达限额 00:23
-https://linux.do/t/topic/3239841
-https://linux.do/t/topic/3239556
-https://linux.do/t/topic/3239206
-
-Sand.ai发布MAGI-2视频模型，独家上线Higgsfield 00:39
-https://higgsfield.ai/announcing-magi-2
-
-NVIDIA 开放 Nemotron-Labs-Image-30B-A3B 00:57
-https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B
-
-PrismML 发布并开源 5.9 GB 三值模型 Bonsai 2.5 27B 01:08
-https://prismml.com/news/bonsai-2-5-27b
-https://huggingface.co/collections/prism-ml/bonsai-25-27b
-https://github.com/PrismML-Eng/Bonsai-demo
-
-Antigravity 工程师宣布开发 banked reset 功能 01:18
-https://x.com/eliza_huang/status/2125509510630678798
-
-OpenCode 推出 Gimme Kimi：10 美元得 60 美元额度 01:32
-https://x.com/opencode/status/2125413495629926551
-
-Charlie Marsh 称 ChatGPT 桌面应用基础内存降超 40% 01:42
-https://x.com/charliermarsh/status/2125675768231727399
-
-Google Gemini Live Guided Vision 登陆 iOS 01:53
-https://x.com/GeminiApp/status/2125685936344236471
-
-阿里千问 Go 全面开放免费代打电话服务，支持订餐厅、找快递、寻失物 02:00
-https://mp.weixin.qq.com/s/jZumD5cprhI7bgmOI7mUEw
-
-Anthropic CEO 驳斥向 AI 让渡人类治理权 02:10
-https://www.axios.com/2026/11/25/anthropic-ai-human-control-debate-free-will
-https://x.com/DarioAmodei/status/2125656399392690605
-
-Anthropic 发文介绍其将 Messages API 从 Python 迁移到 Rust 02:25
-https://anthropic.com/research/migrating-api-to-rust
-
-OpenClaw基金会等发布agent基准ShellBench 02:34
-https://openclaw.ai/blog/shellbench
-https://www.kaggle.com/benchmarks/openclaw-foundation/shellbench
-
-Claude Code 前核心成员官宣加入 OpenAI 02:50
-https://x.com/trq212/status/2125675533761671405
-
-OpenAI 在小范围客户中测试 Private Inference 03:01
-https://x.com/sama/status/2125638790593274259
-https://openai.com/de-DE/form/private-intelligence-interest/</media:description>
-   <media:community>
-    <media:starRating count="25" average="5.00" min="1" max="5"/>
-    <media:statistics views="1540"/>
+    <media:statistics views="1146"/>
    </media:community>
   </media:group>
  </entry>
