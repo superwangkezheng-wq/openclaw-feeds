@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-12T12:21:14.000Z",
+  "generatedAt": "2026-12-12T23:12:49.000Z",
   "lookbackHours": 96,
   "upstream": {
     "url": "https://raw.githubusercontent.com/zarazhangrui/follow-builders/main/feed-x.json",
     "generatedAt": "2026-12-12T06:32:30.036Z",
-    "ageHours": 5.81
+    "ageHours": 16.67
   },
   "x": [
     {
@@ -166,28 +166,6 @@
           "retweets": 5,
           "text": "Archives from the singularity: https://t.co/9hW0Sx0VPS",
           "url": "https://x.com/amasad/status/2130539216480391326"
-        },
-        {
-          "createdAt": "2026-12-08T17:26:55.000Z",
-          "id": "2130353443886035236",
-          "isQuote": true,
-          "likes": 2286,
-          "quotedTweetId": "2130080183470411888",
-          "replies": 57,
-          "retweets": 113,
-          "text": "The Mechanical Turk https://t.co/L3ww2hKxOM https://t.co/TmdHB4LnIJ",
-          "url": "https://x.com/amasad/status/2130353443886035236"
-        },
-        {
-          "createdAt": "2026-12-08T15:54:16.000Z",
-          "id": "2130330124990222784",
-          "isQuote": false,
-          "likes": 533,
-          "quotedTweetId": null,
-          "replies": 64,
-          "retweets": 42,
-          "text": "“Knuth has paid out checks for $2.56 for every error reported in his books. Uncovering a single rare mistake and receiving one of these payments was a badge of honor for a select group of computer science students. From about May of this year, instead of the usual trickle, Knuth started receiving more and more emails. One had 17 errors attached, another 91 errors. Then over two hundred. He’s had to suspend his bounty, so he can actually work on anything but errors in his own past.”\n\nhttps://t.co/vfxLvmszdl",
-          "url": "https://x.com/amasad/status/2130330124990222784"
         }
       ],
       "source": "x",
@@ -292,28 +270,6 @@
           "retweets": 1354,
           "text": "Introducing Explore, a new page in Claude for finding artifacts people share and making your own version.\n\nCompanies on Team and Enterprise plans get their own Explore page, and anyone can browse a public one.\n\nIn beta on web and desktop. https://t.co/ZNYEEDOqr5",
           "url": "https://x.com/claudeai/status/2130738235211129256"
-        },
-        {
-          "createdAt": "2026-12-08T13:16:08.000Z",
-          "id": "2130290330486337765",
-          "isQuote": false,
-          "likes": 451,
-          "quotedTweetId": null,
-          "replies": 26,
-          "retweets": 26,
-          "text": "Set up your QuickBooks account, connect your banks and cards, and bring in your sales from Shopify, PayPal, Stripe, and Square.\n\nLearn more: https://t.co/LQosBtzEiv",
-          "url": "https://x.com/claudeai/status/2130290330486337765"
-        },
-        {
-          "createdAt": "2026-12-08T13:16:07.000Z",
-          "id": "2130290328305565878",
-          "isQuote": false,
-          "likes": 12470,
-          "quotedTweetId": null,
-          "replies": 773,
-          "retweets": 754,
-          "text": "With QuickBooks in Claude, you can now categorize your business's transactions, reconcile your accounts, and manage your bills. You review and approve changes before they're saved.\n\nAvailable on all Claude plans in the US. https://t.co/IdN5oWy7hC",
-          "url": "https://x.com/claudeai/status/2130290328305565878"
         }
       ],
       "source": "x",
@@ -410,17 +366,6 @@
           "retweets": 2,
           "text": "lfg https://t.co/GWVqobJ5SX",
           "url": "https://x.com/danshipper/status/2130465841376604569"
-        },
-        {
-          "createdAt": "2026-12-08T12:58:11.000Z",
-          "id": "2130285814655660172",
-          "isQuote": false,
-          "likes": 21,
-          "quotedTweetId": null,
-          "replies": 5,
-          "retweets": 1,
-          "text": "many such cases https://t.co/Dm54sjA4xe",
-          "url": "https://x.com/danshipper/status/2130285814655660172"
         }
       ],
       "source": "x",
@@ -528,39 +473,6 @@
           "retweets": 102,
           "text": "It's not fashionable in media circles to cover crimes against Asian-Americans. SF Bay Area legacy media is notorious for this even though we are a large minority of the population. \n\nOur safety and our lives are not a matter of fashion. \n\nWe won't stand for it. https://t.co/FE3l8rT1YN",
           "url": "https://x.com/garrytan/status/2130826530112864439"
-        },
-        {
-          "createdAt": "2026-12-08T17:57:24.000Z",
-          "id": "2130361115351928932",
-          "isQuote": false,
-          "likes": 17,
-          "quotedTweetId": null,
-          "replies": 3,
-          "retweets": 0,
-          "text": "So simple and so good\n\nPS agent swarms are amazing at building hardware now https://t.co/mbQQomwgO7",
-          "url": "https://x.com/garrytan/status/2130361115351928932"
-        },
-        {
-          "createdAt": "2026-12-08T17:56:10.000Z",
-          "id": "2130360804856004849",
-          "isQuote": false,
-          "likes": 272,
-          "quotedTweetId": null,
-          "replies": 124,
-          "retweets": 15,
-          "text": "My favorite magic word to my agents these days is “skillify”\n\nIf I want the agent to do something better, it will remember it in its skill file and just do it like that from now on\n\nIn-context learning is the most underrated thing any plain user of AI can use 1000x more https://t.co/0MME6lQC36",
-          "url": "https://x.com/garrytan/status/2130360804856004849"
-        },
-        {
-          "createdAt": "2026-12-08T16:36:47.000Z",
-          "id": "2130340826526220606",
-          "isQuote": true,
-          "likes": 342,
-          "quotedTweetId": "2129943414489686409",
-          "replies": 33,
-          "retweets": 48,
-          "text": "Time to lock in\n\nAt the dawn of superintelligence it is a true gift to bring these capabilities to government https://t.co/AXgEgIFCxJ",
-          "url": "https://x.com/garrytan/status/2130340826526220606"
         }
       ],
       "source": "x",
@@ -632,39 +544,6 @@
           "retweets": 6,
           "text": "This is crazy https://t.co/J8YCkv746n",
           "url": "https://x.com/joshwoodward/status/2130769342522638603"
-        },
-        {
-          "createdAt": "2026-12-08T22:33:35.000Z",
-          "id": "2130430619574542407",
-          "isQuote": false,
-          "likes": 184,
-          "quotedTweetId": null,
-          "replies": 12,
-          "retweets": 10,
-          "text": "An image experience made by people who make images https://t.co/IafxnBqkKV",
-          "url": "https://x.com/joshwoodward/status/2130430619574542407"
-        },
-        {
-          "createdAt": "2026-12-08T21:27:00.000Z",
-          "id": "2130413862252097937",
-          "isQuote": true,
-          "likes": 166,
-          "quotedTweetId": "2130408817766944946",
-          "replies": 4,
-          "retweets": 12,
-          "text": "So amazing team up with all of you! https://t.co/tq9iMTsdrl",
-          "url": "https://x.com/joshwoodward/status/2130413862252097937"
-        },
-        {
-          "createdAt": "2026-12-08T21:24:11.000Z",
-          "id": "2130413153288876277",
-          "isQuote": true,
-          "likes": 164,
-          "quotedTweetId": "2130357266599797197",
-          "replies": 9,
-          "retweets": 12,
-          "text": "Nano Banana 3 x Flow = raw power for creatives\n\nOur best model yet:\n+ transparency (top request)\n+ object segmentation (my fav)\n+ font color, style, control\n+ drag-to-move\n+ annotate-to-edit\n+ visual understanding https://t.co/DDodXK1F4b",
-          "url": "https://x.com/joshwoodward/status/2130413153288876277"
         }
       ],
       "source": "x",
@@ -939,17 +818,6 @@
           "retweets": 13,
           "text": "\"I rise today to honor the life of Jia Cai Jacky Liang. Jacky came to this country in pursuit of the American dream.\n\nAs a chef he worked six days a week for over 11 hours a day to provide for his wife, son, and mom who still does not know of his death.\n\nBut Jacky had dreams of his own too. He was preparing to open a food truck, studying English in hopes of one day becoming a US citizen, and looking forward to visiting family in China this December.\n\nThose dreams were shattered by a senseless act of violence which was felt not only by his loved ones and Asian New Yorkers but in diverse communities across the nation who saw themselves in Jacky.\"\n\nHeartbreaking. Rest in peace Jacky 💔\nhttps://t.co/07KTK8xg0G",
           "url": "https://x.com/petergyang/status/2130488033212596679"
-        },
-        {
-          "createdAt": "2026-12-08T22:15:30.000Z",
-          "id": "2130426069107019928",
-          "isQuote": false,
-          "likes": 55,
-          "quotedTweetId": null,
-          "replies": 37,
-          "retweets": 1,
-          "text": "Before AI: Too many meetings, too many docs, not enough shipping.\n\nAfter AI: Agents and teams shipping nonstop, and many leaders have no idea what's going out the door.",
-          "url": "https://x.com/petergyang/status/2130426069107019928"
         }
       ],
       "source": "x",
@@ -1035,39 +903,6 @@
           "retweets": 12,
           "text": "ⵌ Supporting future builders with Vercel AI\n\nAI is changing how we learn and work. If you're entering today's job market, it can be daunting to face this disruption head-on.\n\nEmployers increasingly care less about 'static credentials', and more about your ability to amplify yourself with AI. To direct a symphony of agents. Your ability to put tokens to work.\n\nThis creates a catch 22. How are you supposed to get good at using tokens if you have no tokens? 🙃\n\nVercel is announcing our support for two wonderful organizations to help the builders of tomorrow get an AI head start: @dearcchq and @hackclub.\n\n① We're donating $300,000 in ▲ AI Gateway and v0 credits to https://t.co/rimEtUnIyt by @clarashih. The goal is to help Gen Z jobseekers leverage free AI to accelerate their career goals and land awesome, cutting-edge jobs.\n\n② We're distributing free ▲ AI Gateway Token Pass subscriptions to @hackclub members. Hack Club is the world's largest nonprofit movement of teenagers making cool projects. These teens will help improve our AI tools like fx & eve with their enthusiastic feedback and stress-testing 😁\n\nI owe where I am today to the decision to ship cool stuff on the web, powered by open source tools, as a self-taught kid in Argentina.\n\nAI will help people reach even greater heights. Vercel is here to power that vision.",
           "url": "https://x.com/rauchg/status/2130788550509830350"
-        },
-        {
-          "createdAt": "2026-12-08T21:40:23.000Z",
-          "id": "2130417230668325326",
-          "isQuote": false,
-          "likes": 452,
-          "quotedTweetId": null,
-          "replies": 46,
-          "retweets": 19,
-          "text": "The best is yet to come. You’ve heard that before, because of our incredible collective progress over the past 100+ years. What’s different now is just how much faster the best will come.",
-          "url": "https://x.com/rauchg/status/2130417230668325326"
-        },
-        {
-          "createdAt": "2026-12-08T19:37:22.000Z",
-          "id": "2130386270778225064",
-          "isQuote": true,
-          "likes": 159,
-          "quotedTweetId": "2130381298749620484",
-          "replies": 15,
-          "retweets": 6,
-          "text": "Jolly release https://t.co/WCJnLpVZF8",
-          "url": "https://x.com/rauchg/status/2130386270778225064"
-        },
-        {
-          "createdAt": "2026-12-08T18:02:54.000Z",
-          "id": "2130362496536260747",
-          "isQuote": true,
-          "likes": 295,
-          "quotedTweetId": "2130360640661512615",
-          "replies": 17,
-          "retweets": 7,
-          "text": "Kimi mogged Kimi https://t.co/XehhNugCez",
-          "url": "https://x.com/rauchg/status/2130362496536260747"
         }
       ],
       "source": "x",
@@ -1350,17 +1185,6 @@
           "retweets": 1,
           "text": "welcome to stage 5 of the simulation: from virtualized reality to post reality https://t.co/RApDKK7LoK https://t.co/98iPCwDr8B",
           "url": "https://x.com/swyx/status/2130506787489186256"
-        },
-        {
-          "createdAt": "2026-12-08T16:59:15.000Z",
-          "id": "2130346482004091366",
-          "isQuote": true,
-          "likes": 2,
-          "quotedTweetId": "2128631039019057620",
-          "replies": 4,
-          "retweets": 0,
-          "text": "notable bench i wasnt aware of https://t.co/zU7CZslIuf",
-          "url": "https://x.com/swyx/status/2130346482004091366"
         }
       ],
       "source": "x",
@@ -1599,7 +1423,7 @@
   ],
   "stats": {
     "xBuilders": 24,
-    "xTweets": 127,
-    "windowSpanHours": 89.31
+    "xTweets": 111,
+    "windowSpanHours": 78.45
   }
 }
