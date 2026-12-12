@@ -11,6 +11,99 @@
  </author>
  <published>2018-05-14T20:46:11+00:00</published>
  <entry>
+  <id>yt:video:vDwLVl_A_Sk</id>
+  <yt:videoId>vDwLVl_A_Sk</yt:videoId>
+  <yt:channelId>UCdp4_l1vPmpN-gDbUwhaRUQ</yt:channelId>
+  <title>How do AI Processors Work?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=vDwLVl_A_Sk"/>
+  <author>
+   <name>Branch Education</name>
+   <uri>https://www.youtube.com/channel/UCdp4_l1vPmpN-gDbUwhaRUQ</uri>
+  </author>
+  <published>2026-12-11T13:21:12+00:00</published>
+  <updated>2026-12-11T15:49:36+00:00</updated>
+  <media:group>
+   <media:title>How do AI Processors Work?</media:title>
+   <media:content url="https://www.youtube.com/v/vDwLVl_A_Sk?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/vDwLVl_A_Sk/hqdefault.jpg" width="480" height="360"/>
+   <media:description>80,000 Hours is a nonprofit that helps people find careers that tackle the world's most pressing problems. They are leading efforts to help make AI safe for humanity. Visit https://80000hours.org/brancheducation for free career advice and a book that's well worth your time to read. 
+
+Have you ever wondered how AI Processors Work?  Well, the key is that they do an absolutely incredible amount of math.  In a single second, an AI cluster performs an exaflop that’s 10^18 math calculations. Printed out at 100 problems per page, the stack would cover all of Manhattan at twice the height of its tallest skyscraper. So how do AI processors actually do that much math?
+
+In this video, we start with a single AND gate and build up to a full AI processor. We explore how transistors multiply binary numbers using logic gates, half adders, and full adders, and how those circuits come together into an array multiplier. Then we see how carry-save adders, Wallace trees, and pipelining speed things up to one multiplication per clock cycle. Finally, we go inside the tensor core, the circuit that performs massive matrix multiplications every clock cycle and makes modern AI possible.
+
+
+Table of Contents:
+00:00 – Inside an AI Datacenter
+00:36 – How Big is One Exaflop?
+01:56 – The Over-Engineered AI Processor $35,000
+03:09 – Long Multiplication
+03:55 – Binary Long Multiplication
+05:20 – Partial Product and Addition Blocks
+07:00 – Full-Adders and Half-Adders
+09:40 – 4-Bit to 32-Bit Multiplication Array Multiplier
+10:36 – How do Transistors Actually Do Math?
+12:10 – AI and a Safe and Stable World
+13:04 – 80,000 Hours Sponsorship
+14:58 – The Slow Array Multiplier
+16:07 – Critical Path Analysis
+17:48 – Carry-Save Multipliers
+18:49 – Wallace Tree Multipliers
+19:57 – Pipelining
+21:18 – Booth Encoding and Carry Lookahead Adders
+22:04 – What is a CUDA Core Multiply and Add Circuit?
+23:44 – Subscribe, Like, Comment, and Give Feedback Below!
+24:30 – What is a Tensor Core?
+27:09 – How do AI Processors Work? 
+27:37 – How do AI Processors Reach an Exaflop of Math?
+28:07 – FP8 FP32 INT8 Structured Sparsity, other complex topics.
+28:35 – Questions and Support from Patreon
+ 
+ 
+We’re planning a series of videos on How AI Works. 
+Any contribution would greatly help make this series and keep it free. https://www.patreon.com/brancheducation 
+Branch Education Website: https://www.branch.education 
+Branch Education Facebook: https://www.facebook.com/BranchEducation/
+ 
+Key Branches from this video are: 
+How does Standard Cells Work? https://youtu.be/_Pqfjer8-O4
+How do GPUs Work? https://youtu.be/h9Z4oGN89MU
+How do CPUs Work? https://youtu.be/16zrEPOsIcI
+
+Animation: Parvesh Khatri, Sahil Khatri
+Research, Script and Editing: Teddy Tablante
+Twitter: @teddytablante
+Modeling: Prakash Kakadiya, Parvesh Khatri, Sahil Khatri
+Voice Over: Phil Lee
+Sound Design by Drilu: www.drilu.studio
+Sound Design and Mix: Luis Huesca
+ 
+Erratum:  
+Quintillions is exaflops with 18 zeroes.  I should have said ‘Quadrillions’ which are petaflops.
+
+When we discuss Floating Point, we show the decimal equivalent.  Computers use Floating Point numbers in binary- but 99.9% of people don’t know how to read binary FP right away- so we kept it in decimal
+
+Int 8 Should be Signed Int 8.  Again, we left out negative numbers.  Multiplication with negative numbers is easy because the sign is handled by a simple exclusive OR.  However, negative-number addition or subtraction is more difficult because it’s typically handled with two's complement.
+
+References:
+Wallace, C. S. (1964). A Suggestion for a Fast Multiplier. IEEE Transactions on Electronic Computers, EC-13(1), 14–17.
+
+Booth, A. D. (1951). A Signed Binary Multiplication Technique. The Quarterly Journal of Mechanics and Applied Mathematics, 4(2), 236–240.
+
+Weste, N. H. E., &amp; Harris, D. M. (2011). CMOS VLSI Design: A Circuits and Systems Perspective (4th ed.). Addison-Wesley.
+
+NVIDIA Corporation. (2022). NVIDIA H100 Tensor Core GPU Architecture [Whitepaper]. NVIDIA.
+
+Wikipedia contributors. “Adder (electronics)”. “Binary Multiplier”. “Wallace Tree”. “Pipeline (computing)”. “Hopper (microarchitecture)”. Wikipedia, The Free Encyclopedia, Visited December 9th 2026
+ 
+#AIProcessor #Transistor #HowAIWorks</media:description>
+   <media:community>
+    <media:starRating count="5445" average="5.00" min="1" max="5"/>
+    <media:statistics views="120780"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
   <id>yt:video:ETHe--0iTic</id>
   <yt:videoId>ETHe--0iTic</yt:videoId>
   <yt:channelId>UCdp4_l1vPmpN-gDbUwhaRUQ</yt:channelId>
@@ -36,8 +129,8 @@ Subscribe for more 3D-animated explainers on how technology works.
 
 #binary #computers #cpu #transistors #engineering #shorts #brancheducation</media:description>
    <media:community>
-    <media:starRating count="1919" average="5.00" min="1" max="5"/>
-    <media:statistics views="35668"/>
+    <media:starRating count="1929" average="5.00" min="1" max="5"/>
+    <media:statistics views="35838"/>
    </media:community>
   </media:group>
  </entry>
@@ -93,8 +186,8 @@ Attribution: Cyberpunk Hovercar by Lionsharp Studios is licensed under Creative 
  
 #HardDrive #HDD #HowItWorks #Engineering #ComputerHardware</media:description>
    <media:community>
-    <media:starRating count="7407" average="5.00" min="1" max="5"/>
-    <media:statistics views="358575"/>
+    <media:starRating count="7425" average="5.00" min="1" max="5"/>
+    <media:statistics views="359579"/>
    </media:community>
   </media:group>
  </entry>
@@ -118,8 +211,8 @@ Attribution: Cyberpunk Hovercar by Lionsharp Studios is licensed under Creative 
 
 #Microchips #EUV #Engineering #HowItsMade #BranchEducation</media:description>
    <media:community>
-    <media:starRating count="23926" average="5.00" min="1" max="5"/>
-    <media:statistics views="787809"/>
+    <media:starRating count="23934" average="5.00" min="1" max="5"/>
+    <media:statistics views="788051"/>
    </media:community>
   </media:group>
  </entry>
@@ -147,8 +240,8 @@ This is how modern chip manufacturing achieves extraordinary speed and accuracy.
 
 #GPU #Semiconductor #ChipManufacturing #Engineering #Technology #Microchips #BranchEducation</media:description>
    <media:community>
-    <media:starRating count="7542" average="5.00" min="1" max="5"/>
-    <media:statistics views="353155"/>
+    <media:starRating count="7547" average="5.00" min="1" max="5"/>
+    <media:statistics views="353453"/>
    </media:community>
   </media:group>
  </entry>
@@ -219,8 +312,8 @@ Klaus Finkenzeller — RFID Handbook, 3rd ed. (Wiley)
 
 #Taptopay #WirelessPayments #Contactless Payment</media:description>
    <media:community>
-    <media:starRating count="26313" average="5.00" min="1" max="5"/>
-    <media:statistics views="789816"/>
+    <media:starRating count="26333" average="5.00" min="1" max="5"/>
+    <media:statistics views="790430"/>
    </media:community>
   </media:group>
  </entry>
@@ -286,8 +379,8 @@ We used a CT Scan by Lumafield for reference in modeling the microSD Card
 
 #microSD #IEEE #Storage</media:description>
    <media:community>
-    <media:starRating count="31832" average="5.00" min="1" max="5"/>
-    <media:statistics views="1740530"/>
+    <media:starRating count="31882" average="5.00" min="1" max="5"/>
+    <media:statistics views="1745004"/>
    </media:community>
   </media:group>
  </entry>
@@ -319,8 +412,8 @@ Watch the full video on EUV Photolithography:  https://youtu.be/B2482h_TNwg
 
 #Shorts #GPU #Nvidia #EUV #Photolithography #Microchip #Semiconductor #ChipManufacturing #SiliconWafer #Nanotechnology #TechExplained #Engineering #ASML #ComputerHardware #ScienceShorts</media:description>
    <media:community>
-    <media:starRating count="38567" average="5.00" min="1" max="5"/>
-    <media:statistics views="1109624"/>
+    <media:starRating count="38574" average="5.00" min="1" max="5"/>
+    <media:statistics views="1109963"/>
    </media:community>
   </media:group>
  </entry>
@@ -348,8 +441,8 @@ https://youtu.be/16zrEPOsIcI
 
 #Shorts #AppleII #AppleComputer #RetroTech #VintageComputers #ComputerHistory #RetroComputing #ClassicTech #TechHistory #HowComputersWork</media:description>
    <media:community>
-    <media:starRating count="1839" average="5.00" min="1" max="5"/>
-    <media:statistics views="62673"/>
+    <media:starRating count="1842" average="5.00" min="1" max="5"/>
+    <media:statistics views="62701"/>
    </media:community>
   </media:group>
  </entry>
@@ -375,8 +468,8 @@ Watch the full video to see how it all fits together. 🔬https://youtu.be/_Pqfj
 
 #semiconductors #chips #engineering #howitworks #technology #smartphone #transistors #computerscience</media:description>
    <media:community>
-    <media:starRating count="19553" average="5.00" min="1" max="5"/>
-    <media:statistics views="622691"/>
+    <media:starRating count="19588" average="5.00" min="1" max="5"/>
+    <media:statistics views="624461"/>
    </media:community>
   </media:group>
  </entry>
@@ -406,8 +499,8 @@ This is why modern chip manufacturing is one of the most expensive industries on
 
 #Shorts #EUV #Photolithography #Microchip #Semiconductor #ChipManufacturing #ASML #Nanotechnology #Engineering #TechExplained #ScienceShorts #FutureTech #CPU #GPU #SiliconWafer</media:description>
    <media:community>
-    <media:starRating count="5348" average="5.00" min="1" max="5"/>
-    <media:statistics views="150208"/>
+    <media:starRating count="5356" average="5.00" min="1" max="5"/>
+    <media:statistics views="150391"/>
    </media:community>
   </media:group>
  </entry>
@@ -434,8 +527,8 @@ https://youtu.be/16zrEPOsIcI
 
 #cpu #computer #computerscience</media:description>
    <media:community>
-    <media:starRating count="6415" average="5.00" min="1" max="5"/>
-    <media:statistics views="150949"/>
+    <media:starRating count="6419" average="5.00" min="1" max="5"/>
+    <media:statistics views="151169"/>
    </media:community>
   </media:group>
  </entry>
@@ -520,8 +613,8 @@ See the DRAM, SSD, and HDD videos for all the references in there.
  
 #DRAM #SSD #Micron</media:description>
    <media:community>
-    <media:starRating count="21743" average="5.00" min="1" max="5"/>
-    <media:statistics views="546271"/>
+    <media:starRating count="21753" average="5.00" min="1" max="5"/>
+    <media:statistics views="546727"/>
    </media:community>
   </media:group>
  </entry>
@@ -624,8 +717,8 @@ United States v. International Business Machines Corp.
 
 #Computers #HistoryofComputers #HowItWorks</media:description>
    <media:community>
-    <media:starRating count="39054" average="5.00" min="1" max="5"/>
-    <media:statistics views="939880"/>
+    <media:starRating count="39069" average="5.00" min="1" max="5"/>
+    <media:statistics views="940682"/>
    </media:community>
   </media:group>
  </entry>
@@ -651,37 +744,8 @@ We’ll take a close-up look at its internal circuitry, show how transistors are
 
 Watch the full video on how Logic Gates Actually Work!  - https://youtu.be/_Pqfjer8-O4</media:description>
    <media:community>
-    <media:starRating count="6288" average="5.00" min="1" max="5"/>
-    <media:statistics views="156994"/>
-   </media:community>
-  </media:group>
- </entry>
- <entry>
-  <id>yt:video:ymXp9yQhynQ</id>
-  <yt:videoId>ymXp9yQhynQ</yt:videoId>
-  <yt:channelId>UCdp4_l1vPmpN-gDbUwhaRUQ</yt:channelId>
-  <title>How does a Laser Computer Mouse Work? #mouse #howitworks #laser</title>
-  <link rel="alternate" href="https://www.youtube.com/shorts/ymXp9yQhynQ"/>
-  <author>
-   <name>Branch Education</name>
-   <uri>https://www.youtube.com/channel/UCdp4_l1vPmpN-gDbUwhaRUQ</uri>
-  </author>
-  <published>2026-01-06T01:09:00+00:00</published>
-  <updated>2026-11-24T22:23:39+00:00</updated>
-  <media:group>
-   <media:title>How does a Laser Computer Mouse Work? #mouse #howitworks #laser</media:title>
-   <media:content url="https://www.youtube.com/v/ymXp9yQhynQ?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
-   <media:thumbnail url="https://i2.ytimg.com/vi/ymXp9yQhynQ/hqdefault.jpg" width="480" height="360"/>
-   <media:description>Ever wondered how a computer mouse actually works? 🖱️ Using clean and easy-to-follow 3D animation, this short takes you inside one of the most important tools we use every day. Beneath its simple design is smart technology working constantly in real time.
-
-An optical sensor on the bottom of the mouse scans the surface thousands of times per second. A tiny processor compares these images to detect direction and speed, turning your hand movements into smooth cursor motion on screen. Each click activates precise switches that instantly send signals to your computer, while the scroll wheel uses a rotating encoder to control scrolling with accuracy.
-
-Whether wired or wireless, the mouse communicates with your computer in milliseconds, making everything feel fast and effortless. From browsing and gaming to design and animation, this small device plays a big role in how we interact with digital worlds.
-
-Watch the Full Video - https://www.youtube.com/watch?v=SAaESb4wTCM&amp;t=24s</media:description>
-   <media:community>
-    <media:starRating count="4933" average="5.00" min="1" max="5"/>
-    <media:statistics views="153653"/>
+    <media:starRating count="6293" average="5.00" min="1" max="5"/>
+    <media:statistics views="157122"/>
    </media:community>
   </media:group>
  </entry>
