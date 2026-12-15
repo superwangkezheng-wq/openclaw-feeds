@@ -11,6 +11,126 @@
  </author>
  <published>2025-07-23T22:22:35+00:00</published>
  <entry>
+  <id>yt:video:9VNdmL7jG1o</id>
+  <yt:videoId>9VNdmL7jG1o</yt:videoId>
+  <yt:channelId>UCIDll3SRcbHwwcXbrwvBZNw</yt:channelId>
+  <title>深度求索发布并开源 DeepSeek-V4.1-Flash-1214【AI 早报 2026-12-15】</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=9VNdmL7jG1o"/>
+  <author>
+   <name>橘鸦Juya</name>
+   <uri>https://www.youtube.com/channel/UCIDll3SRcbHwwcXbrwvBZNw</uri>
+  </author>
+  <published>2026-12-15T02:05:24+00:00</published>
+  <updated>2026-12-15T02:40:26+00:00</updated>
+  <media:group>
+   <media:title>深度求索发布并开源 DeepSeek-V4.1-Flash-1214【AI 早报 2026-12-15】</media:title>
+   <media:content url="https://www.youtube.com/v/9VNdmL7jG1o?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/9VNdmL7jG1o/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Intro 00:00
+
+深度求索发布并开源 DeepSeek-V4.1-Flash-1214 00:03
+https://api-docs.deepseek.com/zh-cn/news/news261214
+https://api-docs.deepseek.com/guides/computer_use
+https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
+
+OpenAI 正式合并 ChatGPT 的 Chat 和 Work 00:28
+https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt
+https://x.com/ChatGPT/status/2132537083780825269
+
+OpenAI 推出 ChatGPT Mac 版 Skydive 00:56
+https://openai.com/index/meet-skydive
+https://deploymentsafety.openai.com/gpt-6-1-terra/skydive
+https://help.openai.com/articles/20001745
+
+Google 推出 Gemini agent，向 4 国符合条件用户免费推送 01:22
+https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/
+https://support.google.com/gemini/answer/19051148
+
+可灵推出视频模型 Kling 4.5 Preview 01:40
+https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access
+https://mp.weixin.qq.com/s/krL1VdNPHot4OdQprVCLfg
+
+豆包工作上线 Seed 2.2 Preview 01:54
+https://mp.weixin.qq.com/s/JBQ8yD8bTQDrkfNA78I5Zg
+
+商汤发布 SenseNova 6.9 Flash，支持 3D 场景与视频创作 02:09
+https://sensetime.com/cn/news/sensenova-6-9-flash-launch-20261214-1902
+
+Fish Audio 发布开放权重语音系统 Realtime1-Mini 02:23
+https://s.fish.audio/837d8h
+
+腾讯混元发布语音识别模型 Hy ASR 3.0 02:32
+https://mp.weixin.qq.com/s/K9F7wCSn4kw8zqslthpndA
+https://aistudio.tencent.com/modelSquare/home/asr?modelId=321&amp;from=/visual
+
+字节跳动发布 3D 生成模型 Seed3D 3.0，最高支持 8K 纹理 02:47
+https://seed.bytedance.com/zh/blog/introducing-seed3d-3-0-finer-detail-more-control
+
+Anthropic 更新 Claude Code，本地会话支持后台生成摘要 03:01
+https://x.com/ClaudeDevs/status/2132513194094846332
+
+Anthropic 推出 /eval-builder 公开测试版 03:14
+https://code.claude.com/docs/en/eval-builder
+https://x.com/ClaudeDevs/status/2132635383141949778
+
+Google 更新 Antigravity CLI，新增用量指示器 03:25
+https://antigravity.google/docs/cli/statusline
+
+DeepSeek 更新开源工具 dsh，新增自动电脑操作功能 03:41
+https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.2
+
+Grok Bot 团队推出应用构建和部署功能 03:48
+https://x.com/bot/status/2132582066567123369
+
+腾讯将 CodeBuddy 更名为 WorkBuddy Code，推出 5.0 版 04:03
+https://workbuddy.ai/docs/zh/ide/Getting-Started/Upgrade-5.0
+https://mp.weixin.qq.com/s/JO7yVcWxZ0NusXWaezBoUA
+
+MiniMax 推出 M4 高速版，输出提速至 2 至 3 倍 04:10
+https://platform.minimax.io/docs/guides/models-intro
+
+微信推出方言语音转文字能力，支持 14 类方言 04:22
+https://news.sciencenet.cn/htmlnews/2026/8/570526.shtm
+https://mp.weixin.qq.com/s/AMLsCCOx7jzYPamtMWX5Yg
+
+豆包手机助手团队将下线两款努比亚手机的系统级智能体服务 04:33
+https://community.doubao-dev.com/post_detail?id=225398784258
+
+Google 升级 Gemini Live：对话中并行处理任务 04:50
+https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/
+
+Anthropic 推出 Claude 主屏幕小组件测试版 04:59
+https://claude.com/resources/articles/make-widgets
+
+OpenAI 提出扩大人类理解能力，并相应限制 AI 能力 05:11
+https://openai.com/index/preserving-human-understanding/
+
+Anthropic 披露 Claude Docs 两周自动压测修复工作流 05:27
+https://claude.dev/blog/chaos-loop-claude-docs-launch
+
+Artificial Analysis 推 ATLAS-Finance-AA 05:44
+https://artificialanalysis.ai/evaluations/atlas-finance-aa
+https://huggingface.co/datasets/handshake-ai-research/ATLAS-Finance/viewer/default/test?row=98
+
+Arena 将 Arena Safety Leaderboard 扩展至专有模型 05:53
+https://arena.ai/leaderboard/agent/safety
+https://x.com/arena/status/2132540347544908043
+
+韩国发布“全民 AI”免费服务，3 项智能体将于 12 月 15 日上线 06:05
+https://itdaily.kr/news/articleView.html?idxno=243670
+
+马斯克称 Grok 未发布 1.7T 模型大幅优于 2.5T 06:21
+https://x.com/elonmusk/status/2132511126512431471
+
+浙大博士生 Junhan Sun 称彻底解决 JEPA，计划开源 06:36
+https://x.com/Jiaxi_Cui/status/2132343474011931012</media:description>
+   <media:community>
+    <media:starRating count="7" average="5.00" min="1" max="5"/>
+    <media:statistics views="175"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
   <id>yt:video:sdPCdzkPy9Q</id>
   <yt:videoId>sdPCdzkPy9Q</yt:videoId>
   <yt:channelId>UCIDll3SRcbHwwcXbrwvBZNw</yt:channelId>
@@ -65,8 +185,8 @@ https://thein.fo/4fyyvKG
 Claude 桌面应用据报出现 Merge Chat and Code 测试选项 02:15
 https://www.testingcatalog.com/anthropic-prepares-to-merge-chat-and-code-in-claude/</media:description>
    <media:community>
-    <media:starRating count="16" average="5.00" min="1" max="5"/>
-    <media:statistics views="692"/>
+    <media:starRating count="20" average="5.00" min="1" max="5"/>
+    <media:statistics views="896"/>
    </media:community>
   </media:group>
  </entry>
@@ -111,7 +231,7 @@ OpenAI 推迟公布首款消费级硬件，2027 年亮相 01:13
 https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/</media:description>
    <media:community>
     <media:starRating count="13" average="5.00" min="1" max="5"/>
-    <media:statistics views="903"/>
+    <media:statistics views="927"/>
    </media:community>
   </media:group>
  </entry>
@@ -190,7 +310,7 @@ Anthropic 联合创始人 Tom Brown 宣布向美国儿童赠送股份 02:50
 https://x.com/NotTomBrown/status/2131402783832056235</media:description>
    <media:community>
     <media:starRating count="22" average="5.00" min="1" max="5"/>
-    <media:statistics views="1237"/>
+    <media:statistics views="1247"/>
    </media:community>
   </media:group>
  </entry>
@@ -325,7 +445,7 @@ OpenAI 披露 GPT-6.2 Astra 冷冻电镜分析结果 05:43
 https://openai.co</media:description>
    <media:community>
     <media:starRating count="22" average="5.00" min="1" max="5"/>
-    <media:statistics views="1359"/>
+    <media:statistics views="1368"/>
    </media:community>
   </media:group>
  </entry>
@@ -450,7 +570,7 @@ https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-l
 https://www.businessinsider.com/anthropic-is-building-robots-in-house-deleted-job-posting-reveals-2026-12</media:description>
    <media:community>
     <media:starRating count="26" average="5.00" min="1" max="5"/>
-    <media:statistics views="1888"/>
+    <media:statistics views="1901"/>
    </media:community>
   </media:group>
  </entry>
@@ -581,7 +701,7 @@ https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/
 https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentat</media:description>
    <media:community>
     <media:starRating count="26" average="5.00" min="1" max="5"/>
-    <media:statistics views="1660"/>
+    <media:statistics views="1665"/>
    </media:community>
   </media:group>
  </entry>
@@ -682,7 +802,7 @@ DeepMind 据称做出自我改进 AI 后叫停，称暂无必要全闭环 03:58
 https://www.youtube.com/watch?v=oXqDllZfe5g</media:description>
    <media:community>
     <media:starRating count="26" average="5.00" min="1" max="5"/>
-    <media:statistics views="1550"/>
+    <media:statistics views="1551"/>
    </media:community>
   </media:group>
  </entry>
@@ -725,7 +845,7 @@ https://anthropic.com/news/joint-statement-cryptography
 https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/</media:description>
    <media:community>
     <media:starRating count="16" average="5.00" min="1" max="5"/>
-    <media:statistics views="1094"/>
+    <media:statistics views="1097"/>
    </media:community>
   </media:group>
  </entry>
@@ -1160,7 +1280,7 @@ https://x.com/adocomplete/status/2128204195820175467
 https://www.yna.co.kr/view/AKR20261202125700060</media:description>
    <media:community>
     <media:starRating count="20" average="5.00" min="1" max="5"/>
-    <media:statistics views="2191"/>
+    <media:statistics views="2193"/>
    </media:community>
   </media:group>
  </entry>
@@ -1269,7 +1389,7 @@ https://x.com/kimmonismus/status/2127670344068542592
 https://theinformation.com/articles/openai-tells-researchers-steer-clear-cryptography-breaking-math</media:description>
    <media:community>
     <media:starRating count="19" average="5.00" min="1" max="5"/>
-    <media:statistics views="1139"/>
+    <media:statistics views="1140"/>
    </media:community>
   </media:group>
  </entry>
@@ -1394,64 +1514,6 @@ https://orcarouter.ai/blog/qwen4-35b-a3b-leak</media:description>
    <media:community>
     <media:starRating count="17" average="5.00" min="1" max="5"/>
     <media:statistics views="1138"/>
-   </media:community>
-  </media:group>
- </entry>
- <entry>
-  <id>yt:video:1UXkFxoYPi8</id>
-  <yt:videoId>1UXkFxoYPi8</yt:videoId>
-  <yt:channelId>UCIDll3SRcbHwwcXbrwvBZNw</yt:channelId>
-  <title>Gemini 订阅负责人回应黑五优惠：需求旺盛，未能扩大范围【AI 早报 2026-11-30】</title>
-  <link rel="alternate" href="https://www.youtube.com/watch?v=1UXkFxoYPi8"/>
-  <author>
-   <name>橘鸦Juya</name>
-   <uri>https://www.youtube.com/channel/UCIDll3SRcbHwwcXbrwvBZNw</uri>
-  </author>
-  <published>2026-11-30T00:52:49+00:00</published>
-  <updated>2026-12-02T21:37:12+00:00</updated>
-  <media:group>
-   <media:title>Gemini 订阅负责人回应黑五优惠：需求旺盛，未能扩大范围【AI 早报 2026-11-30】</media:title>
-   <media:content url="https://www.youtube.com/v/1UXkFxoYPi8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
-   <media:thumbnail url="https://i2.ytimg.com/vi/1UXkFxoYPi8/hqdefault.jpg" width="480" height="360"/>
-   <media:description>Intro 00:00
-
-Gemini 订阅负责人回应黑五优惠：需求旺盛，未能扩大范围 00:08
-https://x.com/vikaskansalHQ/status/2127133151126565059
-
-Antigravity CLI v1.5.20 出现 Banked resets 功能 00:21
-https://x.com/lyraxana/status/2125981495827271826
-
-Google DeepMind 负责人谈 Gemini 能力提升：递归自我改进发挥作用 00:39
-https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1
-https://x.com/kimmonismus/status/2127011813195718704
-https://x.com/AndrewCurran_/status/2126950032339578938
-
-Character.AI 计划拍卖私聊记录，美检察长联盟要求法院否决 00:52
-https://oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-asset-sale-characterai-amid-child-safety-concerns
-https://oag.ca.gov/system/files/attachments/press-docs/characterai.pdf
-
-用户被封 Google 账号引发调查 01:06
-https://x.com/itsnoahd/status/2126815531189596363
-https://x.com/_mohansolo/status/2127065492393431175
-
-Musk 称 Google 有意从 SpaceX 租用更多算力 01:22
-https://x.com/elonmusk/status/2126572259896623544
-https://x.com/elonmusk/status/2126569877221621795
-
-21 位密码学家成立 CIRG，首份声明即将发布 01:36
-https://cirg.org/
-https://cirg.org/statements/1/
-https://x.com/AndrewCurran_/status/2127127873802911864
-
-研报摘要称 GLM-5.5 计划年末发布 01:53
-https://www.macrostream.ai/articles/6b0a5172cdb682e4b86ac1b1
-
-爆料称撤回的复现指南暴露小米未发布模型 MiMo-V3 02:12
-https://x.com/aitrackerbot/status/2126790982247022748
-https://x.com/_LuoFuli/status/2102766365190901957</media:description>
-   <media:community>
-    <media:starRating count="21" average="5.00" min="1" max="5"/>
-    <media:statistics views="1275"/>
    </media:community>
   </media:group>
  </entry>
