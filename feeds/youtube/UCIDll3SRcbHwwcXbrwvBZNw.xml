@@ -11,6 +11,145 @@
  </author>
  <published>2025-07-23T22:22:35+00:00</published>
  <entry>
+  <id>yt:video:exjG3dQY5o0</id>
+  <yt:videoId>exjG3dQY5o0</yt:videoId>
+  <yt:channelId>UCIDll3SRcbHwwcXbrwvBZNw</yt:channelId>
+  <title>Google 推出网络安全模型 Gemini Titanium【AI 早报 2026-12-17】</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=exjG3dQY5o0"/>
+  <author>
+   <name>橘鸦Juya</name>
+   <uri>https://www.youtube.com/channel/UCIDll3SRcbHwwcXbrwvBZNw</uri>
+  </author>
+  <published>2026-12-17T01:58:28+00:00</published>
+  <updated>2026-12-17T02:36:29+00:00</updated>
+  <media:group>
+   <media:title>Google 推出网络安全模型 Gemini Titanium【AI 早报 2026-12-17】</media:title>
+   <media:content url="https://www.youtube.com/v/exjG3dQY5o0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/exjG3dQY5o0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Intro 00:00
+
+Google 推出网络安全模型 Gemini Titanium 00:03
+https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
+
+Google 发布 Gemini Live 1 和 Live Duplex 1 00:18
+https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/
+https://deepmind.google/models/model-cards/gemini-live-duplex-1
+
+Google 更新 Windows 版 Gemini，支持连接本地文件夹 00:33
+https://x.com/GeminiApp/status/2133248076739661946
+
+字节跳动发布 Seedance 2.6，双版本并行并预告 3.0 春节前后推出 00:39
+https://mp.weixin.qq.com/s/-zMuO5BAnWieU9AL2IoIJg
+
+字节发布 Seed 与 Coze 2.2 Turbo，Kuka-T 身份公开 01:06
+https://ark.volcengine.com/region:cn-beijing/docs/model-release-announcement?cb=20261216
+https://mp.weixin.qq.com/s/iwnGOob4vncrN0Br-kOWsQ
+https://mp.weixin.qq.com/s/l7YGS0PmrvLQU7y9PRcB8Q
+
+Meta 推出 Muse Image 2 与 Muse Video 2 并开放 API 01:24
+https://research.meta.ai/blog/muse-video2-and-image2
+https://dev.meta.ai/resources/blog/build-with-muse-image-2-and-muse-video-2?ref=testingcatalog.com
+
+字节跳动发布 Doubao Seed World 1.0 Preview，邀测中 01:52
+https://ark.volcengine.com/region:cn-beijing/docs/seed-world-1-0
+
+TypeSafe AI 发布 Jev 1.16，改进图像和长上下文处理 02:04
+https://x.com/typesafeai/status/2133332272858415115
+
+Comfy 发布 Comfy Tatami 并开放模型权重 02:15
+https://blog.comfy.org/p/comfy-tatami-open-weight-pbr-material
+https://huggingface.co/Comfy-Org/Comfy-Tatami
+
+ElevenLabs 发布 Eleven Dubbing v2.5 配音模型 02:24
+https://elevenlabs.io/blog/eleven-dubbing-v2-5
+https://elevenmusic.io/
+https://x.com/ElevenLabs/status/2132868153466384695
+
+Perplexity 发布 Hydra 1 Flash 并开放权重 02:34
+https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research
+https://huggingface.co/perplexity-ai/hydra-1-flash
+
+LangChain 发布轨迹评估模型 raven-1 02:44
+https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories
+https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories
+
+微软更新视频处理模型，家族扩展至 7 款 02:54
+https://commandline.microsoft.com/small-models-real-time-frames-bringing-streaming-super-resolution-to-windows-11-pcs/
+
+OpenAI 将 Codex 桌面版默认审批设为 Approve for me 03:05
+https://x.com/OpenAIDevs/status/2133268232807358505
+
+OpenAI Codex 桌面应用新增模型供应商设置界面 03:12
+
+Qoder 国际版推出极致档位限时免费与折扣 03:21
+https://docs.qoder.com/zh/events/ultimatefreedec
+
+Antigravity 开发者称首个 token 平均延迟降低 8.5% 03:30
+https://x.com/_mohansolo/status/2133040332355125715
+
+Anthropic 宣布 Claude Platform 追踪功能正式可用 03:41
+https://claude.com/changelog/opentelemetry-for-claude-platform-is-generally-available
+
+Arena 推出 Arena API，统一接入多款模型 03:49
+https://x.com/arena/status/2133271793297404005
+
+DeepSeek App 疑似大规模开放语音通话功能 03:59
+https://linux.do/t/topic/3371674
+
+Google 为 Mac 版 Gemini 推送文件并排编辑功能 04:10
+https://x.com/GeminiApp/status/2133238580235661624
+
+Google 推出 Gemini Notebook 沉浸式音频概览测试版 04:26
+https://x.com/Gemini_Notebook/status/2133252389931258131
+
+Anthropic 为部分 Claude 插件推出账号登录测试版 04:35
+https://claude.com/blog/connect-plugins-with-claude-account
+https://x.com/ClaudeDevs/status/2133242574492008643
+
+Anthropic 全面推出 Claude for Outlook 04:45
+https://claude.com/resources/articles/claude-for-microsoft-365-enterprise
+https://x.com/claudeai/status/2133249367868092649
+
+Nous Research 的 Hermes Agent 应用上架谷歌商店 04:51
+https://play.google.com/store/apps/details?id=ai.nousresearch.hermes.mobile
+
+剪映官方插件近期开放，支持接入豆包工作、TRAE 等 AI 工具 04:57
+https://jianying.com/jianying-pc-mcp.md
+https://mp.weixin.qq.com/s/0ZVYpdFq31Y8piUOH1k-SQ
+
+火山引擎发布豆包座舱助手双擎版，首搭 AIVA ME7 亮相 05:04
+https://mp.weixin.qq.com/s/jxeUv48KE21a8ouXYOiJRA
+
+Artificial Analysis 发布 AA-3D v2 评测基准 05:12
+https://x.com/ArtificialAnlys/status/2133298630434103791
+https://artificialanalysis.ai/methodology/aa-3d
+
+美团 LongCat 团队发布并开源 WBench-Long 评测基准 05:25
+https://meituan-longcat.github.io/WBench/long
+https://github.com/meituan-longcat/WBench
+
+Lydia Hallie 称 Claude 封禁误伤部分正常账号 05:34
+https://x.com/lydiahallie/status/2133283399297298466
+http://claude.ai/restricted
+
+百度宣布文心智能体平台将于 2026 年 12 月 31 日停止运营 05:50
+https://agents.baidu.com/community/list.html?categoryId=3
+
+OpenAI 成员称 Plus 用户假期可免费试用电脑操作功能 Skydive 06:03
+https://x.com/AriX/status/2133081447800225820
+
+Google 计划逐步合并 Gemini 的 Chat 与 Tasks 06:18
+https://x.com/GeminiApp/status/2133299212658040951
+
+OpenAI 部分高管据称讨论春季上市 06:28
+https://x.com/theinformation/statu</media:description>
+   <media:community>
+    <media:starRating count="2" average="5.00" min="1" max="5"/>
+    <media:statistics views="138"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
   <id>yt:video:WFoPTz93SWM</id>
   <yt:videoId>WFoPTz93SWM</yt:videoId>
   <yt:channelId>UCIDll3SRcbHwwcXbrwvBZNw</yt:channelId>
@@ -138,7 +277,7 @@ Goodfire 完成 2 亿美元 C 轮融资，NEA 领投 06:12
 https://goodfire.com/blog/our-series-c</media:description>
    <media:community>
     <media:starRating count="27" average="5.00" min="1" max="5"/>
-    <media:statistics views="1152"/>
+    <media:statistics views="1243"/>
    </media:community>
   </media:group>
  </entry>
@@ -258,7 +397,7 @@ https://x.com/elonmusk/status/2132511126512431471
 https://x.com/Jiaxi_Cui/status/2132343474011931012</media:description>
    <media:community>
     <media:starRating count="25" average="5.00" min="1" max="5"/>
-    <media:statistics views="1450"/>
+    <media:statistics views="1463"/>
    </media:community>
   </media:group>
  </entry>
@@ -318,7 +457,7 @@ Claude 桌面应用据报出现 Merge Chat and Code 测试选项 02:15
 https://www.testingcatalog.com/anthropic-prepares-to-merge-chat-and-code-in-claude/</media:description>
    <media:community>
     <media:starRating count="21" average="5.00" min="1" max="5"/>
-    <media:statistics views="968"/>
+    <media:statistics views="975"/>
    </media:community>
   </media:group>
  </entry>
@@ -333,7 +472,7 @@ https://www.testingcatalog.com/anthropic-prepares-to-merge-chat-and-code-in-clau
    <uri>https://www.youtube.com/channel/UCIDll3SRcbHwwcXbrwvBZNw</uri>
   </author>
   <published>2026-12-13T01:26:45+00:00</published>
-  <updated>2026-12-14T08:49:12+00:00</updated>
+  <updated>2026-12-15T21:56:55+00:00</updated>
   <media:group>
    <media:title>OpenAI 发布 12 篇数学手稿，涉及 abc 猜想和广义黎曼猜想【AI 早报 2026-12-13】</media:title>
    <media:content url="https://www.youtube.com/v/dK7djtWhWH0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -363,7 +502,7 @@ OpenAI 推迟公布首款消费级硬件，2027 年亮相 01:13
 https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/</media:description>
    <media:community>
     <media:starRating count="13" average="5.00" min="1" max="5"/>
-    <media:statistics views="948"/>
+    <media:statistics views="949"/>
    </media:community>
   </media:group>
  </entry>
@@ -442,7 +581,7 @@ Anthropic 联合创始人 Tom Brown 宣布向美国儿童赠送股份 02:50
 https://x.com/NotTomBrown/status/2131402783832056235</media:description>
    <media:community>
     <media:starRating count="22" average="5.00" min="1" max="5"/>
-    <media:statistics views="1274"/>
+    <media:statistics views="1277"/>
    </media:community>
   </media:group>
  </entry>
@@ -702,7 +841,7 @@ https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-l
 https://www.businessinsider.com/anthropic-is-building-robots-in-house-deleted-job-posting-reveals-2026-12</media:description>
    <media:community>
     <media:starRating count="26" average="5.00" min="1" max="5"/>
-    <media:statistics views="1914"/>
+    <media:statistics views="1916"/>
    </media:community>
   </media:group>
  </entry>
@@ -1057,7 +1196,7 @@ https://raw.githubusercontent.com/mnimer/spark-designer-fork/34c3beb82c4b1e60818
 https://x.com/Mr_Salio/status/2129170906366783984</media:description>
    <media:community>
     <media:starRating count="18" average="5.00" min="1" max="5"/>
-    <media:statistics views="1148"/>
+    <media:statistics views="1149"/>
    </media:community>
   </media:group>
  </entry>
@@ -1413,115 +1552,6 @@ https://www.yna.co.kr/view/AKR20261202125700060</media:description>
    <media:community>
     <media:starRating count="20" average="5.00" min="1" max="5"/>
     <media:statistics views="2196"/>
-   </media:community>
-  </media:group>
- </entry>
- <entry>
-  <id>yt:video:Jg0X7QUwRK8</id>
-  <yt:videoId>Jg0X7QUwRK8</yt:videoId>
-  <yt:channelId>UCIDll3SRcbHwwcXbrwvBZNw</yt:channelId>
-  <title>Amazon 发布其首款自研开放权重模型 Ergo【AI 早报 2026-12-02】</title>
-  <link rel="alternate" href="https://www.youtube.com/watch?v=Jg0X7QUwRK8"/>
-  <author>
-   <name>橘鸦Juya</name>
-   <uri>https://www.youtube.com/channel/UCIDll3SRcbHwwcXbrwvBZNw</uri>
-  </author>
-  <published>2026-12-02T01:47:20+00:00</published>
-  <updated>2026-12-04T22:14:46+00:00</updated>
-  <media:group>
-   <media:title>Amazon 发布其首款自研开放权重模型 Ergo【AI 早报 2026-12-02】</media:title>
-   <media:content url="https://www.youtube.com/v/Jg0X7QUwRK8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
-   <media:thumbnail url="https://i3.ytimg.com/vi/Jg0X7QUwRK8/hqdefault.jpg" width="480" height="360"/>
-   <media:description>Intro 00:00
-
-Amazon 发布其首款自研开放权重模型 Ergo 00:08
-https://www.aboutamazon.com/amazon-ergo
-https://huggingface.co/Amazon-FMR/Ergo
-https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html
-
-Antigravity 重置 Gemini 配额，部分模型将退出 00:26
-https://x.com/_mohansolo/status/2127648858826223888
-
-Antigravity 更新条款，划清第三方调用边界 00:42
-https://antigravity.google/terms/
-https://x.com/_mohansolo/status/2127598572006744189
-https://x.com/rodydavis/status/2127794616963580208
-
-OpenAI 发布网络安全模型 GPT-6.2 Cyber，扩大与 AWS 合作 01:06
-https://openai.com/business/partners/aws
-https://aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai
-https://x.com/OpenAI/status/2127922309256388620
-
-火山引擎推出豆包语音合成模型 Seed TTS 3.0 01:20
-https://mp.weixin.qq.com/s/WRy4-LvJyKC5DBqgYq0LdQ
-
-百度发布并开源 ERNIE Unlimited SVG，可本地运行 01:36
-https://huggingface.co/baidu/Unlimited-SVG
-https://github.com/baidu/Unlimited-SVG
-
-Google DeepMind 发布并开源 CellGemma，预测细胞反应 01:51
-https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research
-https://huggingface.co/google/cellgemma-e4b
-https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf
-
-AgentScope 发布并开源决策模型 Piccolo：27B 登顶视觉榜 02:06
-https://decisionplayground.agentscope.io/piccolo.html
-https://github.com/agentscope-ai/Piccolo
-https://huggingface.co/agentscope-ai/Piccolo-27B-VL
-
-豆包工作发起医护专项计划，医生工作台全面上线 02:19
-https://mp.weixin.qq.com/s/cgx3JSGfSIy_H4oj9FajxA
-
-Google DeepMind 在 Antigravity 上线三项文献功能 02:36
-https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/
-
-Grok Bot 推出 1.4.0 版本：事件触发，立即开工 02:48
-https://docs.grok.com/grok-bot/routine-triggers
-https://docs.grok.com/grok-bot/skills-routines-and-automations
-https://x.com/bot/status/2127825509849743636
-
-深度求索开源 DeepInfer 华为昇腾生产级推理代码 02:57
-https://github.com/deepseek-ai/DeepInfer
-https://mp.weixin.qq.com/s/8Y1J1SYx3F6qTCtIlD3pWg
-
-Qoder推出年末首月优惠：Lite版4.9美元、Pro版9.9美元 03:10
-https://x.com/qoder_ai_ide/status/2127601015646306631
-
-Gemini 4 Carbon 今起恢复原价 03:23
-https://aistudio.google.com/docs/pricing
-
-Codex 负责人预告全球用户用量重置 03:34
-https://x.com/thsottiaux/status/2127647342405054646
-
-Artificial Analysis 推出独立 AI 安全指数 03:43
-https://artificialanalysis.ai/articles/artificial-analysis-safety-index
-https://x.com/ArtificialAnlys/status/2127706704251171029
-
-蚂蚁集团联合学术机构推出多跳视觉推理基准 DocGallery 03:55
-https://docgallery.github.io/
-https://huggingface.co/datasets/inclusionAI/DocGallery
-https://github.com/inclusionAI/DocGallery
-
-腾讯混元与腾讯生命科学实验室发布智能体评测基准 HyBioBench 04:02
-https://hy.tencent.com/research/hybiobench
-https://github.com/Tencent-Hunyuan/HyBioBench
-
-NVIDIA 与 Cerebras 宣布多年战略合作 04:15
-https://investors.cerebras.ai/news-releases/news-release-details/cerebras-and-nvidia-collaborate-accelerate-agentic-inference
-https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference
-
-NVIDIA 预告 Nemotron 4 系列开放模型 04:23
-https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries
-
-博主爆料：谷歌 Nano Banana 3 已准备上线 Gemini 网页版 04:33
-https://x.com/lyraxana/status/2127912863297630441
-
-OpenAI 要求研究人员停止用 AI 破解加密，称突破可能熔毁互联网 04:50
-https://x.com/kimmonismus/status/2127670344068542592
-https://theinformation.com/articles/openai-tells-researchers-steer-clear-cryptography-breaking-math</media:description>
-   <media:community>
-    <media:starRating count="19" average="5.00" min="1" max="5"/>
-    <media:statistics views="1140"/>
    </media:community>
   </media:group>
  </entry>

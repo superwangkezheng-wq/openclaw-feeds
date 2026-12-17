@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-16T18:07:15.000Z",
+  "generatedAt": "2026-12-17T03:19:57.000Z",
   "lookbackHours": 96,
   "upstream": {
     "url": "https://raw.githubusercontent.com/zarazhangrui/follow-builders/main/feed-x.json",
     "generatedAt": "2026-12-16T06:26:44.997Z",
-    "ageHours": 11.68
+    "ageHours": 20.89
   },
   "x": [
     {
@@ -295,39 +295,6 @@
           "retweets": 0,
           "text": "see experiment details on the @every frontier feed: https://t.co/Q7NLqHNDvY",
           "url": "https://x.com/danshipper/status/2132241730577506409"
-        },
-        {
-          "createdAt": "2026-12-12T22:49:07.000Z",
-          "id": "2131884080262238450",
-          "isQuote": false,
-          "likes": 1,
-          "quotedTweetId": null,
-          "replies": 0,
-          "retweets": 0,
-          "text": "see the full writeup on the @every frontier feed: https://t.co/4xsreOvWuq",
-          "url": "https://x.com/danshipper/status/2131884080262238450"
-        },
-        {
-          "createdAt": "2026-12-12T22:48:39.000Z",
-          "id": "2131883963006468135",
-          "isQuote": false,
-          "likes": 9,
-          "quotedTweetId": null,
-          "replies": 0,
-          "retweets": 0,
-          "text": "see the full experiment writeup on the @every frontier feed: https://t.co/PqUtuPDOZF",
-          "url": "https://x.com/danshipper/status/2131883963006468135"
-        },
-        {
-          "createdAt": "2026-12-12T22:34:28.000Z",
-          "id": "2131880392089075846",
-          "isQuote": false,
-          "likes": 379,
-          "quotedTweetId": null,
-          "replies": 34,
-          "retweets": 15,
-          "text": "GPT-6.3 Astra's Persistent mode visualized:\n\nThis is Astra 6.3 doing the same task (a rewrite of a vibe-coded slop codebase) on high vs. xhigh vs. persistent https://t.co/7JUJXepkhY",
-          "url": "https://x.com/danshipper/status/2131880392089075846"
         }
       ],
       "source": "x",
@@ -424,39 +391,6 @@
           "retweets": 1,
           "text": "Here is the self hostable open source that works with your existing agents whatever it is\n\nhttps://t.co/yFpFU4pn5b",
           "url": "https://x.com/garrytan/status/2132154384587100174"
-        },
-        {
-          "createdAt": "2026-12-13T02:06:36.000Z",
-          "id": "2131933774892118036",
-          "isQuote": false,
-          "likes": 926,
-          "quotedTweetId": null,
-          "replies": 110,
-          "retweets": 35,
-          "text": "Using Astra 6.3 to fix every project I am working on simultaneously is way more fun than even a Saturday playing GTA6",
-          "url": "https://x.com/garrytan/status/2131933774892118036"
-        },
-        {
-          "createdAt": "2026-12-12T21:26:16.000Z",
-          "id": "2131863228859011305",
-          "isQuote": false,
-          "likes": 7,
-          "quotedTweetId": null,
-          "replies": 1,
-          "retweets": 0,
-          "text": "New goals and objectives unlocked https://t.co/tngoLxsGWB",
-          "url": "https://x.com/garrytan/status/2131863228859011305"
-        },
-        {
-          "createdAt": "2026-12-12T21:23:11.000Z",
-          "id": "2131862450823905352",
-          "isQuote": false,
-          "likes": 6,
-          "quotedTweetId": null,
-          "replies": 7,
-          "retweets": 0,
-          "text": "Something worth considering. The model itself is just the core engine of superintelligence. \n\nThere is still magic in wiring up the mechanisms around it https://t.co/QO6hRBU6v4",
-          "url": "https://x.com/garrytan/status/2131862450823905352"
         }
       ],
       "source": "x",
@@ -621,17 +555,6 @@
           "retweets": 4,
           "text": "Truly a thing of beauty when a business keeps accelerating and compounding at scale.  Congrats @ceo_clickhouse and team. https://t.co/4z98KiXvYj",
           "url": "https://x.com/mattturck/status/2132486500084494343"
-        },
-        {
-          "createdAt": "2026-12-12T21:17:32.000Z",
-          "id": "2131861031291125829",
-          "isQuote": false,
-          "likes": 304,
-          "quotedTweetId": null,
-          "replies": 20,
-          "retweets": 16,
-          "text": "Years of hot takes on X only to get mogged in one day by an account named Dario Amodei’s Horse",
-          "url": "https://x.com/mattturck/status/2131861031291125829"
         }
       ],
       "source": "x",
@@ -695,17 +618,6 @@
           "retweets": 0,
           "text": "Yo, what image model is this? \n\nparents-backyard-001 https://t.co/yh04f9T7mT",
           "url": "https://x.com/nikunj/status/2132128800985203068"
-        },
-        {
-          "createdAt": "2026-12-13T01:34:00.000Z",
-          "id": "2131925572175433783",
-          "isQuote": false,
-          "likes": 165,
-          "quotedTweetId": null,
-          "replies": 10,
-          "retweets": 0,
-          "text": "Every year when we come home, Mom plans a new themed celebration for us..\n\nThis year the theme was cars in celebration of my son’s sheer obsession with all types of cars. Previous years has been everything from “ship” captains, rose petals when I landed on my flower themed wedding, princesses/ms rachel for my daughter and countless more. \n\nEvery year we tell them we’ll take a taxi to come home since all international flights typically arrive 1-4 am local time. \n\nEvery year Dad politely demurs and still shows up with the brightest smile even though he has barely slept at night (our flight landed early at 1 am this time). His grandkids, 5 and 2, run to him and can’t wait to tell him all about the flight and how excited they are to be home. And now my mother in law and brother in law also show up to take the kids home. \n\nAnd finally when we get home, my grandparents are usually up to welcome us and feed their great grand kids. Age is not their friend but their warmth is boundless. And of course always chiding us for not feeding our kids enough 😅\n\nNot sure what I did to deserve such wonderful elders, but grateful to have them all. It’s never about how much they do but the sheer thoughtfulness of it all. I didn’t realize their value till I had my own kids and frankly still take them for granted. But if this resonates, hug them often and then tell them you love them!",
-          "url": "https://x.com/nikunj/status/2131925572175433783"
         }
       ],
       "source": "x",
@@ -813,39 +725,6 @@
           "retweets": 1,
           "text": "Alright, this time I ran GPT-6.3 Astra Ultra in persistent mode to recreate these 4 shots from the GTA 6 trailer.\n\nHere's the original trailer on the top and Astra's version on the bottom. I think it did way better this time. The people in the car still look a little stiff, but pretty good for an hour of work.\n\nAlso it used only 3% of my Pro limit.\n\n📌 Full Astra vs. Neon comparison here: https://t.co/T8ugXfIwEx",
           "url": "https://x.com/petergyang/status/2132254033054498842"
-        },
-        {
-          "createdAt": "2026-12-13T00:02:43.000Z",
-          "id": "2131902599259681186",
-          "isQuote": true,
-          "likes": 162,
-          "quotedTweetId": "2131864927468179523",
-          "replies": 2,
-          "retweets": 6,
-          "text": "Justice for Jacky https://t.co/aM3fboMNF2",
-          "url": "https://x.com/petergyang/status/2131902599259681186"
-        },
-        {
-          "createdAt": "2026-12-12T23:19:46.000Z",
-          "id": "2131891791440019772",
-          "isQuote": false,
-          "likes": 185,
-          "quotedTweetId": null,
-          "replies": 21,
-          "retweets": 5,
-          "text": "My review of GTA 6 after beating the game in 70 hours:\n\n1. Jason and Lucia's banter is the heart of the game. I played them together whenever I could. I love how the characters are motivated to start a new life beyond crime and how that forces you to choose where to spend your money (e.g., on family savings or new cars and guns).\n\n2. Planning a bank heist is always thrilling. I loved how some prep helped you rob the bank vaults easier (e.g., stashing a car in a nearby garage for a quick change) but I also love how crazy things can get when a robbery goes wrong. For example, I escaped a 4-star wanted level as Lucia by fleeing into the swamp and then almost got eaten by an alligator. Had to wait with almost 0 health for Jason to come save me.\n\n3. The best moments are the final missions of each chapter. A tip is to ask AI for a spoiler-free list of chapters so you can save right before them and replay them. My favorites are the end of chapter 1 for how surprising it is and the end of chapter 3 for the skill it takes to pull off the heist perfectly. These missions are more thrilling than 99% of blockbuster movies.\n\n4. The story isn't perfect. The main villains could've had more presence throughout instead of barely getting any screen time. Chapter 5 also semi-jumps the shark with new characters I couldn't care less about and outlandish missions. But the ending was poignant and even surprising, maybe because I got the best ending 🙂 Lucia's voice actress, Manni, deserves all the flowers.\n\n5. The music from Justice is incredible. The original songs are straight bangers and play at the right moments. I love Go Easy by Dua Lipa,  it's my go-to workout song now :)\n\n6. I have no self-control with games, so I only jump in for masterpieces like Baldur's Gate 3, Cyberpunk 2077, and now GTA 6. This and Cyberpunk's Phantom Liberty are the best story-driven open world games I've played. I have no regrets spending 70 hours and plan to finish the rest of the side missions.\n\n7. It's clear that every corner of this game was handcrafted because someone cared about every NPC line, random event, and little detail. I don't think any AI is capable of generating anything close to this without human guidance. I'm looking forward to more masterpieces from game devs who care about craft AND can wield the best AI tools to make their dreams a reality VS one-shot slop.\n\ntl;dr It's the best open world love story ever made, go play it.",
-          "url": "https://x.com/petergyang/status/2131891791440019772"
-        },
-        {
-          "createdAt": "2026-12-12T21:00:11.000Z",
-          "id": "2131856665037418497",
-          "isQuote": true,
-          "likes": 12,
-          "quotedTweetId": "2131786163417698775",
-          "replies": 6,
-          "retweets": 0,
-          "text": "I asked GPT-6.3 Astra and Gemini 4 Neon to generate a satirical essay of an AI influencer hyping up a new model launch.\n\nCan you guess which one is Neon and which one is Astra?\n\n📌 Watch my video to find out: https://t.co/GP7mmodBwX https://t.co/UKvR2NtBEJ https://t.co/hCOQOX0k2X",
-          "url": "https://x.com/petergyang/status/2131856665037418497"
         }
       ],
       "source": "x",
@@ -898,17 +777,6 @@
           "retweets": 139,
           "text": "We're already seeing people who have never touched code build mind-blowing things, and we will see many more of them over time. This will make some \"experts\" extremely mad.\n\nMany of those outspoken people never \"got it\" anyways. Steve Jobs built the iPhone by focusing on the end-user experience and working backwards to the engineering.\n\nAs a parallel, engineers always debated what kind of \"testing\" was more effective. You had the engineers who focused on \"the end to end system works and delivers what the customer wants\" and that informed their testing methodology, and then you had the people writing a test that 𝚊𝚍𝚍(𝟸, 𝟸) is still 𝟺. Forest or trees.\n\nEngineering has always been about delivering delight to customers at scale. I've called the era we're going through now the true birth of software engineering. If you know absolutely nothing about what happened in the past 50 years, don't feel timid or diminished. Focus on shipping.",
           "url": "https://x.com/rauchg/status/2132198167341109454"
-        },
-        {
-          "createdAt": "2026-12-13T03:13:48.000Z",
-          "id": "2131950687844233453",
-          "isQuote": true,
-          "likes": 180,
-          "quotedTweetId": "2131833287379398799",
-          "replies": 20,
-          "retweets": 6,
-          "text": "Generational cloud https://t.co/BmxcK2uuQV",
-          "url": "https://x.com/rauchg/status/2131950687844233453"
         }
       ],
       "source": "x",
@@ -991,28 +859,6 @@
           "retweets": 459,
           "text": "got some magic for you today! https://t.co/oxRJHVpNHe",
           "url": "https://x.com/sama/status/2132515465570419164"
-        },
-        {
-          "createdAt": "2026-12-12T21:56:19.000Z",
-          "id": "2131870791688175710",
-          "isQuote": false,
-          "likes": 17777,
-          "quotedTweetId": null,
-          "replies": 1355,
-          "retweets": 737,
-          "text": "6.3 Astra can create complex software systems, discover new math, automate big chunks of boring work, control robots, and\n\nit can even order you a lobster salad",
-          "url": "https://x.com/sama/status/2131870791688175710"
-        },
-        {
-          "createdAt": "2026-12-12T18:17:47.000Z",
-          "id": "2131815797458923800",
-          "isQuote": true,
-          "likes": 4152,
-          "quotedTweetId": "2131803672946630736",
-          "replies": 237,
-          "retweets": 176,
-          "text": "enjoy! https://t.co/kCnBXPhdu2",
-          "url": "https://x.com/sama/status/2131815797458923800"
         }
       ],
       "source": "x",
@@ -1128,28 +974,6 @@
           "retweets": 18,
           "text": "something i didn't expect with writing @coding_career 6 years ago is that I accidentally wrote the perfect book about what still remains if you assume that coding is solved.\n\nit mattered before, but it REALLY matters more now.\n\nbook + audiobook is entirely free + human written + narrated online, and print versions available at cost on Amazon (synced, ported and formatted by GPT6 Astra, but otherwise it's all me)",
           "url": "https://x.com/swyx/status/2132179190464340183"
-        },
-        {
-          "createdAt": "2026-12-12T23:47:08.000Z",
-          "id": "2131898680370516135",
-          "isQuote": true,
-          "likes": 4,
-          "quotedTweetId": "2131854948530888783",
-          "replies": 0,
-          "retweets": 0,
-          "text": "https://t.co/qiIIhiYB06 https://t.co/p1xkuslcm7",
-          "url": "https://x.com/swyx/status/2131898680370516135"
-        },
-        {
-          "createdAt": "2026-12-12T20:49:02.000Z",
-          "id": "2131853860335694292",
-          "isQuote": false,
-          "likes": 3,
-          "quotedTweetId": null,
-          "replies": 3,
-          "retweets": 0,
-          "text": "@bramus try here https://t.co/RkerFc9lFW https://t.co/A4VCpvwfoX",
-          "url": "https://x.com/swyx/status/2131853860335694292"
         }
       ],
       "source": "x",
@@ -1180,17 +1004,6 @@
           "retweets": 0,
           "text": "You’re not talking to someone who woke up a loser https://t.co/ebnfkrkwyx",
           "url": "https://x.com/thenanyu/status/2132298488021229931"
-        },
-        {
-          "createdAt": "2026-12-13T03:11:34.000Z",
-          "id": "2131950127984291859",
-          "isQuote": true,
-          "likes": 5,
-          "quotedTweetId": "2131935986678440230",
-          "replies": 1,
-          "retweets": 1,
-          "text": "Gotchu\n\nhttps://t.co/wHuMLommYf https://t.co/e3kmpDaisj https://t.co/H1tz5dU4me",
-          "url": "https://x.com/thenanyu/status/2131950127984291859"
         }
       ],
       "source": "x",
@@ -1287,28 +1100,6 @@
           "retweets": 365,
           "text": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra.\n\nI have 500 codes to hand out.",
           "url": "https://x.com/thsottiaux/status/2131982894872789205"
-        },
-        {
-          "createdAt": "2026-12-13T02:47:17.000Z",
-          "id": "2131944016975696273",
-          "isQuote": true,
-          "likes": 1579,
-          "quotedTweetId": "2131857045674680493",
-          "replies": 247,
-          "retweets": 110,
-          "text": "Asked Astra to pick 10 things from the thread and make an edit.\n\n\"Look through https://t.co/V4ec9oRSxo and find 10 impressive and diverse examples and make a video with music to post back on x. Visual, but don't make the underlying examples about games or animation, people have seen a lot of it and understand it's super good at it already.\"",
-          "url": "https://x.com/thsottiaux/status/2131944016975696273"
-        },
-        {
-          "createdAt": "2026-12-12T21:50:08.000Z",
-          "id": "2131869234397696476",
-          "isQuote": true,
-          "likes": 5589,
-          "quotedTweetId": "2131814510151516209",
-          "replies": 537,
-          "retweets": 144,
-          "text": "Speeds are back within target. Go wild. https://t.co/eP713RGAkg",
-          "url": "https://x.com/thsottiaux/status/2131869234397696476"
         }
       ],
       "source": "x",
@@ -1361,17 +1152,6 @@
           "retweets": 104,
           "text": "gonna need to build streamer mode into Codex",
           "url": "https://x.com/trq212/status/2132281813284602212"
-        },
-        {
-          "createdAt": "2026-12-12T19:53:50.000Z",
-          "id": "2131839966821163019",
-          "isQuote": true,
-          "likes": 1992,
-          "quotedTweetId": "2131348620851159376",
-          "replies": 149,
-          "retweets": 52,
-          "text": "I would love more high quality “short form” games- like I’d play for 30 min to 1 hour and pay $5 https://t.co/hNnSmcjR1s",
-          "url": "https://x.com/trq212/status/2131839966821163019"
         }
       ],
       "source": "x",
@@ -1454,7 +1234,7 @@
   ],
   "stats": {
     "xBuilders": 21,
-    "xTweets": 116,
-    "windowSpanHours": 84.0
+    "xTweets": 96,
+    "windowSpanHours": 74.89
   }
 }
