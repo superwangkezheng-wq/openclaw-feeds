@@ -11,6 +11,127 @@
  </author>
  <published>2012-02-21T04:08:32+00:00</published>
  <entry>
+  <id>yt:video:8LkGYz-yUhQ</id>
+  <yt:videoId>8LkGYz-yUhQ</yt:videoId>
+  <yt:channelId>UC_CzsS7UTjcxJ-xXp1ftxtA</yt:channelId>
+  <title>[Podcast] Is It Still Worth Learning to Code in the Age of AI?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=8LkGYz-yUhQ"/>
+  <author>
+   <name>Sebastian Raschka</name>
+   <uri>https://www.youtube.com/channel/UC_CzsS7UTjcxJ-xXp1ftxtA</uri>
+  </author>
+  <published>2026-12-22T04:29:14+00:00</published>
+  <updated>2026-12-22T09:38:35+00:00</updated>
+  <media:group>
+   <media:title>[Podcast] Is It Still Worth Learning to Code in the Age of AI?</media:title>
+   <media:content url="https://www.youtube.com/v/8LkGYz-yUhQ?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/8LkGYz-yUhQ/hqdefault.jpg" width="480" height="360"/>
+   <media:description>I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me, “Is it still worth learning to code?”
+
+Now, I’m always a bit hesitant to give advice. What worked for me when I learned to program doesn’t necessarily apply to someone starting out today. (I guess what I’m trying to say is that I’m afraid of giving bad advice.)
+
+In this particular case, though, my answer is yes. And I use coding agents all the time myself, for example, when I update my website.
+
+For one thing, I find it very useful to be able to read other people’s code. And as much as I like drawing LLM architecture figures, sometimes the few lines of code that implement an attention sink tell me more than a whole page of text and a figure.
+
+My short note on learning to code with agents
+https://sebastianraschka.com/blog/2026/learning-to-code-with-agents.html
+
+Chapters
+00:00 A question from a book club
+00:56 How coding experience helps me work with agents
+02:02 What a few lines of code can teach you about LLMs
+03:22 How I’d split my time between studying and building
+
+Build a Reasoning Model (From Scratch)
+https://sebastianraschka.com/reasoning-from-scratch/
+
+Subscribe to Ahead of AI
+https://magazine.sebastianraschka.com/</media:description>
+   <media:community>
+    <media:starRating count="86" average="5.00" min="1" max="5"/>
+    <media:statistics views="4893"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:h8BWBNyeZhQ</id>
+  <yt:videoId>h8BWBNyeZhQ</yt:videoId>
+  <yt:channelId>UC_CzsS7UTjcxJ-xXp1ftxtA</yt:channelId>
+  <title>[Podcast] Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=h8BWBNyeZhQ"/>
+  <author>
+   <name>Sebastian Raschka</name>
+   <uri>https://www.youtube.com/channel/UC_CzsS7UTjcxJ-xXp1ftxtA</uri>
+  </author>
+  <published>2026-12-22T04:28:44+00:00</published>
+  <updated>2026-12-22T08:45:05+00:00</updated>
+  <media:group>
+   <media:title>[Podcast] Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap</media:title>
+   <media:content url="https://www.youtube.com/v/h8BWBNyeZhQ?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/h8BWBNyeZhQ/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Hi, I’m Sebastian Raschka. Welcome to the first episode of Ahead of AI to Go!
+
+I’m planning to experiment a bit with this podcast. But to start with, I thought I’d tell you a few short technical tales from my Ahead of AI articles in case you’d like to learn something on your way to work or while you’re out for a walk.
+
+For example, when Qwen4 came out, I thought I had a pretty good idea of how much RAM I’d need to run it on my DGX Spark. I’d already run Qwen3.6, and both models have 35B-A3B in their names. Well, just loading Qwen4 took about 12 GB more. And I hadn’t even entered a prompt yet.
+
+I also talk about looped transformers and how I estimated the gap between open-weight and proprietary LLMs.
+
+On a more personal note, I’ve been trying to do a bit less multitasking. So in the morning, I make myself a cup of tea and try to spend 45 minutes just reading. (I do have an AI agent that puts the articles on my e-reader.)
+
+My December 2026 LLM Research Roundup, including the figures and measurements
+https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4
+
+Chapters
+00:00 Welcome to Ahead of AI to Go
+02:32 Qwen4 on the DGX Spark
+04:18 Why Qwen4 needs more memory
+07:42 The LLM Memory Calculator
+10:12 How Inkling 2 Mini loops through its layers
+13:31 How Amazon Ergo compares with Kimi
+15:04 How far behind are open-weight models?
+20:03 DeepSeek V4.1 Flash and the cost per task
+22:11 More releases in the LLM Architecture Gallery
+22:39 On a personal note · Reading and attention
+25:45 Thanks for listening
+
+LLM Architecture Gallery
+https://sebastianraschka.com/llm-architecture-gallery/
+
+LLM Memory Calculator
+https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/
+
+Coding the KV Cache in LLMs
+https://sebastianraschka.com/blog/2025/coding-the-kv-cache-in-llms.html
+
+GPT-6 Astra, Looped Transformers, and Hidden Reasoning
+https://magazine.sebastianraschka.com/p/gpt-6-astra-looped-transformers-and
+
+Inkling 2 Mini
+https://sebastianraschka.com/blog/2026/inkling-2-mini-base-looped-transformer.html
+
+How far behind are open-weight models?
+https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html
+
+Kimi K3.1 Pro vs. DeepSeek V4.1 Flash
+https://sebastianraschka.com/blog/2026/kimi-k3-1-pro-vs-deepseek-v4-1-flash.html
+
+Ahead of AI
+https://magazine.sebastianraschka.com/
+
+Build a Large Language Model (From Scratch)
+https://sebastianraschka.com/llms-from-scratch/
+
+Build a Reasoning Model (From Scratch)
+https://sebastianraschka.com/reasoning-from-scratch/</media:description>
+   <media:community>
+    <media:starRating count="32" average="5.00" min="1" max="5"/>
+    <media:statistics views="1243"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
   <id>yt:video:msp69FR5NZs</id>
   <yt:videoId>msp69FR5NZs</yt:videoId>
   <yt:channelId>UC_CzsS7UTjcxJ-xXp1ftxtA</yt:channelId>
@@ -60,7 +181,7 @@
 1:19:41 Bonus exercises and next steps</media:description>
    <media:community>
     <media:starRating count="296" average="5.00" min="1" max="5"/>
-    <media:statistics views="26745"/>
+    <media:statistics views="26884"/>
    </media:community>
   </media:group>
  </entry>
@@ -120,57 +241,7 @@
 1:45:43 Next steps and distillation</media:description>
    <media:community>
     <media:starRating count="178" average="5.00" min="1" max="5"/>
-    <media:statistics views="14574"/>
-   </media:community>
-  </media:group>
- </entry>
- <entry>
-  <id>yt:video:zz3UKkyKU7o</id>
-  <yt:videoId>zz3UKkyKU7o</yt:videoId>
-  <yt:channelId>UC_CzsS7UTjcxJ-xXp1ftxtA</yt:channelId>
-  <title>How LLM self-refinement works</title>
-  <link rel="alternate" href="https://www.youtube.com/shorts/zz3UKkyKU7o"/>
-  <author>
-   <name>Sebastian Raschka</name>
-   <uri>https://www.youtube.com/channel/UC_CzsS7UTjcxJ-xXp1ftxtA</uri>
-  </author>
-  <published>2026-10-07T05:11:11+00:00</published>
-  <updated>2026-11-30T04:56:21+00:00</updated>
-  <media:group>
-   <media:title>How LLM self-refinement works</media:title>
-   <media:content url="https://www.youtube.com/v/zz3UKkyKU7o?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
-   <media:thumbnail url="https://i3.ytimg.com/vi/zz3UKkyKU7o/hqdefault.jpg" width="480" height="360"/>
-   <media:description>Self-refinement asks an LLM to generate an answer, critique it, and use that critique to revise its response. Here, I walk through the process with a simple math example.
-
-An excerpt from my reasoning model series: https://www.youtube.com/watch?v=Kh9mqTzjuEQ&amp;list=PLfrHAQCRxtUs&amp;index=1</media:description>
-   <media:community>
-    <media:starRating count="19" average="5.00" min="1" max="5"/>
-    <media:statistics views="891"/>
-   </media:community>
-  </media:group>
- </entry>
- <entry>
-  <id>yt:video:WnjnqVxD6Ho</id>
-  <yt:videoId>WnjnqVxD6Ho</yt:videoId>
-  <yt:channelId>UC_CzsS7UTjcxJ-xXp1ftxtA</yt:channelId>
-  <title>How majority voting works for LLMs</title>
-  <link rel="alternate" href="https://www.youtube.com/shorts/WnjnqVxD6Ho"/>
-  <author>
-   <name>Sebastian Raschka</name>
-   <uri>https://www.youtube.com/channel/UC_CzsS7UTjcxJ-xXp1ftxtA</uri>
-  </author>
-  <published>2026-10-04T11:03:12+00:00</published>
-  <updated>2026-11-30T12:59:51+00:00</updated>
-  <media:group>
-   <media:title>How majority voting works for LLMs</media:title>
-   <media:content url="https://www.youtube.com/v/WnjnqVxD6Ho?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
-   <media:thumbnail url="https://i4.ytimg.com/vi/WnjnqVxD6Ho/hqdefault.jpg" width="480" height="360"/>
-   <media:description>Generate several responses to the same prompt, then select the most frequent final answer. I walk through a simple example and explain why this is easier for numeric answers than for free-form text.
-
-An excerpt from my reasoning model series: https://www.youtube.com/watch?v=Kh9mqTzjuEQ&amp;list=PLfrHAQCRxtUs&amp;index=1</media:description>
-   <media:community>
-    <media:starRating count="6" average="5.00" min="1" max="5"/>
-    <media:statistics views="595"/>
+    <media:statistics views="14616"/>
    </media:community>
   </media:group>
  </entry>
@@ -227,83 +298,8 @@ An excerpt from my reasoning model series: https://www.youtube.com/watch?v=Kh9mq
 1:22:33 MATH-500 results and training stability
 1:24:05 Memory requirements and next steps</media:description>
    <media:community>
-    <media:starRating count="337" average="5.00" min="1" max="5"/>
-    <media:statistics views="23662"/>
-   </media:community>
-  </media:group>
- </entry>
- <entry>
-  <id>yt:video:L2PUqHhB-ig</id>
-  <yt:videoId>L2PUqHhB-ig</yt:videoId>
-  <yt:channelId>UC_CzsS7UTjcxJ-xXp1ftxtA</yt:channelId>
-  <title>How top-p filters tokens</title>
-  <link rel="alternate" href="https://www.youtube.com/shorts/L2PUqHhB-ig"/>
-  <author>
-   <name>Sebastian Raschka</name>
-   <uri>https://www.youtube.com/channel/UC_CzsS7UTjcxJ-xXp1ftxtA</uri>
-  </author>
-  <published>2026-10-02T13:06:03+00:00</published>
-  <updated>2026-11-29T23:13:27+00:00</updated>
-  <media:group>
-   <media:title>How top-p filters tokens</media:title>
-   <media:content url="https://www.youtube.com/v/L2PUqHhB-ig?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
-   <media:thumbnail url="https://i1.ytimg.com/vi/L2PUqHhB-ig/hqdefault.jpg" width="480" height="360"/>
-   <media:description>Top-p sampling keeps the most likely tokens until their cumulative probability reaches a chosen threshold. I walk through an example with p = 0.8, then renormalize the retained probabilities so they sum to one.
-
-An excerpt from my reasoning model series: https://www.youtube.com/watch?v=Kh9mqTzjuEQ&amp;list=PLfrHAQCRxtUs&amp;index=1</media:description>
-   <media:community>
-    <media:starRating count="29" average="5.00" min="1" max="5"/>
-    <media:statistics views="916"/>
-   </media:community>
-  </media:group>
- </entry>
- <entry>
-  <id>yt:video:L0JQMS89qlY</id>
-  <yt:videoId>L0JQMS89qlY</yt:videoId>
-  <yt:channelId>UC_CzsS7UTjcxJ-xXp1ftxtA</yt:channelId>
-  <title>Where verifiable rewards for reasoning model training come from</title>
-  <link rel="alternate" href="https://www.youtube.com/shorts/L0JQMS89qlY"/>
-  <author>
-   <name>Sebastian Raschka</name>
-   <uri>https://www.youtube.com/channel/UC_CzsS7UTjcxJ-xXp1ftxtA</uri>
-  </author>
-  <published>2026-09-30T14:00:04+00:00</published>
-  <updated>2026-11-30T14:24:46+00:00</updated>
-  <media:group>
-   <media:title>Where verifiable rewards for reasoning model training come from</media:title>
-   <media:content url="https://www.youtube.com/v/L0JQMS89qlY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
-   <media:thumbnail url="https://i1.ytimg.com/vi/L0JQMS89qlY/hqdefault.jpg" width="480" height="360"/>
-   <media:description>A calculator gives us a reference answer to check an LLM’s response. In this example, a matching final answer receives a reward of 1, and a mismatch receives 0.
-
-An excerpt from my reasoning model series: https://www.youtube.com/watch?v=Kh9mqTzjuEQ&amp;list=PLfrHAQCRxtUs&amp;index=1</media:description>
-   <media:community>
-    <media:starRating count="7" average="5.00" min="1" max="5"/>
-    <media:statistics views="730"/>
-   </media:community>
-  </media:group>
- </entry>
- <entry>
-  <id>yt:video:hLWiGBqUjg0</id>
-  <yt:videoId>hLWiGBqUjg0</yt:videoId>
-  <yt:channelId>UC_CzsS7UTjcxJ-xXp1ftxtA</yt:channelId>
-  <title>How tokenizers turn text into numbers</title>
-  <link rel="alternate" href="https://www.youtube.com/shorts/hLWiGBqUjg0"/>
-  <author>
-   <name>Sebastian Raschka</name>
-   <uri>https://www.youtube.com/channel/UC_CzsS7UTjcxJ-xXp1ftxtA</uri>
-  </author>
-  <published>2026-09-28T12:00:19+00:00</published>
-  <updated>2026-11-30T23:44:20+00:00</updated>
-  <media:group>
-   <media:title>How tokenizers turn text into numbers</media:title>
-   <media:content url="https://www.youtube.com/v/hLWiGBqUjg0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
-   <media:thumbnail url="https://i1.ytimg.com/vi/hLWiGBqUjg0/hqdefault.jpg" width="480" height="360"/>
-   <media:description>A tokenizer splits text into tokens and maps them to numeric IDs. I walk through this process with the Qwen3 tokenizer, then show how decoding reconstructs the original text.
-
-An excerpt from my reasoning model series: https://www.youtube.com/watch?v=Kh9mqTzjuEQ&amp;list=PLfrHAQCRxtUs&amp;index=1</media:description>
-   <media:community>
-    <media:starRating count="6" average="5.00" min="1" max="5"/>
-    <media:statistics views="366"/>
+    <media:starRating count="340" average="5.00" min="1" max="5"/>
+    <media:statistics views="23713"/>
    </media:community>
   </media:group>
  </entry>
@@ -349,7 +345,7 @@ An excerpt from my reasoning model series: https://www.youtube.com/watch?v=Kh9mq
 1:07:35 Takeaways and next steps</media:description>
    <media:community>
     <media:starRating count="141" average="5.00" min="1" max="5"/>
-    <media:statistics views="11222"/>
+    <media:statistics views="11235"/>
    </media:community>
   </media:group>
  </entry>
@@ -374,7 +370,7 @@ An excerpt from my reasoning model series: https://www.youtube.com/watch?v=Kh9mq
 An excerpt from my reasoning model series: https://www.youtube.com/watch?v=Kh9mqTzjuEQ&amp;list=PLfrHAQCRxtUs&amp;index=1</media:description>
    <media:community>
     <media:starRating count="164" average="5.00" min="1" max="5"/>
-    <media:statistics views="3832"/>
+    <media:statistics views="3836"/>
    </media:community>
   </media:group>
  </entry>
@@ -400,33 +396,8 @@ An excerpt from my reasoning model series: https://www.youtube.com/watch?v=Kh9mq
 
 Article on coding an agent harness: https://magazine.sebastianraschka.com/p/components-of-a-coding-agent</media:description>
    <media:community>
-    <media:starRating count="164" average="5.00" min="1" max="5"/>
-    <media:statistics views="6700"/>
-   </media:community>
-  </media:group>
- </entry>
- <entry>
-  <id>yt:video:ENkJawv5vCk</id>
-  <yt:videoId>ENkJawv5vCk</yt:videoId>
-  <yt:channelId>UC_CzsS7UTjcxJ-xXp1ftxtA</yt:channelId>
-  <title>Do Looped Transformers Hide Chain of Thought?</title>
-  <link rel="alternate" href="https://www.youtube.com/shorts/ENkJawv5vCk"/>
-  <author>
-   <name>Sebastian Raschka</name>
-   <uri>https://www.youtube.com/channel/UC_CzsS7UTjcxJ-xXp1ftxtA</uri>
-  </author>
-  <published>2026-09-21T13:02:26+00:00</published>
-  <updated>2026-10-19T19:03:53+00:00</updated>
-  <media:group>
-   <media:title>Do Looped Transformers Hide Chain of Thought?</media:title>
-   <media:content url="https://www.youtube.com/v/ENkJawv5vCk?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
-   <media:thumbnail url="https://i2.ytimg.com/vi/ENkJawv5vCk/hqdefault.jpg" width="480" height="360"/>
-   <media:description>Looped transformers reuse the same layers for additional computation. In this clip, I discuss why this might lead to a more compact chain of thought, using a math-exam analogy.
-
-An excerpt from my longer video on looped transformers: https://www.youtube.com/watch?v=KT4n-z_4QJU</media:description>
-   <media:community>
-    <media:starRating count="7" average="5.00" min="1" max="5"/>
-    <media:statistics views="709"/>
+    <media:starRating count="165" average="5.00" min="1" max="5"/>
+    <media:statistics views="6718"/>
    </media:community>
   </media:group>
  </entry>
@@ -478,32 +449,7 @@ An excerpt from my longer video on looped transformers: https://www.youtube.com/
 1:36:50 Next steps and self-refinement</media:description>
    <media:community>
     <media:starRating count="213" average="5.00" min="1" max="5"/>
-    <media:statistics views="16449"/>
-   </media:community>
-  </media:group>
- </entry>
- <entry>
-  <id>yt:video:IcFX0JJcumo</id>
-  <yt:videoId>IcFX0JJcumo</yt:videoId>
-  <yt:channelId>UC_CzsS7UTjcxJ-xXp1ftxtA</yt:channelId>
-  <title>Different Tokens, Different Compute in LLMs</title>
-  <link rel="alternate" href="https://www.youtube.com/shorts/IcFX0JJcumo"/>
-  <author>
-   <name>Sebastian Raschka</name>
-   <uri>https://www.youtube.com/channel/UC_CzsS7UTjcxJ-xXp1ftxtA</uri>
-  </author>
-  <published>2026-09-18T18:39:30+00:00</published>
-  <updated>2026-11-30T06:15:50+00:00</updated>
-  <media:group>
-   <media:title>Different Tokens, Different Compute in LLMs</media:title>
-   <media:content url="https://www.youtube.com/v/IcFX0JJcumo?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
-   <media:thumbnail url="https://i2.ytimg.com/vi/IcFX0JJcumo/hqdefault.jpg" width="480" height="360"/>
-   <media:description>In Mixture-of-Recursions, a learned router decides which tokens continue through additional passes of the same transformer layers. Some tokens take one pass, others two or three.
-
-An excerpt from my longer video on looped transformers: https://www.youtube.com/watch?v=KT4n-z_4QJU</media:description>
-   <media:community>
-    <media:starRating count="17" average="5.00" min="1" max="5"/>
-    <media:statistics views="2638"/>
+    <media:statistics views="16475"/>
    </media:community>
   </media:group>
  </entry>
@@ -561,7 +507,265 @@ An excerpt from my longer video on looped transformers: https://www.youtube.com/
 1:25:30 Summary and next steps</media:description>
    <media:community>
     <media:starRating count="283" average="5.00" min="1" max="5"/>
-    <media:statistics views="22173"/>
+    <media:statistics views="22208"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:BJua0yjO5dk</id>
+  <yt:videoId>BJua0yjO5dk</yt:videoId>
+  <yt:channelId>UC_CzsS7UTjcxJ-xXp1ftxtA</yt:channelId>
+  <title>Build A Reasoning Model From Scratch 2: Loading a Base Model, Text Generation, and KV Caching</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=BJua0yjO5dk"/>
+  <author>
+   <name>Sebastian Raschka</name>
+   <uri>https://www.youtube.com/channel/UC_CzsS7UTjcxJ-xXp1ftxtA</uri>
+  </author>
+  <published>2026-09-06T11:05:33+00:00</published>
+  <updated>2026-11-29T15:30:56+00:00</updated>
+  <media:group>
+   <media:title>Build A Reasoning Model From Scratch 2: Loading a Base Model, Text Generation, and KV Caching</media:title>
+   <media:content url="https://www.youtube.com/v/BJua0yjO5dk?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/BJua0yjO5dk/hqdefault.jpg" width="480" height="360"/>
+   <media:description>The second video in the Build A Reasoning Model (From Scratch) series illustrates how to load a pre-trained model, how LLM text generation works, and how to make it more efficient with KV caching. (These are the basics to get started, later videos will revisit text-generation with sampling in more detail.)
+
+- Reasoning playlist: https://www.youtube.com/watch?v=Kh9mqTzjuEQ&amp;list=PLfrHAQCRxtUs
+- Reasoning Book: https://mng.bz/Nwr7 (Manning) &amp; https://amzn.to/4aAKiFY (Amazon)
+- Reasoning GitHub repo: https://github.com/rasbt/reasoning-from-scratch
+- Reasoning From Scratch Playlist: https://www.youtube.com/playlist?list=PLfrHAQCRxtUs
+
+Other resources mentioned in the video:
+
+- LLMs from Scratch book: https://amzn.to/4fqvn0D
+- LLMs from Scratch repo: https://github.com/rasbt/LLMs-from-scratch
+- LLMs from Scratch playlist: https://www.youtube.com/watch?v=yAcWnfsZhzo&amp;list=PLTKMiZHVd_2IIEsoJrWACkIxLRdfMlw11&amp;index=1
+
+- MPS bug article: https://scottkirila.studio.site/blog/kernel-bug
+- BPE from scratch: https://github.com/rasbt/LLMs-from-scratch/tree/main/ch02/05_bpe-from-scratch
+- KV cache from scratch https://magazine.sebastianraschka.com/p/coding-the-kv-cache-in-llms
+
+00:00 Introduction and reasoning model demo
+01:55 How to work through the book
+05:00 Chapter 2 overview
+08:25 Checking PyTorch and hardware support
+10:26 Apple silicon and MPS caveats
+15:00 Cloud GPU options
+16:08 Tokens and tokenization
+18:20 Qwen3 and the Reasoning From Scratch package
+23:05 Encoding and decoding text
+26:24 Downloading weights and selecting a device
+31:01 Loading the pretrained Qwen3 model
+34:32 How LLMs generate text
+36:47 Input tensors and batch dimensions
+41:48 Running the model in inference mode
+44:11 Logits and next-token predictions
+49:21 Greedy decoding with argmax
+52:28 Building a streaming text generator
+01:01:28 Generating text and handling end-of-sequence tokens
+01:06:00 Benchmarking text generation
+01:14:34 How KV caching works
+01:17:22 Adding KV caching and measuring the speedup
+01:24:31 Model compilation with torch.compile
+01:30:33 Combining compilation with KV caching
+01:32:53 Comparing CPU and GPU performance
+01:35:32 Recap and next steps</media:description>
+   <media:community>
+    <media:starRating count="385" average="5.00" min="1" max="5"/>
+    <media:statistics views="26638"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:KT4n-z_4QJU</id>
+  <yt:videoId>KT4n-z_4QJU</yt:videoId>
+  <yt:channelId>UC_CzsS7UTjcxJ-xXp1ftxtA</yt:channelId>
+  <title>OpenAI Astra and Recurrent Depth / Looped Transformers</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=KT4n-z_4QJU"/>
+  <author>
+   <name>Sebastian Raschka</name>
+   <uri>https://www.youtube.com/channel/UC_CzsS7UTjcxJ-xXp1ftxtA</uri>
+  </author>
+  <published>2026-09-02T23:10:00+00:00</published>
+  <updated>2026-10-04T09:16:00+00:00</updated>
+  <media:group>
+   <media:title>OpenAI Astra and Recurrent Depth / Looped Transformers</media:title>
+   <media:content url="https://www.youtube.com/v/KT4n-z_4QJU?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/KT4n-z_4QJU/hqdefault.jpg" width="480" height="360"/>
+   <media:description>A short video explaining the rumored recurrent depth (looped transformer) architectural design in OpenAI's new (upcoming) Astra model.
+
+In particular, I discuss what looped transformers are and go over the related literature.
+
+UPDATE: Expanding on the video, I also put together a longer write-up on the topic: https://magazine.sebastianraschka.com/p/gpt-6-astra-looped-transformers-and
+
+Other links and references
+
+The Information article on OpenAI Astra:
+https://www.theinformation.com/articles/secret-technique-behind-openais-astra-model-sparks-security-concerns
+
+Looped depth sharing explainer:
+https://sebastianraschka.com/llm-architecture-gallery/looped-depth-sharing/
+
+LLM Architecture Gallery:
+https://www.sebastianraschka.com/llm-architecture-gallery/
+
+Nanbeige4.2-3B technical report:
+https://arxiv.org/abs/2607.22083
+
+Mixture-of-Recursions:
+https://arxiv.org/abs/2507.10524
+
+Universal Transformers:
+https://arxiv.org/abs/1807.03819
+
+Scaling up Test-Time Compute with Latent Reasoning:
+https://arxiv.org/abs/2502.05171
+
+00:00 OpenAI Astra and the Recurrent-Depth Rumor
+01:37 Claims About Recurrent Depth
+03:02 Nanbeige4.2-3B’s Looped Transformer
+05:21 Why Reuse the Same Layers?
+07:43 Training From Scratch vs. Retrofitting
+09:47 Why Use Two Passes?
+10:35 KV-Cache Implications
+12:00 Mixture-of-Recursions and Dynamic Depth
+16:18 Validation-Loss Comparison
+18:16 Attention and KV Caching With Dynamic Depth
+19:55 Recurrent Depth and Chain of Thought
+23:26 Recursive Self-Improvement
+24:27 Universal Transformers
+25:27 Latent Reasoning With Recurrent Depth
+27:09 Summary
+
+Corrections:
+3:09 I incorrectly said that Nanbeige was developed in India. Nanbeige4.2-3B was developed by Nanbeige LLM Lab and Boss Zhipin in China. I had confused it with Sarvam AI, which is based in India.
+
+If you enjoyed this video, I also write about LLM research and model architectures in my Ahead of AI newsletter:
+https://magazine.sebastianraschka.com/</media:description>
+   <media:community>
+    <media:starRating count="1361" average="5.00" min="1" max="5"/>
+    <media:statistics views="129895"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:Kh9mqTzjuEQ</id>
+  <yt:videoId>Kh9mqTzjuEQ</yt:videoId>
+  <yt:channelId>UC_CzsS7UTjcxJ-xXp1ftxtA</yt:channelId>
+  <title>Build A Reasoning Model From Scratch 1: Motivation &amp; Code Setup</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=Kh9mqTzjuEQ"/>
+  <author>
+   <name>Sebastian Raschka</name>
+   <uri>https://www.youtube.com/channel/UC_CzsS7UTjcxJ-xXp1ftxtA</uri>
+  </author>
+  <published>2026-08-30T11:30:10+00:00</published>
+  <updated>2026-11-29T15:30:58+00:00</updated>
+  <media:group>
+   <media:title>Build A Reasoning Model From Scratch 1: Motivation &amp; Code Setup</media:title>
+   <media:content url="https://www.youtube.com/v/Kh9mqTzjuEQ?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/Kh9mqTzjuEQ/hqdefault.jpg" width="480" height="360"/>
+   <media:description>This video explains the relationship between conventional LLMs and reasoning models (and agents), philosophizes a about &quot;from scratch&quot; approaches, and explains how to install Python &amp; PyTorch requirements with uv.
+
+- Reasoning playlist: https://www.youtube.com/watch?v=Kh9mqTzjuEQ&amp;list=PLfrHAQCRxtUs
+- Reasoning Book: https://amzn.to/4aAKiFY
+- Reasoning GitHub repo: https://github.com/rasbt/reasoning-from-scratch
+- Reasoning effort article: https://magazine.sebastianraschka.com/p/controlling-reasoning-effort-in-llms
+
+- LLMs from Scratch book: https://amzn.to/4fqvn0D
+- LLMs from Scratch repo: https://github.com/rasbt/LLMs-from-scratch
+- LLMs from Scratch playlist: https://www.youtube.com/watch?v=yAcWnfsZhzo&amp;list=PLTKMiZHVd_2IIEsoJrWACkIxLRdfMlw11&amp;index=1
+
+0:00 Introduction
+1:16 From conventional LLMs to reasoning models
+2:54 Reasoning models and agent harnesses
+4:00 Why implement models from scratch?
+8:23 Learning resources and books
+11:42 What this video series covers
+14:23 Controlling reasoning effort in modern LLMs
+17:19 Which video series should you start with?
+18:18 Setting up the code environment
+19:45 Cloning the GitHub repository
+20:40 Installing the dependencies with pip or uv
+27:19 Running the code in JupyterLab
+28:34 Troubleshooting Python environments
+30:33 Checking CUDA and Apple Silicon support
+32:43 Do you need a GPU?
+34:30 Using a remote GPU with VS Code
+39:35 Fixing CUDA and PyTorch issues
+41:50 Questions and what comes next</media:description>
+   <media:community>
+    <media:starRating count="1230" average="5.00" min="1" max="5"/>
+    <media:statistics views="62797"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:tLv7qRWFMlw</id>
+  <yt:videoId>tLv7qRWFMlw</yt:videoId>
+  <yt:channelId>UC_CzsS7UTjcxJ-xXp1ftxtA</yt:channelId>
+  <title>How Claude's Text Watermarking Works</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=tLv7qRWFMlw"/>
+  <author>
+   <name>Sebastian Raschka</name>
+   <uri>https://www.youtube.com/channel/UC_CzsS7UTjcxJ-xXp1ftxtA</uri>
+  </author>
+  <published>2026-08-19T01:41:04+00:00</published>
+  <updated>2026-10-05T07:25:50+00:00</updated>
+  <media:group>
+   <media:title>How Claude's Text Watermarking Works</media:title>
+   <media:content url="https://www.youtube.com/v/tLv7qRWFMlw?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/tLv7qRWFMlw/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Link to transcript: https://magazine.sebastianraschka.com/p/claude-watermarking
+Link to the slides: https://sebastianraschka.com/pdf/slides/2026-08-18-claude-watermarking.pdf
+
+This video explains how Anthropic's text watermarking for Claude works. In particular, it explains how the next-token sampling process in LLMs work, and how this is modified to implement the watermarking technique. A thorough understanding of the watermarking is useful because it helps us understand the implementation shortcomings as well.
+
+0:00 How Claude's Text Watermarking Works
+5:38 How LLM Text Generation Works
+11:39 How Next-Token Sampling Works
+16:19 From Sampling to Watermarking
+18:23 Random Seeds and Deterministic Sampling
+20:03 How the Watermarking Key Works
+24:45 Where the Watermark Is Applied
+26:13 How Watermark Detection Works
+28:00 How to Remove a Watermark
+30:17 How the Watermark Scoring Function Works
+31:18 SynthID Text and Tournament Sampling
+34:33 Random Watermarking Functions
+36:36 Tournament Sampling Step by Step
+39:18 Detecting Watermarks Without Rerunning the LLM
+43:26 Watermarking Summary and Limitations
+44:34 What This Means for AI-Generated Text
+47:13 Final Thoughts
+
+Check out my website for more articles and resources on LLMs: https://sebastianraschka.com</media:description>
+   <media:community>
+    <media:starRating count="500" average="5.00" min="1" max="5"/>
+    <media:statistics views="21396"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:7KDW-VOEUOI</id>
+  <yt:videoId>7KDW-VOEUOI</yt:videoId>
+  <yt:channelId>UC_CzsS7UTjcxJ-xXp1ftxtA</yt:channelId>
+  <title>Build A Reasoning Model (From Scratch), Page 198</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=7KDW-VOEUOI"/>
+  <author>
+   <name>Sebastian Raschka</name>
+   <uri>https://www.youtube.com/channel/UC_CzsS7UTjcxJ-xXp1ftxtA</uri>
+  </author>
+  <published>2026-07-19T16:33:50+00:00</published>
+  <updated>2026-12-20T14:47:54+00:00</updated>
+  <media:group>
+   <media:title>Build A Reasoning Model (From Scratch), Page 198</media:title>
+   <media:content url="https://www.youtube.com/v/7KDW-VOEUOI?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/7KDW-VOEUOI/hqdefault.jpg" width="480" height="360"/>
+   <media:description>In listing 6.5 on page 198 of Build a Reasoning Model (From Scratch), torch.manual_seed(0) should be torch.manual_seed(5).
+
+This correction is needed to reproduce the generated response and the corresponding log-probability outputs later in Chapter 6. Future printings will include the correction.</media:description>
+   <media:community>
+    <media:starRating count="112" average="5.00" min="1" max="5"/>
+    <media:statistics views="6622"/>
    </media:community>
   </media:group>
  </entry>

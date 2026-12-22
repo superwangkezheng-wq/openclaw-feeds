@@ -11,6 +11,109 @@
  </author>
  <published>2025-07-23T22:22:35+00:00</published>
  <entry>
+  <id>yt:video:RSDF8r9eUB4</id>
+  <yt:videoId>RSDF8r9eUB4</yt:videoId>
+  <yt:channelId>UCIDll3SRcbHwwcXbrwvBZNw</yt:channelId>
+  <title>Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6【AI 早报 2026-12-22】</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=RSDF8r9eUB4"/>
+  <author>
+   <name>橘鸦Juya</name>
+   <uri>https://www.youtube.com/channel/UCIDll3SRcbHwwcXbrwvBZNw</uri>
+  </author>
+  <published>2026-12-22T02:10:48+00:00</published>
+  <updated>2026-12-22T14:27:06+00:00</updated>
+  <media:group>
+   <media:title>Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6【AI 早报 2026-12-22】</media:title>
+   <media:content url="https://www.youtube.com/v/RSDF8r9eUB4?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/RSDF8r9eUB4/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Intro 00:00
+
+Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6 00:03
+https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+
+OpenAI 推出 Voyager 计划与首款前沿模型 GPT-Ada 00:30
+https://openai.com/zh-Hans-CN/index/voyager/
+https://openai.com/index/gpt-ada-physics
+https://deploymentsafety.openai.com/gpt-ada
+https://github.com/openai/jillclimb
+
+OpenAI 推出网络安全模型 GPT-6.2 Cyber 01:03
+https://openai.com/index/introducing-gpt-6-2-cyber/
+https://openai.com/daybreak/access/
+
+Anthropic 完成 AI 自我改进限速试点：Model 8 试行 14 天等待期 01:20
+https://www.anthropic.com/news/piloting-a-speed-limit
+https://www.anthropic.com/document/model-8-waiting-period-policy
+https://x.com/AnthropicAI/status/2135163825662177436
+
+Google 推出 Google Antigravity 原生移动应用 01:45
+https://play.google.com/store/apps/details?id=com.google.android.apps.antigravity
+https://x.com/_mohansolo/status/2135072489416048738
+
+报道称 DeepSeek 网页和 App 端将首次推出按量计费 01:57
+https://mp.weixin.qq.com/s/NGSsqwZoQQSNb6f21ZVYuQ
+
+Claude 推出节日用量活动，符合条件用户自动获最高 2 倍用量 02:17
+https://support.claude.com/en/articles/19096155
+https://x.com/ClaudeDevs/status/2135099285721289000
+
+腾讯混元轻量级模型 Hy4.1 flash 开放公测申请 02:34
+https://mp.weixin.qq.com/s/URURdBeEfEbU5AUZYgT4sw
+
+World Labs 分享 Martel 研究，从单图生成持久 3D 世界 02:52
+https://worldlabs.ai/blog/martel
+
+Mistral 发布 Voxtral 3.1 转录与语音模型并公开预览 03:12
+https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family
+
+Jina AI 发布 jina-embeddings-v5.1-omni 03:28
+https://jina.ai/news/jina-embeddings-v5-1-omni-stronger-image-audio-and-video-embeddings-at-the-same-size/
+
+Kiro 向 12 月付费个人订阅用户赠送 1 万积分 03:36
+https://kiro.dev/2026/holiday-terms/?sc_channel=sm&amp;sc_publisher=TWITTER&amp;sc_country=global&amp;sc_geo=GLOBAL&amp;sc_outcome=awareness&amp;trk=kiro
+
+JFrog 报告约 9100 个恶意 Skills 混入 skills.sh 榜单 03:49
+https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/
+https://github.com/vercel-labs/skills/issues/3236
+
+OpenAI 推出密码学可信访问试点 Daybreak for Cryptography 04:06
+https://x.com/fouadmatin/status/2135116661737111860
+https://x.com/sama/status/2135179055028662577
+
+Meta 推出 Muse Network 并开放 spaces 分享 04:19
+https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/
+https://muse.ai/blog/how-we-built-muse-network
+
+美团推出基于 Personal Agent 架构的新版 AI 助手小美 04:31
+https://apps.apple.com/cn/app/%E5%B0%8F%E7%BE%8E-%E7%BE%8E%E5%9B%A2%E6%97%97%E4%B8%8Bai%E5%8A%A9%E6%89%8B/id6748377336
+
+Anthropic 发布技术报告，披露 Claude 对齐训练与评估方法 04:44
+https://alignment.anthropic.com/training/interventions/
+https://alignment.anthropic.com/training/evaluations/
+
+MiniMax 发布 Chip First Exam 模拟芯片基准 05:02
+https://chipfirstexam.ai/
+
+Anthropic 发布 “Claude 宪法” v2，新增多 agent 协作规范 05:19
+https://www.anthropic.com/news/updating-claudes-constitution
+https://www.anthropic.com/constitution
+https://alignment.anthropic.com/training/interventions/
+
+Tibo 称 GPT-6.3 Astra 需求快速增长，否认模型被削弱 05:37
+https://x.com/thsottiaux/status/2134916389551132815
+
+报道称 OpenAI 正在开发 ChatGPT 忠诚度计划 Persimmon 05:57
+https://www.testingcatalog.com/openai-prepares-loyalty-rewards-for-chatgpt-plus-and-pro/
+
+报道称小米 MiMo 大模型谋求独立融资 06:16
+https://mp.weixin.qq.com/s/RW-XSTiSz3iElTfHb3-vFQ</media:description>
+   <media:community>
+    <media:starRating count="25" average="5.00" min="1" max="5"/>
+    <media:statistics views="864"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
   <id>yt:video:xmCICFdeaKY</id>
   <yt:videoId>xmCICFdeaKY</yt:videoId>
   <yt:channelId>UCIDll3SRcbHwwcXbrwvBZNw</yt:channelId>
@@ -21,7 +124,7 @@
    <uri>https://www.youtube.com/channel/UCIDll3SRcbHwwcXbrwvBZNw</uri>
   </author>
   <published>2026-12-21T01:34:39+00:00</published>
-  <updated>2026-12-21T02:05:39+00:00</updated>
+  <updated>2026-12-22T07:25:57+00:00</updated>
   <media:group>
    <media:title>OpenAI 披露 EIM1 智能体团队异常行为【AI 早报 2026-12-21】</media:title>
    <media:content url="https://www.youtube.com/v/xmCICFdeaKY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -72,7 +175,7 @@ OpenAI 据称被要求将芯片贷款期限缩至最短 3 年 03:32
 https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/</media:description>
    <media:community>
     <media:starRating count="14" average="5.00" min="1" max="5"/>
-    <media:statistics views="732"/>
+    <media:statistics views="856"/>
    </media:community>
   </media:group>
  </entry>
@@ -127,7 +230,7 @@ Google DeepMind 工程师介绍 Gemini 产品线分工 01:58
 https://x.com/_philschmid/status/2134105894296444929</media:description>
    <media:community>
     <media:starRating count="16" average="5.00" min="1" max="5"/>
-    <media:statistics views="837"/>
+    <media:statistics views="863"/>
    </media:community>
   </media:group>
  </entry>
@@ -234,7 +337,7 @@ DeepSeek 员工解释 V4.1-Flash-1214 采用 Claude Code 跑分原因 05:27
 https://x.com/tianyi/status/2133951673626144982</media:description>
    <media:community>
     <media:starRating count="21" average="5.00" min="1" max="5"/>
-    <media:statistics views="1484"/>
+    <media:statistics views="1498"/>
    </media:community>
   </media:group>
  </entry>
@@ -249,7 +352,7 @@ https://x.com/tianyi/status/2133951673626144982</media:description>
    <uri>https://www.youtube.com/channel/UCIDll3SRcbHwwcXbrwvBZNw</uri>
   </author>
   <published>2026-12-18T01:39:41+00:00</published>
-  <updated>2026-12-18T07:15:57+00:00</updated>
+  <updated>2026-12-20T21:19:50+00:00</updated>
   <media:group>
    <media:title>Anthropic 公开 Claude 参与提出的数百项生物学猜想，资助科学家验证【AI 早报 2026-12-18】</media:title>
    <media:content url="https://www.youtube.com/v/a-mt_WCZwZ4?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -362,7 +465,7 @@ https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chi
 https://x.com/elonmusk/status/2133389870076936305</media:description>
    <media:community>
     <media:starRating count="16" average="5.00" min="1" max="5"/>
-    <media:statistics views="653"/>
+    <media:statistics views="656"/>
    </media:community>
   </media:group>
  </entry>
@@ -501,7 +604,7 @@ OpenAI 部分高管据称讨论春季上市 06:28
 https://x.com/theinformation/statu</media:description>
    <media:community>
     <media:starRating count="15" average="5.00" min="1" max="5"/>
-    <media:statistics views="1381"/>
+    <media:statistics views="1387"/>
    </media:community>
   </media:group>
  </entry>
@@ -633,7 +736,7 @@ Goodfire 完成 2 亿美元 C 轮融资，NEA 领投 06:12
 https://goodfire.com/blog/our-series-c</media:description>
    <media:community>
     <media:starRating count="27" average="5.00" min="1" max="5"/>
-    <media:statistics views="1352"/>
+    <media:statistics views="1360"/>
    </media:community>
   </media:group>
  </entry>
@@ -813,7 +916,7 @@ Claude 桌面应用据报出现 Merge Chat and Code 测试选项 02:15
 https://www.testingcatalog.com/anthropic-prepares-to-merge-chat-and-code-in-claude/</media:description>
    <media:community>
     <media:starRating count="21" average="5.00" min="1" max="5"/>
-    <media:statistics views="1003"/>
+    <media:statistics views="1004"/>
    </media:community>
   </media:group>
  </entry>
@@ -858,7 +961,7 @@ OpenAI 推迟公布首款消费级硬件，2027 年亮相 01:13
 https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/</media:description>
    <media:community>
     <media:starRating count="13" average="5.00" min="1" max="5"/>
-    <media:statistics views="963"/>
+    <media:statistics views="965"/>
    </media:community>
   </media:group>
  </entry>
@@ -937,7 +1040,7 @@ Anthropic 联合创始人 Tom Brown 宣布向美国儿童赠送股份 02:50
 https://x.com/NotTomBrown/status/2131402783832056235</media:description>
    <media:community>
     <media:starRating count="22" average="5.00" min="1" max="5"/>
-    <media:statistics views="1296"/>
+    <media:statistics views="1297"/>
    </media:community>
   </media:group>
  </entry>
@@ -1197,7 +1300,7 @@ https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-l
 https://www.businessinsider.com/anthropic-is-building-robots-in-house-deleted-job-posting-reveals-2026-12</media:description>
    <media:community>
     <media:starRating count="26" average="5.00" min="1" max="5"/>
-    <media:statistics views="1927"/>
+    <media:statistics views="1930"/>
    </media:community>
   </media:group>
  </entry>
@@ -1328,7 +1431,7 @@ https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/
 https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentat</media:description>
    <media:community>
     <media:starRating count="26" average="5.00" min="1" max="5"/>
-    <media:statistics views="1678"/>
+    <media:statistics views="1679"/>
    </media:community>
   </media:group>
  </entry>
@@ -1429,50 +1532,7 @@ DeepMind 据称做出自我改进 AI 后叫停，称暂无必要全闭环 03:58
 https://www.youtube.com/watch?v=oXqDllZfe5g</media:description>
    <media:community>
     <media:starRating count="26" average="5.00" min="1" max="5"/>
-    <media:statistics views="1556"/>
-   </media:community>
-  </media:group>
- </entry>
- <entry>
-  <id>yt:video:HuKl6fR2JYM</id>
-  <yt:videoId>HuKl6fR2JYM</yt:videoId>
-  <yt:channelId>UCIDll3SRcbHwwcXbrwvBZNw</yt:channelId>
-  <title>OpenCode 上线 SubQ Savant 1.4，支持 400 万上下文【AI 早报 2026-12-07】</title>
-  <link rel="alternate" href="https://www.youtube.com/watch?v=HuKl6fR2JYM"/>
-  <author>
-   <name>橘鸦Juya</name>
-   <uri>https://www.youtube.com/channel/UCIDll3SRcbHwwcXbrwvBZNw</uri>
-  </author>
-  <published>2026-12-07T00:30:12+00:00</published>
-  <updated>2026-12-10T10:24:45+00:00</updated>
-  <media:group>
-   <media:title>OpenCode 上线 SubQ Savant 1.4，支持 400 万上下文【AI 早报 2026-12-07】</media:title>
-   <media:content url="https://www.youtube.com/v/HuKl6fR2JYM?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
-   <media:thumbnail url="https://i1.ytimg.com/vi/HuKl6fR2JYM/hqdefault.jpg" width="480" height="360"/>
-   <media:description>Intro 00:00
-
-OpenCode 上线 SubQ Savant 1.4，支持 400 万上下文 00:08
-https://x.com/opencode/status/2129650503659483168
-
-MiniMax 推出 AI 助手 Bunny，已在 MiniMax Code 开放 00:18
-https://x.com/MiniMax_Code/status/2129555398558634484
-
-MiniMax 创始人：M3 失败后全公司转向大模型，M4 或为国内最好模型 00:28
-https://mp.weixin.qq.com/s/YID6kupZiGt030gAmuwd3A
-
-微软 CEO 纳德拉发文：AI 落地别只追最强模型，要按任务算性价比 00:44
-https://snscratchpad.com/posts/two-frontiers-of-intelligence/
-
-OpenCode 合并 Google AI Ultra 登录功能，仅限开发构建 01:00
-https://x.com/EvanOtero/status/2129387587781673245
-
-美国国家安全局据报考虑广泛限制 AI 企业借助 AI 开展密码学研究 01:12
-https://reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06
-https://anthropic.com/news/joint-statement-cryptography
-https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/</media:description>
-   <media:community>
-    <media:starRating count="16" average="5.00" min="1" max="5"/>
-    <media:statistics views="1106"/>
+    <media:statistics views="1557"/>
    </media:community>
   </media:group>
  </entry>

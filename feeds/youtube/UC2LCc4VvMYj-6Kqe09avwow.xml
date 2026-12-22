@@ -29,7 +29,7 @@
    <media:description>The shift from monolithic chips to multi-chiplet designs makes data movement much more complicated. AXI to UCIe bridges can connect two chiplets together if they need a non-coherent connection, but that approach runs out of steam quickly when more chiplets are involved and when coherency is required. Rick Bye, director of product management and marketing at Arteris, talks with Semiconductor Engineering about how networks on chip can be used to speed up data movement, to simplify that movement across multiple chiplets, and to enable bi-directional data flow with minimal real estate.</media:description>
    <media:community>
     <media:starRating count="17" average="5.00" min="1" max="5"/>
-    <media:statistics views="841"/>
+    <media:statistics views="865"/>
    </media:community>
   </media:group>
  </entry>
@@ -52,7 +52,7 @@
    <media:description>LLMs have two phases, prefill and decode. During prefill, you deposit tokens and discard all but the last one. During decode, you only process one at a time. That creates a big gap, which in turn impacts how much bandwidth is needed inside a chip at any point in time. Sharad Chole, chief scientist and co-founder of Expedera, talks with Semiconductor Engineering about how to close that gap and maximize resources in order to get the best throughput, why it's so critical to do this with a real workload, and why most models are turning into a mixture of experts approach.</media:description>
    <media:community>
     <media:starRating count="9" average="5.00" min="1" max="5"/>
-    <media:statistics views="674"/>
+    <media:statistics views="675"/>
    </media:community>
   </media:group>
  </entry>
@@ -67,7 +67,7 @@
    <uri>https://www.youtube.com/channel/UC2LCc4VvMYj-6Kqe09avwow</uri>
   </author>
   <published>2026-11-17T08:00:16+00:00</published>
-  <updated>2026-11-20T22:04:27+00:00</updated>
+  <updated>2026-12-20T15:56:57+00:00</updated>
   <media:group>
    <media:title>Physics Vs. Data</media:title>
    <media:content url="https://www.youtube.com/v/v5me-YHuHhc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -75,7 +75,7 @@
    <media:description>AI is driving the chip industry harder and faster than ever, requiring more decisions about everything from atomistic simulation to materials chemistry to the structural stability of a 3D architecture. The big question now is whether those decisions should be based on data or physics, or some combination of both. David Fried, chief AI officer and corporate vice president for Semiverse Solutions at Lam Research, talks with Semiconductor Engineering about different approaches to speed up simulations, how to account for process variability with angstrom-level accuracy, and how to optimize systems for different memories and packaging options.</media:description>
    <media:community>
     <media:starRating count="16" average="5.00" min="1" max="5"/>
-    <media:statistics views="1095"/>
+    <media:statistics views="1097"/>
    </media:community>
   </media:group>
  </entry>
@@ -90,7 +90,7 @@
    <uri>https://www.youtube.com/channel/UC2LCc4VvMYj-6Kqe09avwow</uri>
   </author>
   <published>2026-11-09T08:00:36+00:00</published>
-  <updated>2026-11-24T01:17:13+00:00</updated>
+  <updated>2026-12-20T15:30:21+00:00</updated>
   <media:group>
    <media:title>Memory In Physical AI</media:title>
    <media:content url="https://www.youtube.com/v/68oMarzN2xI?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -98,7 +98,7 @@
    <media:description>Humanoid robots, autonomous vehicles, and drones all share one thing in common — they can only function as long as the battery lasts. After that, they need to return to a charger. Today, in the case of humanoid robots, usefulness may only last a few hours per charge. So how can that time be extended? There's no simple answer because no single component will solve all problems, but the underlying basics remain the same — efficient processing, denser and faster memory, and optimized data movement between processors and memories. Frank Ferro, group director for product management at Cadence, talks with Semiconductor Engineering about why data hierarchies are so critical for physical AI, what can be done on the memory side to speed up read/write times, and how to maximize performance while keeping costs down.</media:description>
    <media:community>
     <media:starRating count="44" average="5.00" min="1" max="5"/>
-    <media:statistics views="2456"/>
+    <media:statistics views="2457"/>
    </media:community>
   </media:group>
  </entry>
@@ -113,7 +113,7 @@
    <uri>https://www.youtube.com/channel/UC2LCc4VvMYj-6Kqe09avwow</uri>
   </author>
   <published>2026-11-04T08:00:30+00:00</published>
-  <updated>2026-11-25T03:05:26+00:00</updated>
+  <updated>2026-12-20T15:00:30+00:00</updated>
   <media:group>
    <media:title>Accelerating Plug-And-Play Prototyping In Chiplet-Based Designs</media:title>
    <media:content url="https://www.youtube.com/v/lkPX3lINOX4?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -136,7 +136,7 @@
    <uri>https://www.youtube.com/channel/UC2LCc4VvMYj-6Kqe09avwow</uri>
   </author>
   <published>2026-10-21T07:00:31+00:00</published>
-  <updated>2026-12-18T22:48:18+00:00</updated>
+  <updated>2026-12-20T15:18:43+00:00</updated>
   <media:group>
    <media:title>Scaling Data Movement For Physical AI</media:title>
    <media:content url="https://www.youtube.com/v/tt5Xcjf9MVo?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -159,7 +159,7 @@
    <uri>https://www.youtube.com/channel/UC2LCc4VvMYj-6Kqe09avwow</uri>
   </author>
   <published>2026-09-16T07:00:28+00:00</published>
-  <updated>2026-12-19T00:06:53+00:00</updated>
+  <updated>2026-12-20T15:38:43+00:00</updated>
   <media:group>
    <media:title>Moving Test Data Faster</media:title>
    <media:content url="https://www.youtube.com/v/e1kYkeleQ5I?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -167,7 +167,7 @@
    <media:description>Increasingly complex chip designs require more test data than those developed at older nodes and on single planar dies. The challenge is moving all of that data through the system without slowing down the testing process. Vidya Neerkundar, director of DFT product management for Siemens EDA's Tessent Division, talks with Semiconductor Engineering about the different test options, which ones work best where, and how different standards impact the test process.</media:description>
    <media:community>
     <media:starRating count="10" average="5.00" min="1" max="5"/>
-    <media:statistics views="1471"/>
+    <media:statistics views="1473"/>
    </media:community>
   </media:group>
  </entry>
@@ -182,7 +182,7 @@
    <uri>https://www.youtube.com/channel/UC2LCc4VvMYj-6Kqe09avwow</uri>
   </author>
   <published>2026-09-09T07:00:00+00:00</published>
-  <updated>2026-12-01T00:43:20+00:00</updated>
+  <updated>2026-12-20T15:28:06+00:00</updated>
   <media:group>
    <media:title>The Intersection Of AI And Voice At The Edge</media:title>
    <media:content url="https://www.youtube.com/v/Bgmtn2tTby4?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -205,7 +205,7 @@
    <uri>https://www.youtube.com/channel/UC2LCc4VvMYj-6Kqe09avwow</uri>
   </author>
   <published>2026-09-08T07:00:26+00:00</published>
-  <updated>2026-11-25T01:27:04+00:00</updated>
+  <updated>2026-12-20T15:22:27+00:00</updated>
   <media:group>
    <media:title>Smart Outlier Detection</media:title>
    <media:content url="https://www.youtube.com/v/r3PFFZImWpA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -213,7 +213,7 @@
    <media:description>Nearly all leading-edge designs today are multi-die assemblies, which means that one defective die can render the entire device unusable. But not all dies that are deemed defective should be scrapped, and not all dies that pass inspection will behave as expected in the field, especially over time. Nir Sever, senior director of business development at proteanTecs, talks with Semiconductor Engineering about how to train machine learning models to identify outliers in context, replacing a rigid pass/fail decision tied to a spec with one that assesses its usefulness based on its behavior under real workloads in a complex system.</media:description>
    <media:community>
     <media:starRating count="7" average="5.00" min="1" max="5"/>
-    <media:statistics views="949"/>
+    <media:statistics views="950"/>
    </media:community>
   </media:group>
  </entry>
@@ -228,7 +228,7 @@
    <uri>https://www.youtube.com/channel/UC2LCc4VvMYj-6Kqe09avwow</uri>
   </author>
   <published>2026-08-25T07:00:31+00:00</published>
-  <updated>2026-11-30T07:23:31+00:00</updated>
+  <updated>2026-12-20T14:53:58+00:00</updated>
   <media:group>
    <media:title>Redefining Roles For Edge And Cloud AI</media:title>
    <media:content url="https://www.youtube.com/v/rrke8kXnsII?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -236,7 +236,7 @@
    <media:description>The rapid build-out of AI on the edge marks a fundamental shift in where intelligence is located, how much is included in devices, and the speed at which that intelligence can be applied to everyday problems. While the cloud will still be used for training large language models, the edge will include a collection of smaller, much more targeted language models. Nigel Drego, CTO and co-founder of Quadric, talks with Semiconductor Engineering about how edge AI will interact with the cloud in co-optimized systems, how the proliferation of edge AI will improve response time and reduce privacy concerns, and how quickly this market is expanding. [According to recent estimates, 100 billion models are being run locally on edge devices today.]</media:description>
    <media:community>
     <media:starRating count="14" average="5.00" min="1" max="5"/>
-    <media:statistics views="711"/>
+    <media:statistics views="712"/>
    </media:community>
   </media:group>
  </entry>
@@ -251,7 +251,7 @@
    <uri>https://www.youtube.com/channel/UC2LCc4VvMYj-6Kqe09avwow</uri>
   </author>
   <published>2026-07-27T07:00:06+00:00</published>
-  <updated>2026-10-11T12:46:22+00:00</updated>
+  <updated>2026-12-20T15:39:58+00:00</updated>
   <media:group>
    <media:title>AI Agent Orchestration For ASIC Autonomy</media:title>
    <media:content url="https://www.youtube.com/v/WMKiQUYQhnA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -259,7 +259,7 @@
    <media:description>The use of AI agents in chip design has been limited to small portions of the design flow. Engineers have been proceeding cautiously to understand how agents work, how to ensure they are delivering consistent results, and how different agents work together. The next step is to extend their role beyond just gluing together coding and tooling functions. Mehir Arora, head of engineering at ChipAgents, talks with Semiconductor Engineering about what happens when the role of AI agents is expanded to include semantics and physics, what's happens when agents work in parallel on different engineering problems, and what's needed to achieve a 10X or greater improvement in productivity.</media:description>
    <media:community>
     <media:starRating count="52" average="5.00" min="1" max="5"/>
-    <media:statistics views="2650"/>
+    <media:statistics views="2657"/>
    </media:community>
   </media:group>
  </entry>
@@ -274,7 +274,7 @@
    <uri>https://www.youtube.com/channel/UC2LCc4VvMYj-6Kqe09avwow</uri>
   </author>
   <published>2026-07-20T07:01:10+00:00</published>
-  <updated>2026-10-18T04:56:04+00:00</updated>
+  <updated>2026-12-20T15:51:13+00:00</updated>
   <media:group>
    <media:title>Verifying Networks On Chip</media:title>
    <media:content url="https://www.youtube.com/v/FZrYySrBLpA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -297,7 +297,7 @@
    <uri>https://www.youtube.com/channel/UC2LCc4VvMYj-6Kqe09avwow</uri>
   </author>
   <published>2026-07-14T07:01:10+00:00</published>
-  <updated>2026-10-15T05:01:55+00:00</updated>
+  <updated>2026-12-20T14:58:37+00:00</updated>
   <media:group>
    <media:title>AI Models On The Edge</media:title>
    <media:content url="https://www.youtube.com/v/LbgU5ybG4OY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -320,7 +320,7 @@
    <uri>https://www.youtube.com/channel/UC2LCc4VvMYj-6Kqe09avwow</uri>
   </author>
   <published>2026-06-24T07:00:34+00:00</published>
-  <updated>2026-11-24T20:25:47+00:00</updated>
+  <updated>2026-12-20T15:40:53+00:00</updated>
   <media:group>
    <media:title>How Far Left Can You Shift?</media:title>
    <media:content url="https://www.youtube.com/v/zV6Zq-FTzzg?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -343,7 +343,7 @@
    <uri>https://www.youtube.com/channel/UC2LCc4VvMYj-6Kqe09avwow</uri>
   </author>
   <published>2026-06-23T07:00:27+00:00</published>
-  <updated>2026-11-30T18:37:35+00:00</updated>
+  <updated>2026-12-20T15:23:34+00:00</updated>
   <media:group>
    <media:title>New USB Standards: Benefits And Incompatibilities</media:title>
    <media:content url="https://www.youtube.com/v/ROxK6uNQ2qk?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -351,7 +351,7 @@
    <media:description>Just because it's a standard doesn't mean everything will work together, and this is especially evident with conflicting USB standards. David Shin, senior product marketing manager at Cadence Design Systems, talks with Semiconductor Engineering about where incompatibilities can crop up, why it's so difficult to control the different versions, and what's behind all this confusion.</media:description>
    <media:community>
     <media:starRating count="23" average="5.00" min="1" max="5"/>
-    <media:statistics views="665"/>
+    <media:statistics views="666"/>
    </media:community>
   </media:group>
  </entry>
