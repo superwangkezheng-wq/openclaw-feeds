@@ -11,6 +11,79 @@
  </author>
  <published>2018-05-14T20:46:11+00:00</published>
  <entry>
+  <id>yt:video:4l7gFlo_YNw</id>
+  <yt:videoId>4l7gFlo_YNw</yt:videoId>
+  <yt:channelId>UCdp4_l1vPmpN-gDbUwhaRUQ</yt:channelId>
+  <title>How does HBM [High Bandwidth Memory] Work and How is it Made?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=4l7gFlo_YNw"/>
+  <author>
+   <name>Branch Education</name>
+   <uri>https://www.youtube.com/channel/UCdp4_l1vPmpN-gDbUwhaRUQ</uri>
+  </author>
+  <published>2026-12-22T20:23:41+00:00</published>
+  <updated>2026-12-22T20:45:47+00:00</updated>
+  <media:group>
+   <media:title>How does HBM [High Bandwidth Memory] Work and How is it Made?</media:title>
+   <media:content url="https://www.youtube.com/v/4l7gFlo_YNw?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/4l7gFlo_YNw/hqdefault.jpg" width="480" height="360"/>
+   <media:description>To learn more about how Micron memory and storage help enable AI at every level, visit: https://tinyurl.com/Micron-AI-data-center
+
+Interested in working with Micron to make cutting-edge memory and storage solutions? Work at Micron: https://tinyurl.com/Micron-Careers
+
+High Bandwidth Memory (HBM) and the DRAM sticks in your computer may seem similar, since they're both built from the same type of memory cell, but HBM is in a class of its own: the HBM feeding an AI processor has around 230 TIMES the bandwidth of two sticks of DDR5. However, it's also a LOT harder to manufacture. In this video, we explore just how HIGH bandwidth HBM really is, how it's made, and why it's so difficult and expensive to build.
+
+Each HBM4 stack has 12 DRAM dies, each only 40 micrometers thick.  They’re connected by more than 20,000 microscopic copper wires called Through-Silicon Vias, or TSVs, with solder bumps between each layer.   We'll see how this architecture can transfer so much data and run through the manufacturing processes step by step.  
+
+Table of Contents:
+00:00 – What is HBM?  Aligning microscopic holes.
+01:07 – 288 Gigabytes of High Bandwidth Memory
+01:26 – DDR5 vs GDDR6x vs HBM
+02:07 – What are Memory Channels?
+03:24 – 12 DRAM Dies connected by TSVs Through Silicon Vias
+05:06 – How is HBM Made?
+06:43 – HBM Stacking
+07:41 – Why is HBM So Difficult to Make? Yield
+08:31 – Micron Manufacturing
+ 
+We’re planning a series of videos on How AI Works. 
+Any contribution would greatly help make this series and keep it free. https://www.patreon.com/brancheducation 
+Branch Education Website: https://www.branch.education 
+Branch Education Facebook: https://www.facebook.com/BranchEducation/
+ 
+Key Branches from this video are: 
+How does DRAM Work? https://youtu.be/7J7X7aZvMXQ
+How do GPUs Work? https://youtu.be/h9Z4oGN89MU
+How do CPUs Work? https://youtu.be/16zrEPOsIcI
+
+Animation: Javohir Parpiyev, Shohruz Asrorov, Sherdil Davronov, Mike Radjabov
+Research, Script and Editing: Teddy Tablante
+Twitter: @teddytablante
+Modeling: Prakash Kakadiya
+Voice Over: Phil Lee
+Sound Design by Drilu: www.drilu.studio
+Sound Design and Mix: Luis Huesca
+ 
+Erratum:  
+
+References:
+Jun, H., et al. (2017). HBM (High Bandwidth Memory) DRAM Technology and Architecture. IEEE International Memory Workshop (IMW), 1–4.
+
+Lau, J. H. (2021). Semiconductor Advanced Packaging. Springer.
+
+JEDEC Solid State Technology Association. (2025). High Bandwidth Memory (HBM4) DRAM (Standard JESD270-4). JEDEC.
+
+NVIDIA Corporation. (2020). NVIDIA Ampere GA102 GPU Architecture [Whitepaper]. NVIDIA.
+
+Wikipedia contributors. &quot;High Bandwidth Memory&quot;. &quot;Through-silicon via&quot;. &quot;Dynamic random-access memory&quot;. &quot;Interposer&quot;. Wikipedia, The Free Encyclopedia, Visited December 21st 2026
+ 
+#HBM #AIMemory #MemoryPrices</media:description>
+   <media:community>
+    <media:starRating count="1777" average="5.00" min="1" max="5"/>
+    <media:statistics views="54174"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
   <id>yt:video:vDwLVl_A_Sk</id>
   <yt:videoId>vDwLVl_A_Sk</yt:videoId>
   <yt:channelId>UCdp4_l1vPmpN-gDbUwhaRUQ</yt:channelId>
@@ -98,8 +171,8 @@ Wikipedia contributors. “Adder (electronics)”. “Binary Multiplier”. “W
  
 #AIProcessor #Transistor #HowAIWorks</media:description>
    <media:community>
-    <media:starRating count="18581" average="5.00" min="1" max="5"/>
-    <media:statistics views="615562"/>
+    <media:starRating count="18713" average="5.00" min="1" max="5"/>
+    <media:statistics views="619874"/>
    </media:community>
   </media:group>
  </entry>
@@ -129,8 +202,8 @@ Subscribe for more 3D-animated explainers on how technology works.
 
 #binary #computers #cpu #transistors #engineering #shorts #brancheducation</media:description>
    <media:community>
-    <media:starRating count="1976" average="5.00" min="1" max="5"/>
-    <media:statistics views="37710"/>
+    <media:starRating count="1979" average="5.00" min="1" max="5"/>
+    <media:statistics views="37791"/>
    </media:community>
   </media:group>
  </entry>
@@ -186,8 +259,8 @@ Attribution: Cyberpunk Hovercar by Lionsharp Studios is licensed under Creative 
  
 #HardDrive #HDD #HowItWorks #Engineering #ComputerHardware</media:description>
    <media:community>
-    <media:starRating count="7586" average="5.00" min="1" max="5"/>
-    <media:statistics views="367768"/>
+    <media:starRating count="7588" average="5.00" min="1" max="5"/>
+    <media:statistics views="368078"/>
    </media:community>
   </media:group>
  </entry>
@@ -211,8 +284,8 @@ Attribution: Cyberpunk Hovercar by Lionsharp Studios is licensed under Creative 
 
 #Microchips #EUV #Engineering #HowItsMade #BranchEducation</media:description>
    <media:community>
-    <media:starRating count="23999" average="5.00" min="1" max="5"/>
-    <media:statistics views="791288"/>
+    <media:starRating count="24006" average="5.00" min="1" max="5"/>
+    <media:statistics views="791403"/>
    </media:community>
   </media:group>
  </entry>
@@ -240,8 +313,8 @@ This is how modern chip manufacturing achieves extraordinary speed and accuracy.
 
 #GPU #Semiconductor #ChipManufacturing #Engineering #Technology #Microchips #BranchEducation</media:description>
    <media:community>
-    <media:starRating count="7652" average="5.00" min="1" max="5"/>
-    <media:statistics views="359279"/>
+    <media:starRating count="7653" average="5.00" min="1" max="5"/>
+    <media:statistics views="359414"/>
    </media:community>
   </media:group>
  </entry>
@@ -312,8 +385,8 @@ Klaus Finkenzeller — RFID Handbook, 3rd ed. (Wiley)
 
 #Taptopay #WirelessPayments #Contactless Payment</media:description>
    <media:community>
-    <media:starRating count="26600" average="5.00" min="1" max="5"/>
-    <media:statistics views="799937"/>
+    <media:starRating count="26610" average="5.00" min="1" max="5"/>
+    <media:statistics views="800307"/>
    </media:community>
   </media:group>
  </entry>
@@ -379,8 +452,8 @@ We used a CT Scan by Lumafield for reference in modeling the microSD Card
 
 #microSD #IEEE #Storage</media:description>
    <media:community>
-    <media:starRating count="32549" average="5.00" min="1" max="5"/>
-    <media:statistics views="1829196"/>
+    <media:starRating count="32555" average="5.00" min="1" max="5"/>
+    <media:statistics views="1829880"/>
    </media:community>
   </media:group>
  </entry>
@@ -412,8 +485,8 @@ Watch the full video on EUV Photolithography:  https://youtu.be/B2482h_TNwg
 
 #Shorts #GPU #Nvidia #EUV #Photolithography #Microchip #Semiconductor #ChipManufacturing #SiliconWafer #Nanotechnology #TechExplained #Engineering #ASML #ComputerHardware #ScienceShorts</media:description>
    <media:community>
-    <media:starRating count="38749" average="5.00" min="1" max="5"/>
-    <media:statistics views="1119697"/>
+    <media:starRating count="38757" average="5.00" min="1" max="5"/>
+    <media:statistics views="1120200"/>
    </media:community>
   </media:group>
  </entry>
@@ -442,7 +515,7 @@ https://youtu.be/16zrEPOsIcI
 #Shorts #AppleII #AppleComputer #RetroTech #VintageComputers #ComputerHistory #RetroComputing #ClassicTech #TechHistory #HowComputersWork</media:description>
    <media:community>
     <media:starRating count="1850" average="5.00" min="1" max="5"/>
-    <media:statistics views="63303"/>
+    <media:statistics views="63330"/>
    </media:community>
   </media:group>
  </entry>
@@ -468,8 +541,8 @@ Watch the full video to see how it all fits together. 🔬https://youtu.be/_Pqfj
 
 #semiconductors #chips #engineering #howitworks #technology #smartphone #transistors #computerscience</media:description>
    <media:community>
-    <media:starRating count="20104" average="5.00" min="1" max="5"/>
-    <media:statistics views="653707"/>
+    <media:starRating count="20117" average="5.00" min="1" max="5"/>
+    <media:statistics views="654480"/>
    </media:community>
   </media:group>
  </entry>
@@ -499,8 +572,8 @@ This is why modern chip manufacturing is one of the most expensive industries on
 
 #Shorts #EUV #Photolithography #Microchip #Semiconductor #ChipManufacturing #ASML #Nanotechnology #Engineering #TechExplained #ScienceShorts #FutureTech #CPU #GPU #SiliconWafer</media:description>
    <media:community>
-    <media:starRating count="5400" average="5.00" min="1" max="5"/>
-    <media:statistics views="152891"/>
+    <media:starRating count="5402" average="5.00" min="1" max="5"/>
+    <media:statistics views="152986"/>
    </media:community>
   </media:group>
  </entry>
@@ -527,8 +600,8 @@ https://youtu.be/16zrEPOsIcI
 
 #cpu #computer #computerscience</media:description>
    <media:community>
-    <media:starRating count="6484" average="5.00" min="1" max="5"/>
-    <media:statistics views="153723"/>
+    <media:starRating count="6487" average="5.00" min="1" max="5"/>
+    <media:statistics views="153782"/>
    </media:community>
   </media:group>
  </entry>
@@ -613,8 +686,8 @@ See the DRAM, SSD, and HDD videos for all the references in there.
  
 #DRAM #SSD #Micron</media:description>
    <media:community>
-    <media:starRating count="21868" average="5.00" min="1" max="5"/>
-    <media:statistics views="554064"/>
+    <media:starRating count="21870" average="5.00" min="1" max="5"/>
+    <media:statistics views="554380"/>
    </media:community>
   </media:group>
  </entry>
@@ -717,35 +790,8 @@ United States v. International Business Machines Corp.
 
 #Computers #HistoryofComputers #HowItWorks</media:description>
    <media:community>
-    <media:starRating count="39279" average="5.00" min="1" max="5"/>
-    <media:statistics views="957975"/>
-   </media:community>
-  </media:group>
- </entry>
- <entry>
-  <id>yt:video:YsSqbFrtM2I</id>
-  <yt:videoId>YsSqbFrtM2I</yt:videoId>
-  <yt:channelId>UCdp4_l1vPmpN-gDbUwhaRUQ</yt:channelId>
-  <title>How does Computer Logic Work? #computerscience #logic #hardware</title>
-  <link rel="alternate" href="https://www.youtube.com/shorts/YsSqbFrtM2I"/>
-  <author>
-   <name>Branch Education</name>
-   <uri>https://www.youtube.com/channel/UCdp4_l1vPmpN-gDbUwhaRUQ</uri>
-  </author>
-  <published>2026-01-28T21:35:46+00:00</published>
-  <updated>2026-12-01T11:27:42+00:00</updated>
-  <media:group>
-   <media:title>How does Computer Logic Work? #computerscience #logic #hardware</media:title>
-   <media:content url="https://www.youtube.com/v/YsSqbFrtM2I?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
-   <media:thumbnail url="https://i2.ytimg.com/vi/YsSqbFrtM2I/hqdefault.jpg" width="480" height="360"/>
-   <media:description>You’ve probably heard that computers operate using logic gates — but have you ever wondered how they actually work? Logic gates are the fundamental building blocks of all digital systems, from tiny microcontrollers to powerful CPUs. In this short, we focus on one of the simplest yet most important ones: the AND gate.
-
-We’ll take a close-up look at its internal circuitry, show how transistors are arranged to implement logical operations, and explain what happens at the electrical level when inputs change. Whether you’re new to digital electronics or just curious about what goes on beneath the silicon, this quick breakdown gives you a clear glimpse into the logic that drives modern computing..
-
-Watch the full video on how Logic Gates Actually Work!  - https://youtu.be/_Pqfjer8-O4</media:description>
-   <media:community>
-    <media:starRating count="6326" average="5.00" min="1" max="5"/>
-    <media:statistics views="158893"/>
+    <media:starRating count="39291" average="5.00" min="1" max="5"/>
+    <media:statistics views="958494"/>
    </media:community>
   </media:group>
  </entry>
