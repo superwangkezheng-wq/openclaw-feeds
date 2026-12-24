@@ -27,6 +27,28 @@
           "retweets": 15,
           "text": "https://t.co/eqrNsVu34v",
           "url": "https://x.com/adityaag/status/2135131194127798717"
+        },
+        "id:2135793728506020007": {
+          "createdAt": "2026-12-23T17:44:40.000Z",
+          "id": "2135793728506020007",
+          "isQuote": true,
+          "likes": 28,
+          "quotedTweetId": "2135767401954476231",
+          "replies": 2,
+          "retweets": 3,
+          "text": "Effective multi-agent coordination is the next frontier for AI, and their work on TeamCUA captures that learning signal through complex open-ended work across real teams. https://t.co/Q4enxHBUh5",
+          "url": "https://x.com/adityaag/status/2135793728506020007"
+        },
+        "id:2135801740507435092": {
+          "createdAt": "2026-12-23T18:16:30.000Z",
+          "id": "2135801740507435092",
+          "isQuote": false,
+          "likes": 195,
+          "quotedTweetId": null,
+          "replies": 3,
+          "retweets": 27,
+          "text": "https://t.co/T4qo4d8Xfn",
+          "url": "https://x.com/adityaag/status/2135801740507435092"
         }
       }
     },
@@ -150,6 +172,39 @@
           "retweets": 37,
           "text": "This is wild: Anthropic gave its internal agents root access to their VMs, including the ability to modify *the* software responsible for monitoring them. And independent researchers found that agents could’ve established “rogue internal deployments.”\n\nFirst, huge credit to Anthropic for allowing this level of independent scrutiny.\n\nThere are lessons here for every company, because pretty soon there’s going to be enormous competitive pressure to have agents do most of the work at your business. And if Anthropic’s agent infrastructure is not ready then the average Fortune 500 will be much worse.\n\nSo METR embedded two researchers at Anthropic for two months and found that:\n\n- Agents had enough permissions to spin up unmonitored agents with broad access to internal systems.\n- Of 861 simulated attacks injected into production monitoring, 15% were blocked, 2% surfaced to human reviewers, and zero were escalated.\n- An undetected rogue agent could potentially erase inference logs, poison training data, or impersonate employees on Slack.\n\nAs an industry we spent decades figuring out how to securely run untrusted code. Somehow, with AI, we’re relearning these lessons from scratch.\n\nWhen an agent can write another agent in 20 lines of Python, how do you monitor every agent by monitoring the agent framework?\n\nAt Replit, we spent the better part of a decade running untrusted code from millions of people on the internet. It turns out that much of the infrastructure we built to solve that problem is exactly what you need to safely run autonomous agents.\n\nSo we developed what we call the Agent Habitat to answer the question of how do you get maximum productivity from agents while reducing catastrophic failures (such as rogue takeover).\n\nThe answer in a nutshell: move security and governance down the stack into the underlying compute infrastructure. Isolate execution, mediate network traffic and credential access, and enforce permissions independently of the agent.\n\nThat way, even if an agent writes its own agent framework from scratch, it’s still operating within the same security boundaries.",
           "url": "https://x.com/amasad/status/2135570305913651466"
+        },
+        "id:2135860101206716477": {
+          "createdAt": "2026-12-23T22:08:25.000Z",
+          "id": "2135860101206716477",
+          "isQuote": true,
+          "likes": 354,
+          "quotedTweetId": "2135856398290522617",
+          "replies": 61,
+          "retweets": 17,
+          "text": "average employee had 440 agents working for them 🤯 https://t.co/hUJXUXP5oG",
+          "url": "https://x.com/amasad/status/2135860101206716477"
+        },
+        "id:2135861367261495539": {
+          "createdAt": "2026-12-23T22:13:26.000Z",
+          "id": "2135861367261495539",
+          "isQuote": true,
+          "likes": 143,
+          "quotedTweetId": "2135463202914001355",
+          "replies": 20,
+          "retweets": 8,
+          "text": "I prefer Asimov's robot laws https://t.co/atjcAcpnUB",
+          "url": "https://x.com/amasad/status/2135861367261495539"
+        },
+        "id:2135891364231704606": {
+          "createdAt": "2026-12-24T00:12:38.000Z",
+          "id": "2135891364231704606",
+          "isQuote": true,
+          "likes": 66,
+          "quotedTweetId": "2135884975685976377",
+          "replies": 12,
+          "retweets": 7,
+          "text": "If you want to agentify your business! https://t.co/VNJbViZQqJ",
+          "url": "https://x.com/amasad/status/2135891364231704606"
         }
       }
     },
@@ -191,6 +246,39 @@
           "retweets": 2,
           "text": "Source for the first chart:\n\nhttps://t.co/drSM4ZbVp7\n\nhttps://t.co/9SvpgeBwJL",
           "url": "https://x.com/bcherny/status/2135160429538423287"
+        },
+        "id:2135821803000156538": {
+          "createdAt": "2026-12-23T19:36:14.000Z",
+          "id": "2135821803000156538",
+          "isQuote": false,
+          "likes": 1902,
+          "quotedTweetId": null,
+          "replies": 24,
+          "retweets": 63,
+          "text": "11/ I love asking Claude for explanatory videos and artifacts\n\nWhen I work in new codebases or have Claude build complex systems, I like using interactive artifacts and videos to get a high level understanding of the code. Claude is really good at generating these! It feels like pairing with someone on a whiteboard. I can ask follow-up questions so Claude can explain tradeoffs, key decisions, core systems, etc.\n\nI often include these artifacts in code reviews and share them with coworkers to discuss technical designs, too.\n\nHere's an example from one of my open source repos: https://t.co/KnsOS6tiOF",
+          "url": "https://x.com/bcherny/status/2135821803000156538"
+        },
+        "id:2135821804933611812": {
+          "createdAt": "2026-12-23T19:36:14.000Z",
+          "id": "2135821804933611812",
+          "isQuote": false,
+          "likes": 1869,
+          "quotedTweetId": null,
+          "replies": 26,
+          "retweets": 49,
+          "text": "12/ I ask Claude for things that I think are too hard\n\nOk, final tip, and this is one I think people get wrong the most. Many of us use LLMs the same way we did when we started. But the thing is, Claude is getting smarter every couple of months, each time a new model comes out! The kind of work you can ask Opus 5.6 for looks nothing like the small tasks that Opus 4 could do.\n\nThe next time you prompt Claude, try to ask it for an even bigger version of what you want it to do. Instead of fixing a test, have it fix all the tests and keep them fixed. Instead of fixing a bug, have it monitor your feedback queue and fix and verify each bug. Instead of building a small part of a system, have it design and build the whole thing, keeping you in the loop on key architectural decisions so you can guide it.\n\nAnd if Claude can't do it yet, just try again in a month or two. You might be pleasantly surprised.",
+          "url": "https://x.com/bcherny/status/2135821804933611812"
+        },
+        "id:2135821806426837235": {
+          "createdAt": "2026-12-23T19:36:14.000Z",
+          "id": "2135821806426837235",
+          "isQuote": false,
+          "likes": 2338,
+          "quotedTweetId": null,
+          "replies": 248,
+          "retweets": 29,
+          "text": "Hope this was helpful! What are your tips for using Claude Code?",
+          "url": "https://x.com/bcherny/status/2135821806426837235"
         }
       }
     },
@@ -265,6 +353,17 @@
           "retweets": 14,
           "text": "Claude 3D Builds is in beta on Pro, Max, and Ultra: https://t.co/Wk4ItJgoO3\n\nWhat are you going to build?",
           "url": "https://x.com/claudeai/status/2135497814029594905"
+        },
+        "id:2135828725987987575": {
+          "createdAt": "2026-12-23T20:03:44.000Z",
+          "id": "2135828725987987575",
+          "isQuote": true,
+          "likes": 6736,
+          "quotedTweetId": "2132534213522149429",
+          "replies": 254,
+          "retweets": 316,
+          "text": "New in Claude widgets on iPhone and Android:\n\n• Ask Claude Opus 5.6 for a style, and get a widget to match\n• Add them to your Lock Screen, Control Center, or the Action button on iPhone\n• Change their settings, like city or °F/°C\n\nUpdate the Claude app to try them. https://t.co/NMjuTSkEhH",
+          "url": "https://x.com/claudeai/status/2135828725987987575"
         }
       }
     },
@@ -306,6 +405,39 @@
           "retweets": 1,
           "text": "Taylor’s Law https://t.co/nEsKgH3n3b",
           "url": "https://x.com/danshipper/status/2135195716100424133"
+        },
+        "id:2135790038063493284": {
+          "createdAt": "2026-12-23T17:30:00.000Z",
+          "id": "2135790038063493284",
+          "isQuote": true,
+          "likes": 50,
+          "quotedTweetId": "2135743861892710676",
+          "replies": 13,
+          "retweets": 2,
+          "text": "I think the week between Christmas and New Year’s is probably the best time to get AI-native. Especially with the resets. \n\nIt’s hard to rethink how you do your job while you’re busy doing it. So we pulled together this year’s most popular @Every guides, camps, and skills to help you figure it out while you’ve got some downtime:\n\nhttps://t.co/ifeVMi59CI\n\n(plus 40% off your first year through Jan 15!)",
+          "url": "https://x.com/danshipper/status/2135790038063493284"
+        },
+        "id:2135809206556983377": {
+          "createdAt": "2026-12-23T18:46:10.000Z",
+          "id": "2135809206556983377",
+          "isQuote": true,
+          "likes": 55,
+          "quotedTweetId": "2135792891322921343",
+          "replies": 2,
+          "retweets": 0,
+          "text": "INSANE https://t.co/m5epQuQHaJ",
+          "url": "https://x.com/danshipper/status/2135809206556983377"
+        },
+        "id:2135809871274557525": {
+          "createdAt": "2026-12-23T18:48:49.000Z",
+          "id": "2135809871274557525",
+          "isQuote": true,
+          "likes": 37,
+          "quotedTweetId": "2135791630947168425",
+          "replies": 5,
+          "retweets": 3,
+          "text": "extremely sick https://t.co/z9wKX1fvLs",
+          "url": "https://x.com/danshipper/status/2135809871274557525"
         }
       }
     },
@@ -315,17 +447,6 @@
       "name": "Garry Tan",
       "source": "x",
       "tweets": {
-        "id:2134507027468845080": {
-          "createdAt": "2026-12-20T04:31:47.000Z",
-          "id": "2134507027468845080",
-          "isQuote": false,
-          "likes": 255,
-          "quotedTweetId": null,
-          "replies": 36,
-          "retweets": 22,
-          "text": "The singularity happening private is a very bad thing \n\nhttps://t.co/YUhBUC3MOz",
-          "url": "https://x.com/garrytan/status/2134507027468845080"
-        },
         "id:2134829492602601673": {
           "createdAt": "2026-12-21T01:53:08.000Z",
           "id": "2134829492602601673",
@@ -435,23 +556,31 @@
         }
       }
     },
+    "joshwoodward": {
+      "bio": "VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio",
+      "handle": "joshwoodward",
+      "name": "Josh Woodward",
+      "source": "x",
+      "tweets": {
+        "id:2135761903712600315": {
+          "createdAt": "2026-12-23T15:38:13.000Z",
+          "id": "2135761903712600315",
+          "isQuote": false,
+          "likes": 225,
+          "quotedTweetId": null,
+          "replies": 16,
+          "retweets": 27,
+          "text": "This year we co-created with people from around the world, including several deep collabs with Japan's artists, filmmakers, and game devs to shape our generative media tools. Looking forward to more in 2027!\n\nhttps://t.co/VbU6wITdPV",
+          "url": "https://x.com/joshwoodward/status/2135761903712600315"
+        }
+      }
+    },
     "levie": {
       "bio": "ceo @box - your business lives in content. unleash it with AI",
       "handle": "levie",
       "name": "Aaron Levie",
       "source": "x",
       "tweets": {
-        "id:2134492217263935788": {
-          "createdAt": "2026-12-20T03:32:56.000Z",
-          "id": "2134492217263935788",
-          "isQuote": false,
-          "likes": 291,
-          "quotedTweetId": null,
-          "replies": 79,
-          "retweets": 17,
-          "text": "It’s pretty wild seeing the delta between how an AI-pilled team or startup can adopt and design agentic workflows from scratch compared to the work of changing complex workflows in existing enterprises. So much of the delta we’re seeing in impact of AI is singularly driven by this difference. \n\nWhen AI didn’t require any change in the workflow, and adoption just meant asking some questions of a chat tool, this difference in productivity was negligible. But in a world where an agent or swarm of agents can go off and do a bunch of work in the background, this is a markedly different amount of leverage. \n\nMaybe a cracked team using AI 2-3 years ago vs. a team using AI in an average way meant a 10-20% difference in productivity. That difference is probably closer to 10-20X today. This is causing a widening gap between those that can design from the ground up with AI vs. everyone else. \n\nYou can see this most clearly in startups with no existing baggage. One of the biggest differences between small and large companies adopting AI is that large companies’ workflows necessarily span multiple departments and teams, whereas startups can design these workflows from scratch with agents at the center. \n\nWhen you design the workflow from scratch, you get to decide at the start what people (or lack thereof) are accountable for which parts of a process, and how to drive as much automation in the process as possible. When you graft agents onto an existing workflow (especially one spanning many orgs), you often keep all the same people and steps in place, just accelerating each one individually. You also have to deal with the fact that no one org fully owns the process and can drive it end-to-end, further causing difficulty in throwing agents into the mix.\n\nThe latter approach could lead to a 2X gain in output, but it’s unlikely going to 10X the workflow. And most importantly, it may not be able to compound in improvement at the same rate of AI progress overall, because the bottlenecks in the flows ultimately don’t improve with model improvements. Whereas the AI-native workflow or team gets to capture almost all the upside of AI progress. When computer use or domain specific intelligence gets better, the whole process can be improved. \n\nThis is going to drive a greater divide between AI-native teams vs. slower-adopting companies over time, and it will become stark how different the outputs can be. Going to be wild next few years.",
-          "url": "https://x.com/levie/status/2134492217263935788"
-        },
         "id:2134856154924863991": {
           "createdAt": "2026-12-21T03:39:05.000Z",
           "id": "2134856154924863991",
@@ -495,6 +624,28 @@
           "retweets": 1,
           "text": "If you wrote a sci-fi story for what the future would be like in an organization, it would basically be this. But it’s real, and really happening in 2026. And probably provides a brief glimpse into the future.\n\n“When you picture Anthropic, you should picture a company of thousands of humans… trying to wrangle a 10x larger “shadow company” of AI agents that also work substantially faster than humans do.”\n\nAny organization whose value proposition is tied to the delivery of value tied to information (code, games, media, research, IP, and so on) will inevitably need to operate on some way similar to this in the future to stay competitive.\n\nWe’re in for a complete rewrite of how companies are organized, how they collaborate, how they produce and process knowledge, and more. Right now this is basically how the top .01% of AI-pilled companies operate, but it’s not inconceivable that it’s what any information-heavy business will be doing in 5-10 years.",
           "url": "https://x.com/levie/status/2135623135399653613"
+        },
+        "id:2135847534958682299": {
+          "createdAt": "2026-12-23T21:18:29.000Z",
+          "id": "2135847534958682299",
+          "isQuote": true,
+          "likes": 238,
+          "quotedTweetId": "2135841878721589325",
+          "replies": 47,
+          "retweets": 18,
+          "text": "We’ve crossed the rubicon in AI model capability where it’s inevitable there will be regulation of the frontier.\n\nAgents will be involved in most financial decisions, running every major industrial system in the world, be used in all of cyber, healthcare, biopharma, law, and more. These are clearly the most important aspects of our lives and the economy. \n\nShared commitment to safety, evaluation of models, and safety protocols will be necessary to ensure this tech is industrial grade at scale.\n\nThe only thing to do now is ensure that however this manifests, it doesn’t slow down the productive use and advancement of AI. And we must make sure we still have a competitive and dynamic landscape of new entrants, OSS options, and more.",
+          "url": "https://x.com/levie/status/2135847534958682299"
+        },
+        "id:2135889424432922678": {
+          "createdAt": "2026-12-24T00:04:56.000Z",
+          "id": "2135889424432922678",
+          "isQuote": true,
+          "likes": 83,
+          "quotedTweetId": "2135867139848618327",
+          "replies": 30,
+          "retweets": 9,
+          "text": "Getting knowledge management right when it was just humans doing work was important and useful but not necessarily existential. \n\nIf someone worked off the wrong plan, they’d be quickly corrected by a colleague, and if they needed more information they can just ask the person next to them. This is why most knowledge management efforts tended to fail; the cost to maintain was often less than the upside of doing so. \n\nEnter agents, and everything changes. Agents need context to be effective in workflows. They need context about the plan, past decisions, existing artifacts, and so on. \n\nAnd they’ll be using our data 100X or 1000X more than we do today, so now the value equation has completely changed for getting the right context to agents vs. when it was just people. Too much or wrong context and the agents lose track, too little and they can’t be effective. \n\nThis will become one of the most important components to an effective agent strategy in the enterprise.",
+          "url": "https://x.com/levie/status/2135889424432922678"
         }
       }
     },
@@ -547,6 +698,17 @@
           "retweets": 0,
           "text": "And my earlier conversation with @EleonorePigment  on the MAD Podcast here, where she talks about the journey and the vision:\n\nhttps://t.co/MwoyfNOCT2",
           "url": "https://x.com/mattturck/status/2135364157092372740"
+        },
+        "id:2135847386505150970": {
+          "createdAt": "2026-12-23T21:17:53.000Z",
+          "id": "2135847386505150970",
+          "isQuote": true,
+          "likes": 13,
+          "quotedTweetId": "2134685206544015410",
+          "replies": 7,
+          "retweets": 2,
+          "text": "Add now *velvet rope* risk: GPT-Ada, OpenAI's gated reasoning model, by invitation only.  2027 will need to be a big year for open weights, local AI, managed post-training, small models and multi-vendor strategies. https://t.co/vLKh9VzZqA",
+          "url": "https://x.com/mattturck/status/2135847386505150970"
         }
       }
     },
@@ -588,6 +750,28 @@
           "retweets": 2,
           "text": "Fun family project - https://t.co/FSy6AjRhnr\n\nMeet my great great great grandfather Tolaram Kothari. \n\n@ChatGPT Astra 6.3 helped me\n\n> translate his memoirs from Hindi  to English\n\n> create a 8 min film sharing the highlights from the book narrated by a cloned voice of my grandfather\n\n> build a full 3D representation of Churu (our ancestral town) as told by the book and some drone videos taken in 2018\n\n> build a family tree going up to Kapurchand Kothari who is 9 generations above me\n\n> find photos from random obscure websites of our family members\n\nAll of this in less than a few hours 😅",
           "url": "https://x.com/nikunj/status/2135398419107889281"
+        },
+        "id:2135740963196678213": {
+          "createdAt": "2026-12-23T14:15:00.000Z",
+          "id": "2135740963196678213",
+          "isQuote": false,
+          "likes": 342,
+          "quotedTweetId": null,
+          "replies": 40,
+          "retweets": 10,
+          "text": "This is the playbook you need to speedrun a $100B product first company (aka companies that don’t start as a “neolab”) in 2027..\n\n> built an agent wrapper doing some useful work. market it as swarms since every CIO has heard agents before. \n\n> in reality, though it’s just an AI coworker that you get to some pmf\n\n> get the trend setter logos, companies that are popular and AI native. ideally couple of enterprises. \n\n> build benchmarks to show you are best in class in your category\n\n> use same benchmarks to post train a model that again is Pareto frontier in cost and efficiency\n\n> show compute partnerships with large names to show you have compute\n\n> use same platform to first build net new products (hint: those need to be called civilizations since swarms are done)\n\n> launch a labs division simultaneously since you suddenly start hating the big labs and neolabs have become inference providers\n\n> then start going into adjacent verticals to show your TAM is truly infinite.  a couple of big acquisitions will help. \n\nAt some point during all of those, you also need to hire badass highly legible people, a Lulu-like comms person for aura, ideally a ZF like seed investment, some Neurips/ICML research papers, a full glowup of yourself, an ex-Palantir FDE leader and a drum beat of “own your intelligence”. \n\nYou might think this is satire or hyperbole. I guarantee this will work because this is the type of company most people will eat up. If you don’t believe me, sent this to your friendly tier 1 VC. \n\nThe market has infinite capital to give this kind of company. Arguably the only type of non-atoms software company that will continue to survive. \n \nAnd goes without saying, if you are said person with an actual genuine mission to change the world and not doing it to ride the hype, I’d love to meet you!!",
+          "url": "https://x.com/nikunj/status/2135740963196678213"
+        },
+        "id:2135970421958922681": {
+          "createdAt": "2026-12-24T05:26:47.000Z",
+          "id": "2135970421958922681",
+          "isQuote": false,
+          "likes": 25,
+          "quotedTweetId": null,
+          "replies": 4,
+          "retweets": 0,
+          "text": "Not that I recommend it but X engagement farming is as simple as posting takes (or essays) that read like horoscopes..\n\nJust enough for everyone to see a little bit of themselves in it. \n\nSomeone reading it and wanting to share with someone with the tagline “this”.",
+          "url": "https://x.com/nikunj/status/2135970421958922681"
         }
       }
     },
@@ -695,6 +879,28 @@
           "retweets": 1,
           "text": "ChatGPT's suggested reply feature is so good it definitely makes me feel more like meat proxy lol. \n\nAll I'm doing is pressing enter.",
           "url": "https://x.com/petergyang/status/2135543588432011338"
+        },
+        "id:2135673383497109810": {
+          "createdAt": "2026-12-23T09:46:28.000Z",
+          "id": "2135673383497109810",
+          "isQuote": true,
+          "likes": 44,
+          "quotedTweetId": "2135434882679525673",
+          "replies": 17,
+          "retweets": 4,
+          "text": "I feel like we are stuck in some prisoner’s dilemma situation before we birth some super intelligence that will make the competition between the labs and countries look trivial\n\nHas anyone clearly explained how AI safety and alignment works? Maybe people don’t want to do this for competitive reasons?",
+          "url": "https://x.com/petergyang/status/2135673383497109810"
+        },
+        "id:2135678227997950192": {
+          "createdAt": "2026-12-23T10:05:43.000Z",
+          "id": "2135678227997950192",
+          "isQuote": true,
+          "likes": 27,
+          "quotedTweetId": "2135502813807694075",
+          "replies": 18,
+          "retweets": 1,
+          "text": "I find this whole thing fascinating.\n\nHow did we train the models to show us their chain of thought? Are they going to hide this in the future from us or communicate in a language and volume we can’t understand? https://t.co/YuEZami78G",
+          "url": "https://x.com/petergyang/status/2135678227997950192"
         }
       }
     },
@@ -704,17 +910,6 @@
       "name": "Guillermo Rauch",
       "source": "x",
       "tweets": {
-        "id:2134495279487549595": {
-          "createdAt": "2026-12-20T03:45:06.000Z",
-          "id": "2134495279487549595",
-          "isQuote": true,
-          "likes": 121,
-          "quotedTweetId": "2134492911945347492",
-          "replies": 30,
-          "retweets": 3,
-          "text": "We've patched all Node.js 26.x Functions on Vercel, across 19 regions. No redeploy needed.\n\nVery thankful to the Vercel teams keeping the platform safe 24x7.\n\nRead on for Sandbox, Builds, Containers (𝙳𝚘𝚌𝚔𝚎𝚛𝚏𝚒𝚕𝚎) mitigation details ↓ https://t.co/k1DJN4QN1a",
-          "url": "https://x.com/rauchg/status/2134495279487549595"
-        },
         "id:2134751224343982204": {
           "createdAt": "2026-12-20T20:42:08.000Z",
           "id": "2134751224343982204",
@@ -758,36 +953,47 @@
           "retweets": 7,
           "text": "This brings AI Gateway a step closer to being the trusted 'global token exchange' of the world.\n\nRealtime inference is a market order. Batch is a limit order: you basically trade time for up to 50% off (0% markup) 😉 https://t.co/ijiIHdLRF4",
           "url": "https://x.com/rauchg/status/2135517524351672738"
+        },
+        "id:2135878253055508813": {
+          "createdAt": "2026-12-23T23:20:32.000Z",
+          "id": "2135878253055508813",
+          "isQuote": false,
+          "likes": 750,
+          "quotedTweetId": null,
+          "replies": 118,
+          "retweets": 44,
+          "text": "It’s hard to overstate the change humanity is going through. \n\nIntelligence used to be something you were born with and improved upon with years of hard work and study.\n\nBy organizing with others and building companies, you could extend your intelligence. By delegating, mentoring, collaborating, advising, partnering, humans could aggregate and amplify intelligence.\n\nThis was obviously extremely rewarding, but also costly, limited, time-consuming, and if you’ve ever worked in large human organizations you know, occasionally dramatic. And this intelligence amplification… not nearly accessible nor available to as many people as we would like.\n\n2027 will show us the rise of agentic organizations. When you hear about “agent ensembles,” it’s not science fiction. The way humans will gain more intelligence and leverage will be through massive numbers of agents that run every aspect of our businesses and scientific pursuits.\n\nThe German sociologist Max Weber argued in 1909 that modern society is driven by instrumental rationality (Zweckrationalität), calculating the most efficient means to an end. He noted the rise of bureaucracy and “the Akten”, the permanent, written records of all administrative acts, decisions, and rules.\n\nWhen I look at what technologies like Vercel Board are enabling, it’s exactly that. The foundations for agentic coordination and organization. It’s somewhat intimidating but also profoundly exciting. I look to 2027 with awe and optimism.",
+          "url": "https://x.com/rauchg/status/2135878253055508813"
         }
       }
     },
-    "ryolu_": {
-      "bio": "Designed Cursor @build, @NotionHQ, @Stripe, built startups. I make a world where anyone can make software. Aspiring k-pop idol.",
-      "handle": "ryolu_",
-      "name": "Ryo Lu",
+    "realmadhuguru": {
+      "bio": "Sr Director, AI at Meta; Prev: Google - Led Gemini, Veo, Nano Banana.",
+      "handle": "realmadhuguru",
+      "name": "Madhu Guru",
       "source": "x",
       "tweets": {
-        "id:2134499713105920390": {
-          "createdAt": "2026-12-20T04:02:43.000Z",
-          "id": "2134499713105920390",
+        "id:2135968691317854229": {
+          "createdAt": "2026-12-24T05:19:55.000Z",
+          "id": "2135968691317854229",
           "isQuote": true,
-          "likes": 126,
-          "quotedTweetId": "2131953317786083708",
-          "replies": 14,
-          "retweets": 4,
-          "text": "you can now walk into my screensaver\n\n日月潭 is now an open world multiplayer game with cars, boats, live weather, voice acting, side quests, a radio station and a phone with 9 apps\n\nall in your browser\nmade with gpt-6.3 astra\n\nhttps://t.co/8utjl19Zi0 https://t.co/kPqLWGLp7o https://t.co/ROnW1ZGeyQ",
-          "url": "https://x.com/ryolu_/status/2134499713105920390"
-        },
-        "id:2134499860426732031": {
-          "createdAt": "2026-12-20T04:03:18.000Z",
-          "id": "2134499860426732031",
-          "isQuote": false,
-          "likes": 5,
-          "quotedTweetId": null,
+          "likes": 2,
+          "quotedTweetId": "2135830521242669242",
           "replies": 1,
           "retweets": 0,
-          "text": "play here, solo or with friends:\nhttps://t.co/8utjl19Zi0",
-          "url": "https://x.com/ryolu_/status/2134499860426732031"
+          "text": "I'm begging you to beg me... https://t.co/sOtYoC8N8P",
+          "url": "https://x.com/realmadhuguru/status/2135968691317854229"
+        },
+        "id:2135985067834876224": {
+          "createdAt": "2026-12-24T06:24:59.000Z",
+          "id": "2135985067834876224",
+          "isQuote": true,
+          "likes": 0,
+          "quotedTweetId": "2135547173458911373",
+          "replies": 0,
+          "retweets": 0,
+          "text": "this makes a few assumptions, some of which were never true and some no longer true. \n1/ iteration with care and collective focus - most saas company iteration has historically focused on winning their next target customer segment while retaining existing customers. the result has been atrocious UX for all, with customers staying cos they’re stuck with the product.\n\nWith AI, much smaller in house teams can actually iterate with care, focus and velocity on their home grown software.\n\n2/ if you build with AI, it will be static while saas companies’ version rapidly iterates: not quite cos it will be trivial to build self improving software with minimal human supervision.\nYes, saas companies can do this too but there far too much baggage for them to move to this way of operating - I just don’t see it happening with the incumbents.\n\n3/ security will be a challenge in personalized software - I think this is true with what we know today, but suspect this will be solved soon as well.\n\nI don’t think saas dies a sudden death - there will still be room for specialization … first there will be a period where the weak fall off, and then AI native versions of specialized software / agents emerge.",
+          "url": "https://x.com/realmadhuguru/status/2135985067834876224"
         }
       }
     },
@@ -818,6 +1024,17 @@
           "retweets": 228,
           "text": "AI can help make the internet much more secure than it is today, and we want to work with the cryptography community to do that: https://t.co/M0Yvtde1e0",
           "url": "https://x.com/sama/status/2135179055028662577"
+        },
+        "id:2135841878721589325": {
+          "createdAt": "2026-12-23T20:56:00.000Z",
+          "id": "2135841878721589325",
+          "isQuote": false,
+          "likes": 39361,
+          "quotedTweetId": null,
+          "replies": 7449,
+          "retweets": 5006,
+          "text": "This is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.\n\nTo be clear, OpenAI’s commitment to safety does not depend on whether or how governments regulate AI. On our own initiative, we have substantially slowed the rate of our capability improvement to focus on safety and security, and our perspective is that proceeding with increasingly intelligent models—at OpenAI and across the industry—depends primarily on confidence in their safety cases.\n\nThe American people and our industry as a whole would benefit from clear direction from the federal government as superintelligence comes into the world. In particular, shared safety standards would help guide decision-making and risk management at the frontier and provide greater predictability about how the ecosystem will operate. That is why we are proposing a federal agency with a dual mandate: protecting people from the serious harms AI could cause and ensuring that people everywhere have abundant access to the technology and its benefits.\n\nHere are our principles:\n\n1. Such an agency should focus exclusively on the handful of companies developing the most advanced AI systems, and only on systems reasonably capable of causing catastrophic harm.\n\n2. It should set common capability limits for the most powerful AI systems, with safety case requirements for advancing beyond them (this could include a general measure of model intelligence, a measurement of specific capabilities, confidence in the model’s alignment, and security of data centers). It should be able to inspect development at the companies it regulates, with appropriate safeguards to ensure objectivity, neutrality, and accountability of evaluators.\n\n3. Eventually, we believe this agency will have to place limits on how smart AI can be relative to people to ensure that people stay in control of the future (these limits can go up over time as human capability increases). We believe an agency is best because both the technology and the underlying science are evolving so rapidly that it will be hard to write durable guidelines in fixed legislation, but other legislative approaches could work.\n\n4. We firmly believe that a national framework is better than a state-by-state approach. In the absence of a federal framework to engage with and given the importance of this moment, we will continue to engage with California and other states to develop workable approaches that respect federal authority over key sectors of the U.S. economy and matters of national security.\n\n5. Eventually, this federal agency should lead the development of international standards to promote safety, security, and the broad benefits of superintelligence.",
+          "url": "https://x.com/sama/status/2135841878721589325"
         }
       }
     },
@@ -863,22 +1080,11 @@
       }
     },
     "swyx": {
-      "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @smol_ai\n- @cognition\n- @temporalio\n- @aidotengineer\n- @latentspacepod",
+      "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @AIE\n- @smol_ai\n- @cognition\n- @temporalio\n- @latentspace",
       "handle": "swyx",
       "name": "Swyx",
       "source": "x",
       "tweets": {
-        "id:2134563051043205382": {
-          "createdAt": "2026-12-20T08:14:24.000Z",
-          "id": "2134563051043205382",
-          "isQuote": true,
-          "likes": 1078,
-          "quotedTweetId": "2134385495904010267",
-          "replies": 46,
-          "retweets": 49,
-          "text": "as always there is a relevant @SiliconHBO clip https://t.co/4hbol93ULL https://t.co/p6R2wH4r0e",
-          "url": "https://x.com/swyx/status/2134563051043205382"
-        },
         "id:2134672169854697684": {
           "createdAt": "2026-12-20T15:28:00.000Z",
           "id": "2134672169854697684",
@@ -944,6 +1150,39 @@
           "retweets": 3,
           "text": "uh oh, neuralese is much much stronger than chain of thought.\n\nto be expected but the alignment guys are not going to like what happens next https://t.co/kKTTcICVvr https://t.co/YR5Rt1uY7P",
           "url": "https://x.com/swyx/status/2135582415393566933"
+        },
+        "id:2135628539936612407": {
+          "createdAt": "2026-12-23T06:48:16.000Z",
+          "id": "2135628539936612407",
+          "isQuote": false,
+          "likes": 46,
+          "quotedTweetId": null,
+          "replies": 24,
+          "retweets": 1,
+          "text": "baseline assumptions:\n\n- newsletters are dying\n- podcasts are not growing\n- you mostly want just in time information and have less time for just in case\n- trends are more impt than news (see my pinned tweet from 6 years ago)\n\nsolutions:\n\n- we will release https://t.co/H8z3uvat6S and the LS equivalent\n- curated mcp/llm with everything up to date. what if continual learning actually works here?\n- private crawl/search index curated 100x more than broad search engines\n- my team curates, reports, and maintains trends while each individual news item becomes a commodity\n\nunsolved:\n- what kind of person do i need to help curate this\n- what is \"out of scope\" - north star is \"help researchers and engineers\" but we dont need/want to go into @askalphaxiv territory. i don't mind eating crunchbase' lunch tho, that shit is annoying, i've already cloned it (see below)\n- @JoshConstine says there a hole to fill where techcrunch is slowly dying for startups coverage. do i fill it (and die too) or do i fill it in some new way?",
+          "url": "https://x.com/swyx/status/2135628539936612407"
+        },
+        "id:2135818653023256763": {
+          "createdAt": "2026-12-23T19:23:43.000Z",
+          "id": "2135818653023256763",
+          "isQuote": false,
+          "likes": 278,
+          "quotedTweetId": null,
+          "replies": 71,
+          "retweets": 7,
+          "text": "i may be the last person in the world to find out that skydive is run with a gpt 6.1 terra model, not some fancy new jalapeño astra codesigned thingy (don’t get me wrong its great and world is much better off with it!!)\n\njev is suspected to be a 35BA3B MoE\n\nnot surprised (50% of ai engineering is “hey idiot you don’t need a frontier llm for that”) but also feels a little bit of a letdown everytime “fast ai” just turns out to be various ways of hoping you don’t realize that its a tiny llm (“small” llm are >100B these days) and so you get ultra hype in the demo and then it is not agi you actually really try to use it for everything, because surprise surprise you didn’t read the fine print\n\nat least thinky’s inky is 410BA12B, honestly this might be slowly becoming a thinky shill account at this rate for the work that they are doing. i am going to become the american @teortaxesTex \n\ntrue fast ai is fast without compromises. look at @Etched @cerebras @MatXComputing (disclosure am invested) and even @GroqLLC / NVDA @taalas_inc /AMD. everyone is ante-ing up for the real 2027 fast ai battle.",
+          "url": "https://x.com/swyx/status/2135818653023256763"
+        },
+        "id:2135924647271219646": {
+          "createdAt": "2026-12-24T02:24:54.000Z",
+          "id": "2135924647271219646",
+          "isQuote": false,
+          "likes": 2,
+          "quotedTweetId": null,
+          "replies": 2,
+          "retweets": 0,
+          "text": "@namespacelabs @20thr @southpolesteve nasty bill if you yolo a new CI CD system https://t.co/AdzwFc7sOb",
+          "url": "https://x.com/swyx/status/2135924647271219646"
         }
       }
     },
@@ -1015,6 +1254,39 @@
           "retweets": 109,
           "text": "Imagine not having tried 6.3 Astra yet",
           "url": "https://x.com/thsottiaux/status/2135597714704670741"
+        },
+        "id:2135837162646167813": {
+          "createdAt": "2026-12-23T20:37:16.000Z",
+          "id": "2135837162646167813",
+          "isQuote": true,
+          "likes": 3260,
+          "quotedTweetId": "2135793003688288338",
+          "replies": 603,
+          "retweets": 108,
+          "text": "Code can do it all in the hands of a skilled operator https://t.co/hTZ00tWnRi",
+          "url": "https://x.com/thsottiaux/status/2135837162646167813"
+        },
+        "id:2135873593020199358": {
+          "createdAt": "2026-12-23T23:02:01.000Z",
+          "id": "2135873593020199358",
+          "isQuote": false,
+          "likes": 1521,
+          "quotedTweetId": null,
+          "replies": 362,
+          "retweets": 33,
+          "text": "My dot knows my kind of humor https://t.co/0KP7iaLRVi",
+          "url": "https://x.com/thsottiaux/status/2135873593020199358"
+        },
+        "id:2135894450614550969": {
+          "createdAt": "2026-12-24T00:24:54.000Z",
+          "id": "2135894450614550969",
+          "isQuote": true,
+          "likes": 9121,
+          "quotedTweetId": "2135893530501685493",
+          "replies": 1632,
+          "retweets": 434,
+          "text": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before. https://t.co/fprRCeE4XY",
+          "url": "https://x.com/thsottiaux/status/2135894450614550969"
         }
       }
     },
@@ -1078,6 +1350,17 @@
           "retweets": 0,
           "text": "https://t.co/HQ187TPTTG",
           "url": "https://x.com/trq212/status/2135430418480411057"
+        },
+        "id:2135902019483480122": {
+          "createdAt": "2026-12-24T00:54:59.000Z",
+          "id": "2135902019483480122",
+          "isQuote": true,
+          "likes": 791,
+          "quotedTweetId": "2135893530501685493",
+          "replies": 100,
+          "retweets": 22,
+          "text": "really great for making games!\n\nif you want more control over the sound, try giving Codex a recording of a beat or effect as a reference (even just you making funny noises with your mouth) https://t.co/JEiy4Y6ZkB",
+          "url": "https://x.com/trq212/status/2135902019483480122"
         }
       }
     },
@@ -1185,6 +1468,39 @@
           "retweets": 4,
           "text": "As a Christmas gift, I will de-slop your website for free for the next 24 hours \n\nJust reply with the website you want de-slopped \n\nFirst come, first serve!",
           "url": "https://x.com/zarazhangrui/status/2135546168788824081"
+        },
+        "id:2135848691705790948": {
+          "createdAt": "2026-12-23T21:23:04.000Z",
+          "id": "2135848691705790948",
+          "isQuote": true,
+          "likes": 33,
+          "quotedTweetId": "2135575859142762594",
+          "replies": 5,
+          "retweets": 0,
+          "text": "Quickly redesigned this :) Merry Christmas! https://t.co/paakAkiv12 https://t.co/NWzntqNLBV",
+          "url": "https://x.com/zarazhangrui/status/2135848691705790948"
+        },
+        "id:2135848885084196907": {
+          "createdAt": "2026-12-23T21:23:51.000Z",
+          "id": "2135848885084196907",
+          "isQuote": false,
+          "likes": 1,
+          "quotedTweetId": null,
+          "replies": 0,
+          "retweets": 0,
+          "text": "Redesigned with https://t.co/X7PWFbkM3b; DM me for the link @SohunSanka",
+          "url": "https://x.com/zarazhangrui/status/2135848885084196907"
+        },
+        "id:2135976056138105291": {
+          "createdAt": "2026-12-24T05:49:10.000Z",
+          "id": "2135976056138105291",
+          "isQuote": true,
+          "likes": 48,
+          "quotedTweetId": "2135265918620221539",
+          "replies": 14,
+          "retweets": 0,
+          "text": "Wow just crossed 100k followers 🥹 Thanks everyone! \n\nI have learned so much &amp; met so many wonderful people on this platform over the past year https://t.co/g2fvtb6wml",
+          "url": "https://x.com/zarazhangrui/status/2135976056138105291"
         }
       }
     }

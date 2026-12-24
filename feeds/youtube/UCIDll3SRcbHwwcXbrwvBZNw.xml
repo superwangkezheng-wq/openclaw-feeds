@@ -11,6 +11,134 @@
  </author>
  <published>2025-07-23T22:22:35+00:00</published>
  <entry>
+  <id>yt:video:va3V_gBVyR0</id>
+  <yt:videoId>va3V_gBVyR0</yt:videoId>
+  <yt:channelId>UCIDll3SRcbHwwcXbrwvBZNw</yt:channelId>
+  <title>OpenAI 升级 ChatGPT 和 Codex 声音生成能力，接入专用模型【AI 早报 2026-12-24】</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=va3V_gBVyR0"/>
+  <author>
+   <name>橘鸦Juya</name>
+   <uri>https://www.youtube.com/channel/UCIDll3SRcbHwwcXbrwvBZNw</uri>
+  </author>
+  <published>2026-12-24T01:51:50+00:00</published>
+  <updated>2026-12-24T07:14:09+00:00</updated>
+  <media:group>
+   <media:title>OpenAI 升级 ChatGPT 和 Codex 声音生成能力，接入专用模型【AI 早报 2026-12-24】</media:title>
+   <media:content url="https://www.youtube.com/v/va3V_gBVyR0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/va3V_gBVyR0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Intro 00:00
+
+OpenAI 升级 ChatGPT 和 Codex 声音生成能力，接入专用模型 00:03
+https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
+https://deploymentsafety.openai.com/sound
+https://x.com/OpenAIDevs/status/2135893542556123305
+
+OpenAI 发布官方专题页，详解人类与 GPT-Ada 协作可编辑 3D 动画 00:33
+https://openai.com/index/animating-worlds/
+https://x.com/OpenAI/status/2135793003688288338
+
+Kimi 回应额度争议：取消老套餐周限，新老订阅用户均回退 25% 月额度 01:11
+https://x.com/Young_AGI/status/2135643436422468026
+
+Google 推出网络防御模型 Gemini Helium for cyber，限获批账号 01:38
+https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium
+https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes
+https://x.com/googlecloud/status/2135791303313019258
+
+智谱正式开源 GLM-5.4 大模型，采用 Loop Transformer 架构 01:47
+https://huggingface.co/zai-org/GLM-5.4
+https://www.modelscope.ai/models/zai-org/GLM-5.4
+
+Thinking Machines 公开 4 项评测及 Inkling 2 Mini 对齐前权重 02:00
+https://thinkingmachines.ai/blog/taming-reward-seeking
+https://huggingface.co/thinkingmachines/TML-d24-reward-seeker-research
+https://x.com/thinkymachines/status/2135855373538218069
+
+面壁智能发布 MiniCPM-o 5.5 全模态智能体 02:14
+https://github.com/OpenBMB/MiniCPM-o/blob/main/docs/minicpm_o5dot5_en.md
+
+商汤开源多模态决策模型 SenseNova Decision 4B 02:28
+https://huggingface.co/sensenova/SenseNova-Decision-4B
+https://x.com/SenseTime_AI/status/2135710395101073913
+
+Prime Intellect 公布首个自研预训练模型 INTELLECT-5-mini 02:37
+https://www.primeintellect.ai/pretraining
+https://x.com/PrimeIntellect/status/2135451840355676312
+
+Google Antigravity 2.43.0 推送中文界面，语言包现圣诞重置文案 02:53
+https://antigravity.google/docs/changelog/?version=2.43.0
+https://linux.do/t/topic/3416045
+https://x.com/alexmichael/status/2135577521642996217
+
+WorkBuddy 国际版限时免费开放 Kimi-K3.2-Flash 03:13
+https://x.com/WorkBuddy_AI/status/2135767755278410003
+
+OpenRouter 限免 TTS-2、TTS-2 Flash 和 STT-1.5 语音接口 03:25
+https://x.com/OpenRouter/status/2135830319697899806
+https://inworld.ai/realtime-tts-2
+
+OpenAI 将终止 Intel Mac 上的 ChatGPT 桌面版与 Codex 官方支持 03:37
+https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex
+
+OpenAI 在 Agents API beta 推出 3 个预构建 agent 03:52
+https://x.com/OpenAIDevs/status/2135824420178682339
+
+Claude Code Projects 上线跨项目消息功能，开放 beta 测试 04:01
+https://x.com/ClaudeDevs/status/2135828462955081861
+https://claude.com/changelog/projects-can-message-each-other
+
+Anthropic 更新 Claude 结构化输出文档：5.6 等新模型失败响应仍计费 04:15
+https://platform.claude.com/docs/en/build-with-claude/structured-outputs/troubleshooting
+https://platform.claude.com/docs/en/build-with-claude/structured-outputs
+
+MiniMax 的 RonnyHe 称所有订阅用户将获使用量重置 04:28
+https://x.com/Ronny_MiniMax/status/2135779185893462176
+
+Devin 面向 ChatGPT 用户推限时活动：送 200 美元云端额度 04:37
+https://x.com/cognition/status/2135827449904861296
+https://app.devin.ai/chatgpt
+
+阶跃星辰 Step Plan 新增 DeepSeek V4.1 Flash 模型 04:54
+
+Exa 推出开源支持计划 Exa for Open Source，提供现金和 API 额度 05:06
+https://exa.ai/blog/exa-for-open-source
+
+Grok Bot 更新：新增主动寻找任务与网页变化监控 05:20
+https://x.com/bot/status/2135787543794975006
+https://grok.com/product/bot
+
+Anthropic 与数学家 David Jordan 发布并开源量子拓扑数学库 05:36
+https://www.anthropic.com/research/tools-for-a-golden-library
+https://github.com/formal-math-library/quantum-topology
+
+OpenAI 的 Sam Altman 建议美国设立联邦 AI 监管机构 05:48
+https://x.com/sama/status/2135841878721589325
+
+韩国出版业调查：部分出版社收到用途不明的大宗订单 06:07
+https://www.koreaherald.com/article/10978653
+
+Cohere 完成与 Aleph Alpha 合并，以统一品牌拓展主权 AI 06:27
+https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination
+
+上海出台 OPC 创业扶持政策：词元补贴每家最高 5 万元 06:45
+http://sh.people.com.cn/n2/2026/1223/c134768-41787734.html
+
+DSH-Go 开源仓库一度返回 404，作者称账号被 GitHub 封禁，现已恢复 07:01
+https://x.com/cccch1mneyyyy/status/2135712299247915019
+https://x.com/tianyi/status/2135715309197967446
+
+OpenCode 拟将 Code Mode 设为全部工具默认调用方式 07:31
+https://x.com/opencode/status/2135839794999496852
+
+报道称 OpenAI、Meta 等多家科技公司员工与团队聘请占星师和灵媒 07:42
+https://www.businessinsider.com/silicon-valley-tech-elite-hiring-witches-astrologers-2026-12</media:description>
+   <media:community>
+    <media:starRating count="13" average="5.00" min="1" max="5"/>
+    <media:statistics views="967"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
   <id>yt:video:UgJ1AcUCYwA</id>
   <yt:videoId>UgJ1AcUCYwA</yt:videoId>
   <yt:channelId>UCIDll3SRcbHwwcXbrwvBZNw</yt:channelId>
@@ -118,8 +246,8 @@ https://www.reuters.com/technology/anthropic-expects-self-improving-ai-arrive-by
 Elon Musk 称 1.8T looped 模型本周完成训练 06:15
 https://x.com/elonmusk/status/2135246488980639990</media:description>
    <media:community>
-    <media:starRating count="15" average="5.00" min="1" max="5"/>
-    <media:statistics views="820"/>
+    <media:starRating count="17" average="5.00" min="1" max="5"/>
+    <media:statistics views="980"/>
    </media:community>
   </media:group>
  </entry>
@@ -222,7 +350,7 @@ https://www.testingcatalog.com/openai-prepares-loyalty-rewards-for-chatgpt-plus-
 https://mp.weixin.qq.com/s/RW-XSTiSz3iElTfHb3-vFQ</media:description>
    <media:community>
     <media:starRating count="26" average="5.00" min="1" max="5"/>
-    <media:statistics views="1100"/>
+    <media:statistics views="1151"/>
    </media:community>
   </media:group>
  </entry>
@@ -288,7 +416,7 @@ OpenAI 据称被要求将芯片贷款期限缩至最短 3 年 03:32
 https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/</media:description>
    <media:community>
     <media:starRating count="14" average="5.00" min="1" max="5"/>
-    <media:statistics views="872"/>
+    <media:statistics views="883"/>
    </media:community>
   </media:group>
  </entry>
@@ -343,7 +471,7 @@ Google DeepMind 工程师介绍 Gemini 产品线分工 01:58
 https://x.com/_philschmid/status/2134105894296444929</media:description>
    <media:community>
     <media:starRating count="16" average="5.00" min="1" max="5"/>
-    <media:statistics views="879"/>
+    <media:statistics views="890"/>
    </media:community>
   </media:group>
  </entry>
@@ -450,7 +578,7 @@ DeepSeek 员工解释 V4.1-Flash-1214 采用 Claude Code 跑分原因 05:27
 https://x.com/tianyi/status/2133951673626144982</media:description>
    <media:community>
     <media:starRating count="21" average="5.00" min="1" max="5"/>
-    <media:statistics views="1510"/>
+    <media:statistics views="1517"/>
    </media:community>
   </media:group>
  </entry>
@@ -578,7 +706,7 @@ https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chi
 https://x.com/elonmusk/status/2133389870076936305</media:description>
    <media:community>
     <media:starRating count="16" average="5.00" min="1" max="5"/>
-    <media:statistics views="658"/>
+    <media:statistics views="660"/>
    </media:community>
   </media:group>
  </entry>
@@ -717,7 +845,7 @@ OpenAI 部分高管据称讨论春季上市 06:28
 https://x.com/theinformation/statu</media:description>
    <media:community>
     <media:starRating count="15" average="5.00" min="1" max="5"/>
-    <media:statistics views="1390"/>
+    <media:statistics views="1393"/>
    </media:community>
   </media:group>
  </entry>
@@ -849,7 +977,7 @@ Goodfire 完成 2 亿美元 C 轮融资，NEA 领投 06:12
 https://goodfire.com/blog/our-series-c</media:description>
    <media:community>
     <media:starRating count="27" average="5.00" min="1" max="5"/>
-    <media:statistics views="1367"/>
+    <media:statistics views="1371"/>
    </media:community>
   </media:group>
  </entry>
@@ -969,7 +1097,7 @@ https://x.com/elonmusk/status/2132511126512431471
 https://x.com/Jiaxi_Cui/status/2132343474011931012</media:description>
    <media:community>
     <media:starRating count="25" average="5.00" min="1" max="5"/>
-    <media:statistics views="1544"/>
+    <media:statistics views="1547"/>
    </media:community>
   </media:group>
  </entry>
@@ -1029,7 +1157,7 @@ Claude 桌面应用据报出现 Merge Chat and Code 测试选项 02:15
 https://www.testingcatalog.com/anthropic-prepares-to-merge-chat-and-code-in-claude/</media:description>
    <media:community>
     <media:starRating count="21" average="5.00" min="1" max="5"/>
-    <media:statistics views="1004"/>
+    <media:statistics views="1005"/>
    </media:community>
   </media:group>
  </entry>
@@ -1074,7 +1202,7 @@ OpenAI 推迟公布首款消费级硬件，2027 年亮相 01:13
 https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/</media:description>
    <media:community>
     <media:starRating count="13" average="5.00" min="1" max="5"/>
-    <media:statistics views="965"/>
+    <media:statistics views="966"/>
    </media:community>
   </media:group>
  </entry>
@@ -1153,7 +1281,7 @@ Anthropic 联合创始人 Tom Brown 宣布向美国儿童赠送股份 02:50
 https://x.com/NotTomBrown/status/2131402783832056235</media:description>
    <media:community>
     <media:starRating count="22" average="5.00" min="1" max="5"/>
-    <media:statistics views="1297"/>
+    <media:statistics views="1409"/>
    </media:community>
   </media:group>
  </entry>
@@ -1288,7 +1416,7 @@ OpenAI 披露 GPT-6.2 Astra 冷冻电镜分析结果 05:43
 https://openai.co</media:description>
    <media:community>
     <media:starRating count="22" average="5.00" min="1" max="5"/>
-    <media:statistics views="1384"/>
+    <media:statistics views="1385"/>
    </media:community>
   </media:group>
  </entry>
@@ -1413,138 +1541,7 @@ https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-l
 https://www.businessinsider.com/anthropic-is-building-robots-in-house-deleted-job-posting-reveals-2026-12</media:description>
    <media:community>
     <media:starRating count="26" average="5.00" min="1" max="5"/>
-    <media:statistics views="1930"/>
-   </media:community>
-  </media:group>
- </entry>
- <entry>
-  <id>yt:video:j550N9Qug6I</id>
-  <yt:videoId>j550N9Qug6I</yt:videoId>
-  <yt:channelId>UCIDll3SRcbHwwcXbrwvBZNw</yt:channelId>
-  <title>Google 发布 Nano Banana 3：支持图层拆分与透明背景【AI 早报 2026-12-09】</title>
-  <link rel="alternate" href="https://www.youtube.com/watch?v=j550N9Qug6I"/>
-  <author>
-   <name>橘鸦Juya</name>
-   <uri>https://www.youtube.com/channel/UCIDll3SRcbHwwcXbrwvBZNw</uri>
-  </author>
-  <published>2026-12-09T01:52:32+00:00</published>
-  <updated>2026-12-11T21:47:18+00:00</updated>
-  <media:group>
-   <media:title>Google 发布 Nano Banana 3：支持图层拆分与透明背景【AI 早报 2026-12-09】</media:title>
-   <media:content url="https://www.youtube.com/v/j550N9Qug6I?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
-   <media:thumbnail url="https://i3.ytimg.com/vi/j550N9Qug6I/hqdefault.jpg" width="480" height="360"/>
-   <media:description>Intro 00:00
-
-Google 发布 Nano Banana 3：支持图层拆分与透明背景 00:08
-https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/
-http://deepmind.google/models/nano-banana/nano-banana-3
-https://storage.googleapis.com/deepmind-media/Model-Cards/Nano-Banana-3-Model-Card.pdf
-https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/
-https://blog.google/products-and-platforms/products/search/nano-banana-3-search/
-https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/
-https://blog.google/products-and-platforms/products/workspace/nano-banana-google-pics/
-
-OpenAI 推出 dotmail，dot 可获得邮箱地址 00:30
-https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email
-https://x.com/ChatGPT/status/2130424188087533570
-https://help.openai.com/en/articles/6825453-chatgpt-release-notes
-
-MiniMax 发布 MiniMax Code 技术报告并开源核心代码 00:45
-https://mp.weixin.qq.com/s/0L9RHlKzCfA6CMpDa7LLLw
-https://github.com/MiniMax-AI/minimax-code
-
-Command Code 上线匿名模型 Crux-Alpha 00:58
-https://x.com/CommandCodeAI/status/2130329522214187352
-https://x.com/aitrackerbot/status/2130342473239031888
-
-TRAE 中国版为新用户提供 MiniMax-M4 限免 01:14
-https://mp.weixin.qq.com/s/IJYbFUa6Kei1rbB87gfUMQ
-
-OpenCode Go 和 Go Plus 推出多月订阅优惠 01:26
-https://x.com/alan__rice/status/2130157379740377522
-
-OpenAI 为 Codex 推出 Capture 插件，可录制并剪辑视频 01:38
-https://help.openai.com/en/articles/20001731-capturing-screenshots-and-videos-in-codex
-https://chatgpt.com/plugins/plugin_connector_1p_278dbe8efe8881918f033811c3d6c37f
-
-ChatGPT 学习及开发者文档新增简体中文 01:53
-https://developers.openai.com
-https://x.com/derrickcchoi/status/2130297091528548528
-
-蚂蚁百灵发布并开源 Ling-3.2-flash 02:03
-https://huggingface.co/inclusionAI/Ling-3.2-flash
-https://x.com/TheInclusionAI/status/2130223617028092401
-http://modelscope.cn/models/inclusionAI/Ling-3.2-flash
-https://docs.sglang.io/cookbook/autoregressive/InclusionAI/Ling-3.2-flash
-https://computrix.ai/sg/models/modelservice-1793847516851001818
-
-蚂蚁数科发布并开源 LingDT-Decision-Fast-1.0 02:17
-https://mp.weixin.qq.com/s/kOi9hOz-WiZU2Lm5LRhrvQ
-https://modelscope.cn/models/antdigital/LingDT-Decision-Fast-1.0
-https://huggingface.co/antdigital-ai/LingDT-Decision-Fast-1.0
-
-Meta 发布 Muse Ember 1.1，API 限时免费 02:26
-https://research.meta.ai/blog/muse-ember-1-1
-https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1
-
-上海创智学院发布并开源 Nex N3-266B-Base 02:39
-https://mp.weixin.qq.com/s/5_cYgk8mKQCDy6bC7ctFSg
-https://modelscope.cn/models/nex-agi/Nex-N3-266B-Phase3
-
-Weight Space Labs 发布并开源 Theta 02:48
-https://weightspacelabs.ai/theta/
-https://huggingface.co/collections/weightspacelabs/theta
-
-Anthropic 推出 Claude 的 QuickBooks 插件 03:03
-https://claude.com/resources/articles/intuit-quickbooks-in-claude
-
-Nous Research 发布 Hermes Agent 1.0.0 03:09
-https://x.com/NousResearch/status/2130395444509323555
-https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0/release-notes-full
-
-OpenAI 称内部模型有时会推演行动如何影响未来模型 03:21
-https://openai.com/safety-alignment/update-aware-reasoning
-https://x.com/Marcus_J_W/status/2130399992393458108
-
-World Labs 发布 Atlas 技术报告，计划 2027 年初开源权重 03:35
-https://worldlabs.ai/blog/atlas-paper
-https://x.com/theworldlabs/status/2130362464902709449
-
-Anthropic 分享 Claude agent harness 设计建议 03:48
-https://claude.dev/blog/unhobbling-agent-harnesses/
-https://x.com/ClaudeDevs/status/2130377920824877172
-
-Claude Fable 5.2 辅助发现矮行星候选体 TESS TNO-2 03:58
-https://anthropic.com/research/new-dwarf-planet-hidden-in-public-data
-https://x.com/AnthropicAI/status/2130380798281068685
-
-OpenRouter 发布《State of AI 2026》报告 04:11
-https://openrouter.ai/state-of-ai/2026
-https://x.com/OpenRouter/status/2130331829920207278
-
-Artificial Analysis 发布并开源 Office 评测数据 04:22
-https://artificialanalysis.ai/articles/ai-agents-office-work-browser
-https://huggingface.co/datasets/ArtificialAnalysis/AA-PaperPusher
-https://x.com/ArtificialAnlys/status/2130226730027954568
-
-Arena 推出 Arena 3D Leaderboard 04:36
-https://arena.ai/blog/introducing-the-arena-3d-leaderboard
-https://x.com/arena/status/2125288739886821624
-
-Microsoft AI CEO：自研模型刻意落后前沿 04:51
-https://www.businessinsider.com/microsoft-ai-ceo-says-it-lags-openai-anthropic-deliberately-2026-12
-
-Searchlight Cyber 发现 NemesIIS 漏洞 05:06
-https://openai.com/index/vulnerability-response-with-ai
-https://www.slcyber.io/research/nemesiis
-https://x.com/OpenAI/status/2130429982266843333
-
-Microsoft 发布 AI Safety Can’t Wait 白皮书 05:15
-https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/
-https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentat</media:description>
-   <media:community>
-    <media:starRating count="26" average="5.00" min="1" max="5"/>
-    <media:statistics views="1680"/>
+    <media:statistics views="1931"/>
    </media:community>
   </media:group>
  </entry>
