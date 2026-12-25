@@ -11,6 +11,99 @@
  </author>
  <published>2018-05-14T20:46:11+00:00</published>
  <entry>
+  <id>yt:video:6Vz6FdzikMQ</id>
+  <yt:videoId>6Vz6FdzikMQ</yt:videoId>
+  <yt:channelId>UCdp4_l1vPmpN-gDbUwhaRUQ</yt:channelId>
+  <title>How do Video Game Consoles Work?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=6Vz6FdzikMQ"/>
+  <author>
+   <name>Branch Education</name>
+   <uri>https://www.youtube.com/channel/UCdp4_l1vPmpN-gDbUwhaRUQ</uri>
+  </author>
+  <published>2026-12-24T18:55:00+00:00</published>
+  <updated>2026-12-25T07:58:43+00:00</updated>
+  <media:group>
+   <media:title>How do Video Game Consoles Work?</media:title>
+   <media:content url="https://www.youtube.com/v/6Vz6FdzikMQ?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/6Vz6FdzikMQ/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Watch the behind-the-scenes fight over the PlayStation controller on Nebula, 50% off: https://go.nebula.tv/brancheducation
+
+I always thought video game consoles were simply cheaper desktop computers that, you know, could only run video games. Well, in this video, we take a deep dive into the video game console and explore why it's actually not at all like a desktop computer, and how, despite having worse specs, consoles are actually better at running video games than computers. I hadn't thought much about it, but for decades video game consoles had no storage, and so for many consoles, the save games were stored directly on the game cartridge itself.
+
+Also, perhaps one of our favorite video games growing up was FF7, so we explore how exactly it works, like, really works. The PS1 had only 3.5 MEGABYTES of memory, and yet it was able to run a generation-defining game like FF7, with 40+ hours of amazing gameplay, including incredible cutscenes, difficult boss battles, and dozens of minigames inside the game itself.
+
+Special thanks to Rodrigo Copetti for helping out with the research and initial script writing.  Take a look at his website if you want to learn more about video game consoles. https://www.copetti.org/
+
+Table of Contents:
+00:00 – Diving Into a Video Game Console
+01:33 – Hundreds of Different Consoles with Frozen Specs
+02:01 – Exploring the PlayStation
+03:09 – BIOS: Basic Input Output System
+03:59 – How does the CD Drive Work?
+07:29 – CD Controller
+08:32 – Executable, Config and Game Engine
+08:52 – Save Files from the Memory Card
+09:43 – The Origin of the PlayStation
+10:14 – Nebula Sponsorship
+12:00 – How is Final Fantasy 7 Run on the PS1?
+12:41 – FF7 Game Engine and Architecture
+13:24 – FF7 Field Module
+14:09 – FF7 World Module
+14:13 – FF7 Battle Module
+14:56 – FF7 Mini-Games Module
+15:02 – FF7 Menu Module
+15:08 – FF7 Cutscene Module
+15:33 – Module Swapping Example 1
+17:39 – Module Swapping Example 2
+18:10 – Paging in Crash Bandicoot
+19:04 – Phil Lee, Narrator of Branch Education
+20:19 – How Exactly are Consoles Different from PCs?
+22:19 – Difference in Specs: Console vs PC
+22:57 – Notes on OS in Consoles and Versions of Consoles
+23:50 – Future Topics on Game Consoles
+24:11 – Thank you To Rodrigo Copetti and Patreon Supporters
+
+ 
+We’re planning a series of videos on How AI Works. 
+Any contribution would greatly help make this series and keep it free. https://www.patreon.com/brancheducation 
+Branch Education Website: https://www.branch.education 
+Branch Education Facebook: https://www.facebook.com/BranchEducation/
+ 
+Key Branches from this video are: 
+How do Video Game Graphics Work? https://youtu.be/C8YtdC8mxTU
+How do GPUs Work? https://youtu.be/h9Z4oGN89MU
+How does Ray Tracing Work? https://youtu.be/iOlehM5kNSk
+
+Animation: Max Botirov, Muazzam Azizova, Sherdil Davronov, Mike Radjabov
+Research, Script and Editing: Teddy Tablante
+Twitter: @teddytablante
+Modeling: Prakash Kakadiya
+Voice Over: Phil Lee
+Sound Design by Drilu: www.drilu.studio
+Sound Design and Mix: Luis Huesca
+ 
+Erratum:  
+
+Rodrigo Copetti. (2019). PlayStation Architecture: A Practical Analysis. copetti.org.
+
+Walker, J., and the Qhimm Team. (n.d.). Gears: A Look Inside the Final Fantasy VII Game Engine. Q-Gears Project.
+
+Korth, M. (2022). Nocash PSXSPX PlayStation Specifications. problemkaputt.de.
+
+Gavin, A. (2011). Crash Bandicoot – Teaching an Old Dog New Bits, Part 3 [Blog]. All Things Andy Gavin.
+
+Ecma International. (1996). Standard ECMA-130: Data Interchange on Read-Only 120 mm Optical Data Disks (CD-ROM), 2nd Edition. Ecma International.
+
+Wikipedia contributors. &quot;PlayStation (console)&quot;. &quot;PlayStation technical specifications&quot;. &quot;Final Fantasy VII&quot;. &quot;Compact disc&quot;. &quot;Super Nintendo Entertainment System&quot;. Wikipedia, The Free Encyclopedia, Visited December 22nd 2026
+ 
+#VideoGames #PS5 #FF7</media:description>
+   <media:community>
+    <media:starRating count="7980" average="5.00" min="1" max="5"/>
+    <media:statistics views="185767"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
   <id>yt:video:4l7gFlo_YNw</id>
   <yt:videoId>4l7gFlo_YNw</yt:videoId>
   <yt:channelId>UCdp4_l1vPmpN-gDbUwhaRUQ</yt:channelId>
@@ -78,8 +171,8 @@ Wikipedia contributors. &quot;High Bandwidth Memory&quot;. &quot;Through-silicon
  
 #HBM #AIMemory #MemoryPrices</media:description>
    <media:community>
-    <media:starRating count="4389" average="5.00" min="1" max="5"/>
-    <media:statistics views="209441"/>
+    <media:starRating count="4878" average="5.00" min="1" max="5"/>
+    <media:statistics views="238328"/>
    </media:community>
   </media:group>
  </entry>
@@ -171,8 +264,8 @@ Wikipedia contributors. “Adder (electronics)”. “Binary Multiplier”. “W
  
 #AIProcessor #Transistor #HowAIWorks</media:description>
    <media:community>
-    <media:starRating count="19097" average="5.00" min="1" max="5"/>
-    <media:statistics views="633540"/>
+    <media:starRating count="19411" average="5.00" min="1" max="5"/>
+    <media:statistics views="644327"/>
    </media:community>
   </media:group>
  </entry>
@@ -202,8 +295,8 @@ Subscribe for more 3D-animated explainers on how technology works.
 
 #binary #computers #cpu #transistors #engineering #shorts #brancheducation</media:description>
    <media:community>
-    <media:starRating count="1983" average="5.00" min="1" max="5"/>
-    <media:statistics views="38022"/>
+    <media:starRating count="1986" average="5.00" min="1" max="5"/>
+    <media:statistics views="38207"/>
    </media:community>
   </media:group>
  </entry>
@@ -259,8 +352,8 @@ Attribution: Cyberpunk Hovercar by Lionsharp Studios is licensed under Creative 
  
 #HardDrive #HDD #HowItWorks #Engineering #ComputerHardware</media:description>
    <media:community>
-    <media:starRating count="7611" average="5.00" min="1" max="5"/>
-    <media:statistics views="368871"/>
+    <media:starRating count="7633" average="5.00" min="1" max="5"/>
+    <media:statistics views="369751"/>
    </media:community>
   </media:group>
  </entry>
@@ -285,7 +378,7 @@ Attribution: Cyberpunk Hovercar by Lionsharp Studios is licensed under Creative 
 #Microchips #EUV #Engineering #HowItsMade #BranchEducation</media:description>
    <media:community>
     <media:starRating count="24009" average="5.00" min="1" max="5"/>
-    <media:statistics views="791768"/>
+    <media:statistics views="792050"/>
    </media:community>
   </media:group>
  </entry>
@@ -313,8 +406,8 @@ This is how modern chip manufacturing achieves extraordinary speed and accuracy.
 
 #GPU #Semiconductor #ChipManufacturing #Engineering #Technology #Microchips #BranchEducation</media:description>
    <media:community>
-    <media:starRating count="7662" average="5.00" min="1" max="5"/>
-    <media:statistics views="359840"/>
+    <media:starRating count="7666" average="5.00" min="1" max="5"/>
+    <media:statistics views="360219"/>
    </media:community>
   </media:group>
  </entry>
@@ -385,8 +478,8 @@ Klaus Finkenzeller — RFID Handbook, 3rd ed. (Wiley)
 
 #Taptopay #WirelessPayments #Contactless Payment</media:description>
    <media:community>
-    <media:starRating count="26641" average="5.00" min="1" max="5"/>
-    <media:statistics views="801334"/>
+    <media:starRating count="26677" average="5.00" min="1" max="5"/>
+    <media:statistics views="802436"/>
    </media:community>
   </media:group>
  </entry>
@@ -452,8 +545,8 @@ We used a CT Scan by Lumafield for reference in modeling the microSD Card
 
 #microSD #IEEE #Storage</media:description>
    <media:community>
-    <media:starRating count="32586" average="5.00" min="1" max="5"/>
-    <media:statistics views="1832563"/>
+    <media:starRating count="32611" average="5.00" min="1" max="5"/>
+    <media:statistics views="1834601"/>
    </media:community>
   </media:group>
  </entry>
@@ -485,8 +578,8 @@ Watch the full video on EUV Photolithography:  https://youtu.be/B2482h_TNwg
 
 #Shorts #GPU #Nvidia #EUV #Photolithography #Microchip #Semiconductor #ChipManufacturing #SiliconWafer #Nanotechnology #TechExplained #Engineering #ASML #ComputerHardware #ScienceShorts</media:description>
    <media:community>
-    <media:starRating count="38778" average="5.00" min="1" max="5"/>
-    <media:statistics views="1121471"/>
+    <media:starRating count="38785" average="5.00" min="1" max="5"/>
+    <media:statistics views="1122419"/>
    </media:community>
   </media:group>
  </entry>
@@ -515,7 +608,7 @@ https://youtu.be/16zrEPOsIcI
 #Shorts #AppleII #AppleComputer #RetroTech #VintageComputers #ComputerHistory #RetroComputing #ClassicTech #TechHistory #HowComputersWork</media:description>
    <media:community>
     <media:starRating count="1851" average="5.00" min="1" max="5"/>
-    <media:statistics views="63387"/>
+    <media:statistics views="63446"/>
    </media:community>
   </media:group>
  </entry>
@@ -541,8 +634,8 @@ Watch the full video to see how it all fits together. 🔬https://youtu.be/_Pqfj
 
 #semiconductors #chips #engineering #howitworks #technology #smartphone #transistors #computerscience</media:description>
    <media:community>
-    <media:starRating count="20162" average="5.00" min="1" max="5"/>
-    <media:statistics views="656994"/>
+    <media:starRating count="20191" average="5.00" min="1" max="5"/>
+    <media:statistics views="658661"/>
    </media:community>
   </media:group>
  </entry>
@@ -572,8 +665,8 @@ This is why modern chip manufacturing is one of the most expensive industries on
 
 #Shorts #EUV #Photolithography #Microchip #Semiconductor #ChipManufacturing #ASML #Nanotechnology #Engineering #TechExplained #ScienceShorts #FutureTech #CPU #GPU #SiliconWafer</media:description>
    <media:community>
-    <media:starRating count="5406" average="5.00" min="1" max="5"/>
-    <media:statistics views="153275"/>
+    <media:starRating count="5416" average="5.00" min="1" max="5"/>
+    <media:statistics views="153569"/>
    </media:community>
   </media:group>
  </entry>
@@ -600,8 +693,8 @@ https://youtu.be/16zrEPOsIcI
 
 #cpu #computer #computerscience</media:description>
    <media:community>
-    <media:starRating count="6491" average="5.00" min="1" max="5"/>
-    <media:statistics views="153984"/>
+    <media:starRating count="6496" average="5.00" min="1" max="5"/>
+    <media:statistics views="154206"/>
    </media:community>
   </media:group>
  </entry>
@@ -686,112 +779,8 @@ See the DRAM, SSD, and HDD videos for all the references in there.
  
 #DRAM #SSD #Micron</media:description>
    <media:community>
-    <media:starRating count="21889" average="5.00" min="1" max="5"/>
-    <media:statistics views="555420"/>
-   </media:community>
-  </media:group>
- </entry>
- <entry>
-  <id>yt:video:aa6YISbAJEA</id>
-  <yt:videoId>aa6YISbAJEA</yt:videoId>
-  <yt:channelId>UCdp4_l1vPmpN-gDbUwhaRUQ</yt:channelId>
-  <title>The Incredible Evolution of Computers</title>
-  <link rel="alternate" href="https://www.youtube.com/watch?v=aa6YISbAJEA"/>
-  <author>
-   <name>Branch Education</name>
-   <uri>https://www.youtube.com/channel/UCdp4_l1vPmpN-gDbUwhaRUQ</uri>
-  </author>
-  <published>2026-02-17T12:59:08+00:00</published>
-  <updated>2026-10-04T20:17:51+00:00</updated>
-  <media:group>
-   <media:title>The Incredible Evolution of Computers</media:title>
-   <media:content url="https://www.youtube.com/v/aa6YISbAJEA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
-   <media:thumbnail url="https://i2.ytimg.com/vi/aa6YISbAJEA/hqdefault.jpg" width="480" height="360"/>
-   <media:description>Go to http://brilliant.org/BranchEducation/ for a 30-day free trial and expand your knowledge. Use this link to get a 20% discount on their annual premium membership.
-
-Computers used to be huge, taking up an entire room, yet modern smartphones that fit in your pocket are millions of times more powerful than those room‑sized mainframes. So how did we get from heavy, slow computers to incredibly powerful smartphones? Well, in this video, we’ll explore the evolution of computers over the past 80 years and also look ahead to the future of computing and AI processors. Throughout the video, we’ll focus not just on transistor counts and Moore’s law, but on the fundamental technological shifts between generations of computers.  So stick around and let's explore the Evolution of Computers!
-
-Table of Contents for The Evolution of Computers
-00:00 - The Evolution of Computers 1945-2026
-00:57 - Computer Disassembly
-02:05 - Much more than Moore's Law
-03:30 - The 8 Ages of Computer Evolution
-05:12 - Dozens of Zeroes of Processing Power
-06:27 - Age 1: Transistorization
-08:44 - Age 1: The First Transistorized Computers
-09:45 - The Evolution of Computer Memory
-11:11 - Brilliant Sponsorship
-12:58 - Age 2: Packaging Transistors
-15:41 - Age 2: Why are Mainframes So Big?
-19:42 - Age 2: The beginning of the Integrated Circuit 
-22:57 - Age 2: The First CPU
-25:30 - How do technology leaders fall behind?
-29:55 - Age 3: The Frequency Race
-30:29 - Behind the Scenes
-31:51 - The 8 Ages of The Evolution of Computers
-33:03 - Thank You to Our Supporters
-
-If you want to support our production of the next episodes on the Evolution of Computers, 
-Any contribution would greatly help make these videos. https://www.patreon.com/brancheducation 
-Branch Education Website: https://www.branch.education 
-Branch Education Facebook: https://www.facebook.com/BranchEducation/
-
-Primary Animator and Director:  Adrei Dulay
-Secondary Animators: Parvesh Khatri, Sahil Khatri
-Research, Script and Editing: Teddy Tablante
-Twitter: @teddytablante
-Modeling:  Prakash Kakadiya &amp; Adrei Dulay
-Image and Thumbnail Editing: Adrei Dulay &amp; Sahil Khatri
-Voice Over: Phil Lee
-Sound Design by Drilu: www.drilu.studio
-Sound Design and Mix: Luis Huesca
-
-Erratum:  
-
-Attribution:
-Photo Attribution in Order of Appearance
-Harvard Mark 1 | Computer. Public Domain. Wikimedia Commons​
-Colossus Mark 1 | Computer. Bletchley Park. Farai Gandiya. Wikimedia Commons​
-The Z3 | Computer. Deutsches Museum, Munich. Venusianer. Wikimedia Commons​
-&quot;Victory&quot;|Computer. Public Domain. Wikimedia Commons​
-1st-Transistor. Unitronic. Wikimedia Commons​
-​RCA 501| Mainframe. RCA Corporation. Via Computer History Museum​
-IBM 7090| Mainframe. NASA. Wikimedia Commons
-NEAC 2203 | Computer. Statistics Bureau, Japan. NEC. Wikimedia Commons​
-Mercury Delay-Line Store of the Univac I Computer.  Deutsches Museum, Munich.  Tiia Monto. Wikimedia Commons ​
-Williams-Kilburn Tube. Manchester Mark I.  ArnoldReinhold. Wikimedia Commons​
-Left to Right
-IBM System 360 Model 30| Mainframe. Computer History Museum. ArnoldReinhold. Wikimedia Commons
-IBM System 360 Model 75|Mainframe. University of Waterloo Archives. Wikimedia Commons​
-IBM System 360 Model 91| Mainframe. Public Domain. Wikimedia Commons ​ ​
-IBM System 360 Model 20 | Mainframe. Oslo Museum. Ørnelund, Leif. Wikimedia Commons​
-IBM System 360 Model 25| Mainframe. Vienna. JonnyBrazil. Wikimedia Commons​
-IBM System 360 Model 40| Mainframe. Kyoto-Day9. Wikimedia Commons​
-IBM System 360 Model 44| Mainframe. Living Computers: Museum+Labs. Wikimedia Commons​
-IBM System 360 Model 50| Mainframe. Sandstein. Wikimedia Commons​
-IBM System 360 Model 65| Mainframe. Living Computers: Museum+Labs. Wikimedia Commons​
-IBM System 360 Model 67| Mainframe. Public Domain. Wikimedia Commons​
-IBM System 360 Model 85|Mainframe. Public Domain. Wikimedia Commons​
-IBM System 360 Model 195| Mainframe. German Federal Archive. Wikimedia Commons​
-SMIL Drum Memory|Memory. Nixdorf. Wikimedia Commons ​
-Apollo Guidance Computer NOR-gate die| IC. Public Domain. Wikimedia Commons​
-Apollo Guidance Computer| Computer. Steve Jurvetson. Flickr​
-​the 74181 TTL 4 bits ALU schematics. Stéphane Tsacas. Wikimedia Commons​
-Altair 8800 | Computer. California. Michael Holley. Wikimedia Commons ​
-Sphere 1 | Personal Computer. Ben Zotto. Wikimedia Commons ​
-TRS-80 Model 1 | Personal Computer. Prolete. Wikimedia Commons​
-TRS-80 Model 1 | Personal Computer. Prolete. Wikimedia Commons​
-United States v. International Business Machines Corp.
-“I.B.M. Antitrust Suit Opens With U.S. Seeking Break‐Up.”
- New York Times, May 20, 1975, Business &amp; Finance, 53.​
-
-
-
-
-#Computers #HistoryofComputers #HowItWorks</media:description>
-   <media:community>
-    <media:starRating count="39311" average="5.00" min="1" max="5"/>
-    <media:statistics views="960243"/>
+    <media:starRating count="21909" average="5.00" min="1" max="5"/>
+    <media:statistics views="556388"/>
    </media:community>
   </media:group>
  </entry>

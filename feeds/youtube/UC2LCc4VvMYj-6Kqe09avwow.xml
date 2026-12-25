@@ -28,8 +28,8 @@
    <media:thumbnail url="https://i1.ytimg.com/vi/TdMf1fQyT4o/hqdefault.jpg" width="480" height="360"/>
    <media:description>The shift from monolithic chips to multi-chiplet designs makes data movement much more complicated. AXI to UCIe bridges can connect two chiplets together if they need a non-coherent connection, but that approach runs out of steam quickly when more chiplets are involved and when coherency is required. Rick Bye, director of product management and marketing at Arteris, talks with Semiconductor Engineering about how networks on chip can be used to speed up data movement, to simplify that movement across multiple chiplets, and to enable bi-directional data flow with minimal real estate.</media:description>
    <media:community>
-    <media:starRating count="17" average="5.00" min="1" max="5"/>
-    <media:statistics views="909"/>
+    <media:starRating count="18" average="5.00" min="1" max="5"/>
+    <media:statistics views="926"/>
    </media:community>
   </media:group>
  </entry>
@@ -52,7 +52,7 @@
    <media:description>LLMs have two phases, prefill and decode. During prefill, you deposit tokens and discard all but the last one. During decode, you only process one at a time. That creates a big gap, which in turn impacts how much bandwidth is needed inside a chip at any point in time. Sharad Chole, chief scientist and co-founder of Expedera, talks with Semiconductor Engineering about how to close that gap and maximize resources in order to get the best throughput, why it's so critical to do this with a real workload, and why most models are turning into a mixture of experts approach.</media:description>
    <media:community>
     <media:starRating count="9" average="5.00" min="1" max="5"/>
-    <media:statistics views="691"/>
+    <media:statistics views="696"/>
    </media:community>
   </media:group>
  </entry>
@@ -74,8 +74,8 @@
    <media:thumbnail url="https://i3.ytimg.com/vi/v5me-YHuHhc/hqdefault.jpg" width="480" height="360"/>
    <media:description>AI is driving the chip industry harder and faster than ever, requiring more decisions about everything from atomistic simulation to materials chemistry to the structural stability of a 3D architecture. The big question now is whether those decisions should be based on data or physics, or some combination of both. David Fried, chief AI officer and corporate vice president for Semiverse Solutions at Lam Research, talks with Semiconductor Engineering about different approaches to speed up simulations, how to account for process variability with angstrom-level accuracy, and how to optimize systems for different memories and packaging options.</media:description>
    <media:community>
-    <media:starRating count="16" average="5.00" min="1" max="5"/>
-    <media:statistics views="1103"/>
+    <media:starRating count="17" average="5.00" min="1" max="5"/>
+    <media:statistics views="1105"/>
    </media:community>
   </media:group>
  </entry>
@@ -98,7 +98,7 @@
    <media:description>Humanoid robots, autonomous vehicles, and drones all share one thing in common — they can only function as long as the battery lasts. After that, they need to return to a charger. Today, in the case of humanoid robots, usefulness may only last a few hours per charge. So how can that time be extended? There's no simple answer because no single component will solve all problems, but the underlying basics remain the same — efficient processing, denser and faster memory, and optimized data movement between processors and memories. Frank Ferro, group director for product management at Cadence, talks with Semiconductor Engineering about why data hierarchies are so critical for physical AI, what can be done on the memory side to speed up read/write times, and how to maximize performance while keeping costs down.</media:description>
    <media:community>
     <media:starRating count="44" average="5.00" min="1" max="5"/>
-    <media:statistics views="2466"/>
+    <media:statistics views="2471"/>
    </media:community>
   </media:group>
  </entry>
@@ -143,7 +143,7 @@
    <media:thumbnail url="https://i1.ytimg.com/vi/tt5Xcjf9MVo/hqdefault.jpg" width="480" height="360"/>
    <media:description>Physical AI poses a host of new challenges for chip engineers. These systems contain a mix of compute elements, which collectively must process a stream of real-time data, analyze it, make decisions, and still function long enough on a battery to be useful. The key here is deciding what data gets processed where, and how to minimize the movement of data. Ashley Stevens, director of product management and marketing at Arteris, talks with Semiconductor Engineering about why data movement plays such an important role in these systems, why coherent interconnects are better suited to CPUs and non-coherent interconnects are better for AI acceleration, and what other challenges engineers will face going forward.</media:description>
    <media:community>
-    <media:starRating count="13" average="5.00" min="1" max="5"/>
+    <media:starRating count="12" average="5.00" min="1" max="5"/>
     <media:statistics views="1069"/>
    </media:community>
   </media:group>
@@ -167,7 +167,7 @@
    <media:description>Increasingly complex chip designs require more test data than those developed at older nodes and on single planar dies. The challenge is moving all of that data through the system without slowing down the testing process. Vidya Neerkundar, director of DFT product management for Siemens EDA's Tessent Division, talks with Semiconductor Engineering about the different test options, which ones work best where, and how different standards impact the test process.</media:description>
    <media:community>
     <media:starRating count="10" average="5.00" min="1" max="5"/>
-    <media:statistics views="1474"/>
+    <media:statistics views="1475"/>
    </media:community>
   </media:group>
  </entry>
@@ -259,7 +259,7 @@
    <media:description>The use of AI agents in chip design has been limited to small portions of the design flow. Engineers have been proceeding cautiously to understand how agents work, how to ensure they are delivering consistent results, and how different agents work together. The next step is to extend their role beyond just gluing together coding and tooling functions. Mehir Arora, head of engineering at ChipAgents, talks with Semiconductor Engineering about what happens when the role of AI agents is expanded to include semantics and physics, what's happens when agents work in parallel on different engineering problems, and what's needed to achieve a 10X or greater improvement in productivity.</media:description>
    <media:community>
     <media:starRating count="52" average="5.00" min="1" max="5"/>
-    <media:statistics views="2676"/>
+    <media:statistics views="2683"/>
    </media:community>
   </media:group>
  </entry>
@@ -282,7 +282,7 @@
    <media:description>More data, more processing elements, and more memories are making it much harder to maintain consistent throughput in a multi-die assembly. There is more concurrent traffic, more potential interactions, and more protocol layers. Ashish Darbari, CEO of Axiomise, talks with Semiconductor Engineering about the of coherency on serialization bugs, how to ensure data is secure, and how to ferret out the root cause of problems like silent data corruption using formal technology.</media:description>
    <media:community>
     <media:starRating count="14" average="5.00" min="1" max="5"/>
-    <media:statistics views="7456"/>
+    <media:statistics views="7458"/>
    </media:community>
   </media:group>
  </entry>
