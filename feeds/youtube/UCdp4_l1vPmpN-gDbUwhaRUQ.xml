@@ -11,6 +11,79 @@
  </author>
  <published>2018-05-14T20:46:11+00:00</published>
  <entry>
+  <id>yt:video:wXCV1rCd6rg</id>
+  <yt:videoId>wXCV1rCd6rg</yt:videoId>
+  <yt:channelId>UCdp4_l1vPmpN-gDbUwhaRUQ</yt:channelId>
+  <title>PCIe, NVLink, InfiniBand, Unified Bus: How do AI Chips Connect?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=wXCV1rCd6rg"/>
+  <author>
+   <name>Branch Education</name>
+   <uri>https://www.youtube.com/channel/UCdp4_l1vPmpN-gDbUwhaRUQ</uri>
+  </author>
+  <published>2026-12-28T00:25:38+00:00</published>
+  <updated>2026-12-28T07:38:34+00:00</updated>
+  <media:group>
+   <media:title>PCIe, NVLink, InfiniBand, Unified Bus: How do AI Chips Connect?</media:title>
+   <media:content url="https://www.youtube.com/v/wXCV1rCd6rg?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/wXCV1rCd6rg/hqdefault.jpg" width="480" height="360"/>
+   <media:description>To learn more about how Huawei's UnifiedBus connects AI processors into SuperPoDs and SuperClusters, visit:  https://www.huawei.com/en/news/2026/9/hc-lingqu-agent-ai
+This is a dedicated video sponsored by Huawei.
+
+Training a cutting-edge AI model takes thousands of AI processors working together for months, and to do that, an entire data center has to operate as if it were a SINGLE computer. In the system we'll explore, that's 8,192 AI processors, all connected into one machine. But how exactly do you turn a room full of servers into one massive computer? In this video, we explore the three types of connections inside an AI data center: I/O and memory, typically handled by PCIe; scale-up, handled by NVLink; and scale-out, handled by InfiniBand. We also discuss UnifiedBus, a newer protocol designed to handle all three.
+
+A UnifiedBus SuperPod links 8,192 AI processors and 2,048 CPUs using nested meshes of copper wires and optical fibers. Every processor shares a single global address space, so one chip can read from or write to the memory of another chip on the other side of the data center. 
+
+Table of Contents:
+00:00 – Connecting an Entire AI Datacenter Together
+00:25 – The Three Types of Connections
+01:05 – UnifiedBus
+02:09 – IO and Memory:  PCIe
+04:46 – Scale-UP: NVLink
+06:09 – Scale-Out: InfiniBand
+07:17 – Bus and Memory Semantics vs Network and Message Semantics
+08:27 – UnifiedBus and All 3 Connections
+09:14 – UnifiedBus Scale-Up and Nested Meshes
+10:24 – UnifiedBus and Scale-Out and LoadStore and URMA
+11:41 – Near Package Optics
+ 
+We’re planning a series of videos on How AI Works. 
+Any contribution would greatly help make this series and keep it free. https://www.patreon.com/brancheducation 
+Branch Education Website: https://www.branch.education 
+Branch Education Facebook: https://www.facebook.com/BranchEducation/
+ 
+Key Branches from this video are: 
+How do AI Processors Work? https://youtu.be/vDwLVl_A_Sk
+How do GPUs Work? https://youtu.be/h9Z4oGN89MU
+How do CPUs Work? https://youtu.be/16zrEPOsIcI
+
+Animation: Adrei Dulay, Randy Catequista, Adam Silven, Robert Valeros, Samee Abdelrahman
+Research, Script and Editing: Teddy Tablante
+Twitter: @teddytablante
+Modeling: Prakash Kakadiya
+Voice Over: Phil Lee
+Sound Design by Drilu: www.drilu.studio
+Sound Design and Mix: Luis Huesca
+ 
+Erratum:  
+
+Liao, H., et al. (2025). UB-Mesh: A Hierarchically Localized nD-FullMesh Datacenter Network Architecture. arXiv:2503.20377.
+
+Leiserson, C. E. (1985). Fat-Trees: Universal Networks for Hardware-Efficient Supercomputing. IEEE Transactions on Computers, C-34(10), 892–901.
+
+PCI-SIG. (2022). PCI Express Base Specification, Revision 6.0. PCI-SIG.
+
+NVIDIA Corporation. (2026). Inside the NVIDIA Rubin Platform: Six New Chips, One AI Supercomputer [Technical Blog]. NVIDIA.
+
+Wikipedia contributors. &quot;PCI Express&quot;. &quot;NVLink&quot;. &quot;InfiniBand&quot;. &quot;Remote direct memory access&quot;. &quot;Clos network&quot;. Wikipedia, The Free Encyclopedia, Visited December 21st 2026
+ 
+#PCIe #NVLink #UnifiedBus</media:description>
+   <media:community>
+    <media:starRating count="3402" average="5.00" min="1" max="5"/>
+    <media:statistics views="135335"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
   <id>yt:video:6Vz6FdzikMQ</id>
   <yt:videoId>6Vz6FdzikMQ</yt:videoId>
   <yt:channelId>UCdp4_l1vPmpN-gDbUwhaRUQ</yt:channelId>
@@ -21,7 +94,7 @@
    <uri>https://www.youtube.com/channel/UCdp4_l1vPmpN-gDbUwhaRUQ</uri>
   </author>
   <published>2026-12-24T18:55:00+00:00</published>
-  <updated>2026-12-25T07:58:43+00:00</updated>
+  <updated>2026-12-27T15:20:01+00:00</updated>
   <media:group>
    <media:title>How do Video Game Consoles Work?</media:title>
    <media:content url="https://www.youtube.com/v/6Vz6FdzikMQ?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -98,8 +171,8 @@ Wikipedia contributors. &quot;PlayStation (console)&quot;. &quot;PlayStation tec
  
 #VideoGames #PS5 #FF7</media:description>
    <media:community>
-    <media:starRating count="14366" average="5.00" min="1" max="5"/>
-    <media:statistics views="410555"/>
+    <media:starRating count="16035" average="5.00" min="1" max="5"/>
+    <media:statistics views="454953"/>
    </media:community>
   </media:group>
  </entry>
@@ -171,8 +244,8 @@ Wikipedia contributors. &quot;High Bandwidth Memory&quot;. &quot;Through-silicon
  
 #HBM #AIMemory #MemoryPrices</media:description>
    <media:community>
-    <media:starRating count="5476" average="5.00" min="1" max="5"/>
-    <media:statistics views="282900"/>
+    <media:starRating count="5717" average="5.00" min="1" max="5"/>
+    <media:statistics views="298208"/>
    </media:community>
   </media:group>
  </entry>
@@ -187,7 +260,7 @@ Wikipedia contributors. &quot;High Bandwidth Memory&quot;. &quot;Through-silicon
    <uri>https://www.youtube.com/channel/UCdp4_l1vPmpN-gDbUwhaRUQ</uri>
   </author>
   <published>2026-12-11T13:21:12+00:00</published>
-  <updated>2026-12-23T07:21:49+00:00</updated>
+  <updated>2026-12-27T15:23:22+00:00</updated>
   <media:group>
    <media:title>The Brain of an AI</media:title>
    <media:content url="https://www.youtube.com/v/vDwLVl_A_Sk?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -264,8 +337,8 @@ Wikipedia contributors. “Adder (electronics)”. “Binary Multiplier”. “W
  
 #AIProcessor #Transistor #HowAIWorks</media:description>
    <media:community>
-    <media:starRating count="19901" average="5.00" min="1" max="5"/>
-    <media:statistics views="661065"/>
+    <media:starRating count="20152" average="5.00" min="1" max="5"/>
+    <media:statistics views="667737"/>
    </media:community>
   </media:group>
  </entry>
@@ -295,8 +368,8 @@ Subscribe for more 3D-animated explainers on how technology works.
 
 #binary #computers #cpu #transistors #engineering #shorts #brancheducation</media:description>
    <media:community>
-    <media:starRating count="1998" average="5.00" min="1" max="5"/>
-    <media:statistics views="38575"/>
+    <media:starRating count="2000" average="5.00" min="1" max="5"/>
+    <media:statistics views="38761"/>
    </media:community>
   </media:group>
  </entry>
@@ -352,8 +425,8 @@ Attribution: Cyberpunk Hovercar by Lionsharp Studios is licensed under Creative 
  
 #HardDrive #HDD #HowItWorks #Engineering #ComputerHardware</media:description>
    <media:community>
-    <media:starRating count="7671" average="5.00" min="1" max="5"/>
-    <media:statistics views="371302"/>
+    <media:starRating count="7689" average="5.00" min="1" max="5"/>
+    <media:statistics views="372280"/>
    </media:community>
   </media:group>
  </entry>
@@ -377,8 +450,8 @@ Attribution: Cyberpunk Hovercar by Lionsharp Studios is licensed under Creative 
 
 #Microchips #EUV #Engineering #HowItsMade #BranchEducation</media:description>
    <media:community>
-    <media:starRating count="24013" average="5.00" min="1" max="5"/>
-    <media:statistics views="792529"/>
+    <media:starRating count="24019" average="5.00" min="1" max="5"/>
+    <media:statistics views="792915"/>
    </media:community>
   </media:group>
  </entry>
@@ -393,7 +466,7 @@ Attribution: Cyberpunk Hovercar by Lionsharp Studios is licensed under Creative 
    <uri>https://www.youtube.com/channel/UCdp4_l1vPmpN-gDbUwhaRUQ</uri>
   </author>
   <published>2026-10-05T17:14:33+00:00</published>
-  <updated>2026-12-06T14:39:33+00:00</updated>
+  <updated>2026-12-28T09:09:25+00:00</updated>
   <media:group>
    <media:title>Printing 92 GPU Chips in Just 18 Seconds! 🤯</media:title>
    <media:content url="https://www.youtube.com/v/V8m9UTl9aqw?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -406,8 +479,8 @@ This is how modern chip manufacturing achieves extraordinary speed and accuracy.
 
 #GPU #Semiconductor #ChipManufacturing #Engineering #Technology #Microchips #BranchEducation</media:description>
    <media:community>
-    <media:starRating count="7684" average="5.00" min="1" max="5"/>
-    <media:statistics views="361128"/>
+    <media:starRating count="7697" average="5.00" min="1" max="5"/>
+    <media:statistics views="366969"/>
    </media:community>
   </media:group>
  </entry>
@@ -478,8 +551,8 @@ Klaus Finkenzeller — RFID Handbook, 3rd ed. (Wiley)
 
 #Taptopay #WirelessPayments #Contactless Payment</media:description>
    <media:community>
-    <media:starRating count="26785" average="5.00" min="1" max="5"/>
-    <media:statistics views="804719"/>
+    <media:starRating count="26848" average="5.00" min="1" max="5"/>
+    <media:statistics views="806151"/>
    </media:community>
   </media:group>
  </entry>
@@ -545,8 +618,8 @@ We used a CT Scan by Lumafield for reference in modeling the microSD Card
 
 #microSD #IEEE #Storage</media:description>
    <media:community>
-    <media:starRating count="32674" average="5.00" min="1" max="5"/>
-    <media:statistics views="1839868"/>
+    <media:starRating count="32708" average="5.00" min="1" max="5"/>
+    <media:statistics views="1843079"/>
    </media:community>
   </media:group>
  </entry>
@@ -578,8 +651,8 @@ Watch the full video on EUV Photolithography:  https://youtu.be/B2482h_TNwg
 
 #Shorts #GPU #Nvidia #EUV #Photolithography #Microchip #Semiconductor #ChipManufacturing #SiliconWafer #Nanotechnology #TechExplained #Engineering #ASML #ComputerHardware #ScienceShorts</media:description>
    <media:community>
-    <media:starRating count="38809" average="5.00" min="1" max="5"/>
-    <media:statistics views="1124110"/>
+    <media:starRating count="38832" average="5.00" min="1" max="5"/>
+    <media:statistics views="1124856"/>
    </media:community>
   </media:group>
  </entry>
@@ -607,8 +680,8 @@ https://youtu.be/16zrEPOsIcI
 
 #Shorts #AppleII #AppleComputer #RetroTech #VintageComputers #ComputerHistory #RetroComputing #ClassicTech #TechHistory #HowComputersWork</media:description>
    <media:community>
-    <media:starRating count="1854" average="5.00" min="1" max="5"/>
-    <media:statistics views="63563"/>
+    <media:starRating count="1852" average="5.00" min="1" max="5"/>
+    <media:statistics views="63649"/>
    </media:community>
   </media:group>
  </entry>
@@ -634,8 +707,8 @@ Watch the full video to see how it all fits together. 🔬https://youtu.be/_Pqfj
 
 #semiconductors #chips #engineering #howitworks #technology #smartphone #transistors #computerscience</media:description>
    <media:community>
-    <media:starRating count="20291" average="5.00" min="1" max="5"/>
-    <media:statistics views="662826"/>
+    <media:starRating count="20342" average="5.00" min="1" max="5"/>
+    <media:statistics views="665354"/>
    </media:community>
   </media:group>
  </entry>
@@ -665,8 +738,8 @@ This is why modern chip manufacturing is one of the most expensive industries on
 
 #Shorts #EUV #Photolithography #Microchip #Semiconductor #ChipManufacturing #ASML #Nanotechnology #Engineering #TechExplained #ScienceShorts #FutureTech #CPU #GPU #SiliconWafer</media:description>
    <media:community>
-    <media:starRating count="5427" average="5.00" min="1" max="5"/>
-    <media:statistics views="154396"/>
+    <media:starRating count="5433" average="5.00" min="1" max="5"/>
+    <media:statistics views="154774"/>
    </media:community>
   </media:group>
  </entry>
@@ -693,94 +766,8 @@ https://youtu.be/16zrEPOsIcI
 
 #cpu #computer #computerscience</media:description>
    <media:community>
-    <media:starRating count="6507" average="5.00" min="1" max="5"/>
-    <media:statistics views="154661"/>
-   </media:community>
-  </media:group>
- </entry>
- <entry>
-  <id>yt:video:TfhL5kBiQVI</id>
-  <yt:videoId>TfhL5kBiQVI</yt:videoId>
-  <yt:channelId>UCdp4_l1vPmpN-gDbUwhaRUQ</yt:channelId>
-  <title>How does Computer Cache, Memory, and Storage Work? 🖥️💿🛠️</title>
-  <link rel="alternate" href="https://www.youtube.com/watch?v=TfhL5kBiQVI"/>
-  <author>
-   <name>Branch Education</name>
-   <uri>https://www.youtube.com/channel/UCdp4_l1vPmpN-gDbUwhaRUQ</uri>
-  </author>
-  <published>2026-05-28T13:35:42+00:00</published>
-  <updated>2026-10-27T00:17:41+00:00</updated>
-  <media:group>
-   <media:title>How does Computer Cache, Memory, and Storage Work? 🖥️💿🛠️</media:title>
-   <media:content url="https://www.youtube.com/v/TfhL5kBiQVI?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
-   <media:thumbnail url="https://i1.ytimg.com/vi/TfhL5kBiQVI/hqdefault.jpg" width="480" height="360"/>
-   <media:description>To learn more about how Micron memory and storage help enable AI at every level, visit: https://tinyurl.com/Micron-AI-data-center
- 
-Interested in working with Micron to make cutting-edge memory and storage solutions? Work at Micron: https://tinyurl.com/Micron-Careers
- 
-Your computer has over a dozen different memory and storage locations—from CPU registers to DRAM, SSDs and hard drives—and it needs every single one.  In this video, you’ll see exactly why.
-We're breaking down the entire explanation of the memory hierarchy into three parts. 
-First, a visual analogy using books and libraries that finally makes the wild tradeoffs in speed, capacity, and cost click. 
-Second, a nanoscopic tour inside registers, SRAM cache, DRAM, 3D NAND SSDs, and spinning hard drives to see how each one physically stores bits. 
-Third, the insane memory and storage stack powering modern AI servers, from HBM3E stacks to petabyte-scale NVMe data lakes.
-By the end, you'll understand exactly how your computer—and the AI servers training the world's largest models—juggle data across every layer of the hierarchy.
-
-Notes about the content:  As our example computer, we’re using a typical computer from 2026.  Of course, the specs vary based on the devices and the age of your computer, but all are within the ballpark.  Also, we chose to keep the units consistent when comparing the devices, which is why we focus on nanosecond access time rather than the number of clock cycles.  Consistency between units, we felt, was more important to get a sense of the magnitudes of difference.
-
-Table of Contents:
-00:00 – Why do computers use so many different data memory &amp; storage locations?
-02:06 – Why use Registers, Cache, Memory, and Storage? 
-03:49 – Building the visual representation of data
-07:58 – University Lecture on the Memory Hierarchy
-08:25 – Cloud Storage
-09:09 – How do Solid State Drives Work? Storage
-11:52 – How do Hard Disk Drives Work? Storage
-13:33 – How does DRAM Work? Memory
-15:20 – How does Cache Work? 
-16:14 – How do Registers Work?
-17:40 – Approximate Specifications
-18:51 – AI Memory Hierarchy
-19:22 – Why does AI need so much Memory and Storage?
-22:34 – The AI Memory Hierarchy, Micron Sponsored Segment
-26:42 – A Glimpse into the Memory Hierarchy
-26:59 – Thank you to our Patrons
-
-This video’s title is still a work in progress- so if you have some ideas let us know!!  Here are the options we thought through:
-How does Data Work Inside a Computer?
-Why Don’t Computers Just Use One Type of Memory? 🖥️💿🛠️
-A Complete Explanation of How Data Works Inside Your Computer!!
-Why do Computers use 12 (or more) Data Memory &amp; Storage Locations?
-What Exactly is the Memory Hierarchy?
- 
-We're working on more ambitious subjects like how AI works and Quantum Computers. Any contribution would greatly help make these videos. https://www.patreon.com/brancheducation 
-Branch Education Website: https://www.branch.education 
-Branch Education Facebook: https://www.facebook.com/BranchEducation/
- 
-Key Branches from this video are: 
-How does DRAM Work? https://youtu.be/7J7X7aZvMXQ
-How do SSDs Work? https://youtu.be/5Mh3o886qpg
-How do Hard Drives Work?  https://youtu.be/wtdnatmVdIg
-
-Animation: Mike Radjabov, Sherdil Davronov, Muazzam Azizova, Max Botirov, Javohir Xusan ogli
-Research, Script and Editing: Teddy Tablante
-Twitter: @teddytablante
-Modeling: Mike Radjabov, Prakash Kakadiya
-Voice Over: Phil Lee
-Sound Design by Drilu: www.drilu.studio
-Sound Design and Mix: Luis Huesca
- 
-Erratum:  
- Tanenbaum, A. S., &amp; Austin, T. (2013). Structured Computer Organization (6th ed.). Pearson Education.
- 
-Wikipedia contributors.   “DRAM”. “Hard Drive”. “Memory Hierarchy&quot;. “SSD”    Wikipedia, The Free Encyclopedia. Wikipedia, The Free Encyclopedia, Visited May 24th 2026
- 
-Textbooks and Papers
-See the DRAM, SSD, and HDD videos for all the references in there.
- 
-#DRAM #SSD #Micron</media:description>
-   <media:community>
-    <media:starRating count="21944" average="5.00" min="1" max="5"/>
-    <media:statistics views="558095"/>
+    <media:starRating count="6513" average="5.00" min="1" max="5"/>
+    <media:statistics views="154922"/>
    </media:community>
   </media:group>
  </entry>
