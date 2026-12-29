@@ -6,17 +6,6 @@
       "name": "Aditya Agarwal",
       "source": "x",
       "tweets": {
-        "id:2136276339707818067": {
-          "createdAt": "2026-12-25T01:42:24.000Z",
-          "id": "2136276339707818067",
-          "isQuote": true,
-          "likes": 44,
-          "quotedTweetId": "2135352552531108343",
-          "replies": 5,
-          "retweets": 1,
-          "text": "I don't think there is any coder/software-engineer alive today who is better at programming than a leading model. \n\nAs an example, check out this code to show a squirrel running in a forest. This is CODE. \nhttps://t.co/RJyZ4rMXHF\n\nProduces this:\nhttps://t.co/29DlcVkUVl\n\nInsane.",
-          "url": "https://x.com/adityaag/status/2136276339707818067"
-        },
         "id:2136624967940997292": {
           "createdAt": "2026-12-26T00:47:43.000Z",
           "id": "2136624967940997292",
@@ -137,39 +126,6 @@
       "name": "Garry Tan",
       "source": "x",
       "tweets": {
-        "id:2136214048333259074": {
-          "createdAt": "2026-12-24T21:34:52.000Z",
-          "id": "2136214048333259074",
-          "isQuote": true,
-          "likes": 440,
-          "quotedTweetId": "2135912217816322214",
-          "replies": 30,
-          "retweets": 19,
-          "text": "Capy was what really taught me the power (and danger!) of agent swarms\n\nConductor taught me to use multiple worktrees\n\nCapy Captains let me build a tiered organization of interlocking teams of agents working together https://t.co/sMyifIYjE8",
-          "url": "https://x.com/garrytan/status/2136214048333259074"
-        },
-        "id:2136217885584617934": {
-          "createdAt": "2026-12-24T21:50:07.000Z",
-          "id": "2136217885584617934",
-          "isQuote": true,
-          "likes": 595,
-          "quotedTweetId": "2136175494228033739",
-          "replies": 32,
-          "retweets": 14,
-          "text": "OMG this was my nightmare all week... sending to my agent now, hopefully this is what I've been looking for! https://t.co/UAVZVE184l",
-          "url": "https://x.com/garrytan/status/2136217885584617934"
-        },
-        "id:2136219911873855935": {
-          "createdAt": "2026-12-24T21:58:10.000Z",
-          "id": "2136219911873855935",
-          "isQuote": false,
-          "likes": 451,
-          "quotedTweetId": null,
-          "replies": 168,
-          "retweets": 12,
-          "text": "In agent swarms and in life: Slow is smooth and smooth is fast.\n\nYesterday I ran 165 coding agent threads simultaneously. Today, it's just 24.\n\nGBrain merged just as much: 87 changes vs 86 over the same 17 hours, with 69% fewer test runs (237 vs 775).\n\nYesterday, I had to cut agent swarm bureaucracy and get back to founder mode on how my software factory runs.\n\nMy current setup as of today:\n\nA hard cap: 10 active threads. \nWhoever writes a change lands it. No handoffs\nMore than 10 finished changes waiting? Nobody starts a new one\nA runaway swarm detector that stops new agents when they burn tokens without landing work. Coming to gstack\nShorter instructions. The page that runs my agents went from 27KB to 6KB\nDeleting skills that don't earn their cost: 3 gone, 23,869 lines\nExtra AI review only for harm you can't undo\nparticle-1 writes small fixes, Opus reads them once. First 3 merged for under $7 total (YC is an investor in Particle)\nparticle-1 grinds on research, a stronger model reads the notes\nSonnet vs Opus on low for routine work. Results in 3 days\n\nMore agents felt fast. Fewer agents shipped the same, with less churn, and much cheaper. \n\nWhat's the state of the art for you?",
-          "url": "https://x.com/garrytan/status/2136219911873855935"
-        },
         "id:2136540370943246390": {
           "createdAt": "2026-12-25T19:11:34.000Z",
           "id": "2136540370943246390",
@@ -304,17 +260,6 @@
       "name": "Peter Yang",
       "source": "x",
       "tweets": {
-        "id:2136317603731976501": {
-          "createdAt": "2026-12-25T04:26:22.000Z",
-          "id": "2136317603731976501",
-          "isQuote": false,
-          "likes": 84,
-          "quotedTweetId": null,
-          "replies": 2,
-          "retweets": 1,
-          "text": "Merry Christmas from Japan, we spent the day walking around Yufuin, a quaint village town straight out of Ghibli https://t.co/ZYzjLS9CqL",
-          "url": "https://x.com/petergyang/status/2136317603731976501"
-        },
         "id:2136588060007833946": {
           "createdAt": "2026-12-25T22:21:04.000Z",
           "id": "2136588060007833946",
@@ -422,39 +367,6 @@
       "name": "Guillermo Rauch",
       "source": "x",
       "tweets": {
-        "id:2136168276157997320": {
-          "createdAt": "2026-12-24T18:32:59.000Z",
-          "id": "2136168276157997320",
-          "isQuote": true,
-          "likes": 517,
-          "quotedTweetId": "2136156187091427839",
-          "replies": 34,
-          "retweets": 20,
-          "text": "𝚟𝚐𝚙𝚞 is incredible https://t.co/rkM0nTj7ud",
-          "url": "https://x.com/rauchg/status/2136168276157997320"
-        },
-        "id:2136188289069822334": {
-          "createdAt": "2026-12-24T19:52:31.000Z",
-          "id": "2136188289069822334",
-          "isQuote": true,
-          "likes": 314,
-          "quotedTweetId": "2136182482965762161",
-          "replies": 45,
-          "retweets": 5,
-          "text": "All usage on Token Pass has been reset 🎅\nAnd we've added 15x GLM 5.4 with ZDR. Enjoy! https://t.co/TVwYGcTBNC",
-          "url": "https://x.com/rauchg/status/2136188289069822334"
-        },
-        "id:2136240031555858900": {
-          "createdAt": "2026-12-24T23:18:07.000Z",
-          "id": "2136240031555858900",
-          "isQuote": false,
-          "likes": 140,
-          "quotedTweetId": null,
-          "replies": 74,
-          "retweets": 9,
-          "text": "This week we processed 7x the number of deployments as the same week last year. And that was fresh off Opus 4.5!\n\nOne of the metrics we (and I in particular) obsess about is how much it takes to 'go live' after the build completes. The numbers went:\n\n‣ Median: 4.24s → 1.66s (−61%)\n‣ Average: 7.27s → 2.68s (−63%)\n‣ p95: 20.37s → 6.45s (−68%)\n‣ p99: 42.47s → 13.80s (−68%)\n\nGrowing this much, this fast usually comes with availability and performance degradation. Vercel experienced the opposite, thanks to @javivelasco and team's relentless infrastructure optimization work.\n\nSome of these wins are attributed to our ongoing migration to a native stack (@golang in this case). 2027 will be marked by the world embracing native optimization, and we have a lot more up our sleeves!",
-          "url": "https://x.com/rauchg/status/2136240031555858900"
-        },
         "id:2136559869088117084": {
           "createdAt": "2026-12-25T20:29:02.000Z",
           "id": "2136559869088117084",
@@ -531,64 +443,12 @@
         }
       }
     },
-    "sama": {
-      "bio": "The mission of OpenAI is to ensure that AGI benefits all of humanity",
-      "handle": "sama",
-      "name": "Sam Altman",
-      "source": "x",
-      "tweets": {
-        "id:2136163636779642958": {
-          "createdAt": "2026-12-24T18:14:33.000Z",
-          "id": "2136163636779642958",
-          "isQuote": true,
-          "likes": 5895,
-          "quotedTweetId": "2135793003688288338",
-          "replies": 795,
-          "retweets": 245,
-          "text": "Whoa https://t.co/I5K5qPYseG",
-          "url": "https://x.com/sama/status/2136163636779642958"
-        }
-      }
-    },
     "swyx": {
       "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @AIE\n- @smol_ai\n- @cognition\n- @temporalio\n- @latentspace",
       "handle": "swyx",
       "name": "Swyx",
       "source": "x",
       "tweets": {
-        "id:2136238437384781891": {
-          "createdAt": "2026-12-24T23:11:47.000Z",
-          "id": "2136238437384781891",
-          "isQuote": true,
-          "likes": 2,
-          "quotedTweetId": "2136183398964322809",
-          "replies": 2,
-          "retweets": 1,
-          "text": "@greptile @github @dakshgup @ericvishria more on the latest @LatentSpace \n\nhttps://t.co/6EuNZI0uza",
-          "url": "https://x.com/swyx/status/2136238437384781891"
-        },
-        "id:2136254440751665297": {
-          "createdAt": "2026-12-25T00:15:23.000Z",
-          "id": "2136254440751665297",
-          "isQuote": true,
-          "likes": 4,
-          "quotedTweetId": "2135052709795438913",
-          "replies": 2,
-          "retweets": 1,
-          "text": "@greptile @github @dakshgup @ericvishria (anon investor) has sent me this market share chart. lots of competition https://t.co/oh9xXtEmNi",
-          "url": "https://x.com/swyx/status/2136254440751665297"
-        },
-        "id:2136273442525884711": {
-          "createdAt": "2026-12-25T01:30:53.000Z",
-          "id": "2136273442525884711",
-          "isQuote": true,
-          "likes": 28,
-          "quotedTweetId": "2136272890295468062",
-          "replies": 21,
-          "retweets": 1,
-          "text": "everyone is doing intro posts so i am trying my hand to announce our handle change to @AIE lol\n\nplease clap\n\nbut also FYI AIE Europe is Feb 17-19 at ExCeL London and is looking to be even more hype than EU26. join as attendee or speaker: https://t.co/RlKUG3XOXO \n\ncurrent tracks we are curating for\n- outcome engines\n- verifiable systems\n- security\n- MCP\n- Graphs\n- System One models\n- Evals\n- Sovereign AI\n- Product Engineering\n- AI Leadership\n\nwant the very best AI speakers in europe. join us!",
-          "url": "https://x.com/swyx/status/2136273442525884711"
-        },
         "id:2136771265012904264": {
           "createdAt": "2026-12-26T10:29:03.000Z",
           "id": "2136771265012904264",
@@ -756,17 +616,6 @@
       "name": "Thariq",
       "source": "x",
       "tweets": {
-        "id:2136201139758444925": {
-          "createdAt": "2026-12-24T20:43:35.000Z",
-          "id": "2136201139758444925",
-          "isQuote": true,
-          "likes": 470,
-          "quotedTweetId": "2135977507601949171",
-          "replies": 21,
-          "retweets": 13,
-          "text": "just like me fr https://t.co/aWqAjE8j8y",
-          "url": "https://x.com/trq212/status/2136201139758444925"
-        },
         "id:2136923689232855137": {
           "createdAt": "2026-12-26T20:34:44.000Z",
           "id": "2136923689232855137",
@@ -808,39 +657,6 @@
       "name": "Zara Zhang",
       "source": "x",
       "tweets": {
-        "id:2136210713744138434": {
-          "createdAt": "2026-12-24T21:21:37.000Z",
-          "id": "2136210713744138434",
-          "isQuote": false,
-          "likes": 302,
-          "quotedTweetId": null,
-          "replies": 34,
-          "retweets": 17,
-          "text": "My new year resolution for 2027: \n- increase attention span\n- be able to focus on the present \n- have peace of mind",
-          "url": "https://x.com/zarazhangrui/status/2136210713744138434"
-        },
-        "id:2136298217474245020": {
-          "createdAt": "2026-12-25T03:09:20.000Z",
-          "id": "2136298217474245020",
-          "isQuote": false,
-          "likes": 45,
-          "quotedTweetId": null,
-          "replies": 8,
-          "retweets": 2,
-          "text": "Turned a family photo into a 3D popup card 🎄 https://t.co/8UssivruvA",
-          "url": "https://x.com/zarazhangrui/status/2136298217474245020"
-        },
-        "id:2136298324168999250": {
-          "createdAt": "2026-12-25T03:09:45.000Z",
-          "id": "2136298324168999250",
-          "isQuote": false,
-          "likes": 0,
-          "quotedTweetId": null,
-          "replies": 0,
-          "retweets": 0,
-          "text": "Link: https://t.co/TBGUYjMp6a",
-          "url": "https://x.com/zarazhangrui/status/2136298324168999250"
-        },
         "id:2136569067909869642": {
           "createdAt": "2026-12-25T21:05:35.000Z",
           "id": "2136569067909869642",
